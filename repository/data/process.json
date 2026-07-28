@@ -1,0 +1,58 @@
+[
+    {
+        "id": "P001",
+        "sequence": 1,
+        "name": "Raw Material",
+        "source_department": "STORE",
+        "destination_department": "FAB",
+        "machine_group": "STORE"
+    },
+    {
+        "id": "P002",
+        "sequence": 2,
+        "name": "Tube Cutting",
+        "source_department": "FAB",
+        "destination_department": "FAB",
+        "machine_group": "CNC"
+    },
+    {
+        "id": "P003",
+        "sequence": 3,
+        "name": "Press Brake",
+        "source_department": "FAB",
+        "destination_department": "FAB",
+        "machine_group": "PRESS_BRAKE"
+    },
+    {
+        "id": "P004",
+        "sequence": 4,
+        "name": "Fabrication",
+        "source_department": "FAB",
+        "destination_department": "ASM",
+        "machine_group": "MIG_WELDING"
+    },
+    {
+        "id": "P005",
+        "sequence": 5,
+        "name": "Body Assembly",
+        "source_department": "ASM",
+        "destination_department": "CED",
+        "machine_group": "ASSEMBLY"
+    },
+    {
+        "id": "P006",
+        "sequence": 6,
+        "name": "CED Painting",
+        "source_department": "CED",
+        "destination_department": "QA",
+        "machine_group": "CED"
+    },
+    {
+        "id": "P007",
+        "sequence": 7,
+        "name": "Inspection",
+        "source_department": "QA",
+        "destination_department": "DISP",
+        "machine_group": "QA"
+    }
+]

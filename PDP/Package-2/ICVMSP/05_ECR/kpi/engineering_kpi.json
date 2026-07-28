@@ -1,0 +1,94 @@
+{
+  "metadata": {
+    "engine_id": "KPI-001",
+    "engine_name": "Unified Engineering KPI Engine",
+    "version": "Rev-00",
+    "architecture_version": "1.3.0",
+    "architecture_status": "FROZEN",
+    "execution_status": "PASS",
+    "execution_timestamp": "2026-07-20T15:26:55.730461+05:30",
+    "input_files": [
+      "05_ECR/electrical/electrical_summary.json",
+      "05_ECR/air/air_summary.json",
+      "05_ECR/water/water_summary.json",
+      "05_ECR/space/space_summary.json",
+      "05_ECR/capex/capex_summary.json",
+      "05_ECR/lifecycle/lifecycle_summary.json"
+    ],
+    "output_files": [
+      "05_ECR/kpi/engineering_kpi.json",
+      "05_ECR/kpi/engineering_scorecard.json",
+      "05_ECR/kpi/dashboard_dataset.json",
+      "05_ECR/kpi/engine_metadata.json",
+      "05_ECR/kpi/README.md"
+    ],
+    "validation_status": "PASS"
+  },
+  "validation": {
+    "missing_summary_files": [],
+    "invalid_json": [],
+    "architecture_version_mismatch": [],
+    "engine_version": "Rev-00",
+    "metadata_integrity_errors": [],
+    "validation_status": "PASS",
+    "notes": [
+      "KPI engine consumes summary JSON files only and does not recalculate upstream engineering analytics."
+    ]
+  },
+  "source_summaries": {
+    "electrical": "electrical/electrical_summary.json",
+    "air": "air/air_summary.json",
+    "water": "water/water_summary.json",
+    "space": "space/space_summary.json",
+    "capex": "capex/capex_summary.json",
+    "lifecycle": "lifecycle/lifecycle_summary.json"
+  },
+  "summary_kpis": {
+    "utilities": {
+      "electrical_connected_load_kw": 980.2,
+      "electrical_demand_kw": 784.16,
+      "air_demand_cfm": 63332.93,
+      "water_demand_lpd": 6118950.0
+    },
+    "space": {
+      "space_utilization_percent": 20.99,
+      "expansion_capacity_percent": 79.01,
+      "equipment_density_per_1000_sq_m": 8.92
+    },
+    "finance": {
+      "total_investment_inr": 109510000.0,
+      "investment_density_inr_per_sq_m": 10281.31,
+      "replacement_value_inr": 109510000.0
+    },
+    "lifecycle": {
+      "critical_assets": 0,
+      "lifecycle_risk": "Low",
+      "remaining_useful_life_years": null
+    },
+    "data_quality": {
+      "overall_edqi_percent": 45.8,
+      "power_completeness_percent": 60.0,
+      "air_completeness_percent": 17.9,
+      "water_completeness_percent": 13.7,
+      "footprint_completeness_percent": 78.9,
+      "installation_year_completeness_percent": null
+    }
+  },
+  "composite_kpis": {
+    "power_density_kw_per_sq_m": 0.09,
+    "investment_density_inr_per_sq_m": 10281.31,
+    "utility_intensity_index": 2061022.36,
+    "expansion_readiness_index": 79.01,
+    "lifecycle_readiness_index": 100.0,
+    "engineering_data_quality_index": 45.8,
+    "factory_readiness_score": 80,
+    "factory_health_score": 84.96,
+    "factory_health_weights": {
+      "utilities": 0.2,
+      "space": 0.2,
+      "capex": 0.2,
+      "lifecycle": 0.2,
+      "data_quality": 0.2
+    }
+  }
+}

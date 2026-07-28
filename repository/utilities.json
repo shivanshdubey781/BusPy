@@ -1,0 +1,68 @@
+[
+    {
+        "utility_id": "U001",
+        "code": "U001",
+        "name": "Electrical Substation",
+        "category": "Electrical",
+        "capacity": "1500 kVA",
+        "offset_x": 213.0,
+        "offset_y": 35.0,
+        "length": 10.0,
+        "width": 6.0
+    },
+    {
+        "utility_id": "U002",
+        "code": "U002",
+        "name": "DG Set",
+        "category": "Power Backup",
+        "capacity": "1000 kVA",
+        "offset_x": 213.0,
+        "offset_y": 45.0,
+        "length": 10.0,
+        "width": 6.0
+    },
+    {
+        "utility_id": "U003",
+        "code": "U003",
+        "name": "Air Compressor System",
+        "category": "Compressed Air",
+        "capacity": "2 x 250 CFM",
+        "offset_x": 213.0,
+        "offset_y": 55.0,
+        "length": 10.0,
+        "width": 6.0
+    },
+    {
+        "utility_id": "U004",
+        "code": "U004",
+        "name": "Fire Water Pump House",
+        "category": "Fire Fighting",
+        "capacity": "2850 LPM",
+        "offset_x": 213.0,
+        "offset_y": 65.0,
+        "length": 10.0,
+        "width": 6.0
+    },
+    {
+        "utility_id": "U005",
+        "code": "U005",
+        "name": "ETP / STP",
+        "category": "Water Treatment",
+        "capacity": "50 KLD",
+        "offset_x": 213.0,
+        "offset_y": 75.0,
+        "length": 10.0,
+        "width": 6.0
+    },
+    {
+        "utility_id": "U006",
+        "code": "U006",
+        "name": "Overhead Water Tank",
+        "category": "Water Storage",
+        "capacity": "100 KL",
+        "offset_x": 213.0,
+        "offset_y": 85.0,
+        "length": 10.0,
+        "width": 6.0
+    }
+]

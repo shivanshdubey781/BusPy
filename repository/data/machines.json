@@ -1,0 +1,47 @@
+[
+    {
+        "code": "M001",
+        "name": "CNC Plasma 01",
+        "machine_type": "CNC",
+        "building_code": "B002",
+        "qty": 1,
+        "length": 10.0,
+        "width": 5.0,
+        "height": 3.0,
+        "power_kw": 35.0,
+        "compressed_air": true,
+        "foundation": true,
+        "operator_count": 1,
+        "safety_clearance": 2.0
+    },
+    {
+        "code": "M002",
+        "name": "CNC Plasma 02",
+        "machine_type": "CNC",
+        "building_code": "B002",
+        "qty": 1,
+        "length": 10.0,
+        "width": 5.0,
+        "height": 3.0,
+        "power_kw": 35.0,
+        "compressed_air": true,
+        "foundation": true,
+        "operator_count": 1,
+        "safety_clearance": 2.0
+    },
+    {
+        "code": "M003",
+        "name": "Press Brake 01",
+        "machine_type": "PRESS_BRAKE",
+        "building_code": "B002",
+        "qty": 1,
+        "length": 8.0,
+        "width": 4.0,
+        "height": 2.0,
+        "power_kw": 25.0,
+        "compressed_air": false,
+        "foundation": true,
+        "operator_count": 2,
+        "safety_clearance": 1.5
+    }
+]

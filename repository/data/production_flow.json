@@ -1,0 +1,44 @@
+[
+    {
+        "sequence": 1,
+        "name": "Raw Material",
+        "from_department": "STORE",
+        "to_department": "FAB"
+    },
+    {
+        "sequence": 2,
+        "name": "Tube Cutting",
+        "from_department": "FAB",
+        "to_department": "FAB"
+    },
+    {
+        "sequence": 3,
+        "name": "Press Brake",
+        "from_department": "FAB",
+        "to_department": "FAB"
+    },
+    {
+        "sequence": 4,
+        "name": "Fabrication",
+        "from_department": "FAB",
+        "to_department": "ASM"
+    },
+    {
+        "sequence": 5,
+        "name": "Body Assembly",
+        "from_department": "ASM",
+        "to_department": "CED"
+    },
+    {
+        "sequence": 6,
+        "name": "CED Painting",
+        "from_department": "CED",
+        "to_department": "QA"
+    },
+    {
+        "sequence": 7,
+        "name": "Inspection",
+        "from_department": "QA",
+        "to_department": "DISP"
+    }
+]

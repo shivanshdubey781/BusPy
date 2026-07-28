@@ -1,0 +1,480 @@
+{
+  "metadata": {
+    "engine_id": "AIR-001",
+    "engine_name": "Compressed Air Load Engine",
+    "version": "Rev-00",
+    "architecture_version": "1.3.0",
+    "execution_status": "PASS",
+    "execution_timestamp": "2026-07-20T14:31:46.743437+05:30",
+    "input_files": [
+      "04_PMDB/site_master.json",
+      "04_PMDB/equipment_master.json",
+      "08_Exports/Digital_Factory_Model.json"
+    ],
+    "output_files": [
+      "05_ECR/air/air_summary.json",
+      "05_ECR/air/air_calculations.json",
+      "07_Deliverables/Air_Load_Report.md",
+      "07_Deliverables/Building_Air_Summary.md",
+      "07_Deliverables/Compressor_Recommendation.md",
+      "07_Deliverables/Air_Calculation_Report.md",
+      "07_Deliverables/Air_Validation_Report.md",
+      "05_ECR/air/engine_metadata.json"
+    ],
+    "validation_status": "PASS"
+  },
+  "summary": {
+    "engine_id": "AIR-001",
+    "title": "Compressed Air Load Engine Summary",
+    "revision": "Rev-00",
+    "architecture_version": "1.3.0",
+    "architecture_status": "FROZEN",
+    "processing_timestamp": "2026-07-20T14:31:46.664155+05:30",
+    "diversity_factor": 0.85,
+    "source_baselines": {
+      "site_master_register": "SMR-001",
+      "equipment_master_register": "MER-001",
+      "digital_factory_model": "MSL-001",
+      "factory_intelligence_architecture": "1.3.0"
+    },
+    "validation_status": "PASS",
+    "validation": {
+      "equipment_count_expected": 95,
+      "equipment_count_processed": 95,
+      "air_equipment_processed": 13,
+      "air_equipment_missing_requirement": 82,
+      "air_requirement_textual": 4,
+      "air_requirement_blank": 78,
+      "duplicate_equipment_ids": 0,
+      "missing_building_mapping": 0,
+      "negative_values": 0,
+      "zero_values": 0,
+      "calculation_errors": 0,
+      "validation_status": "PASS",
+      "notes": [
+        "Numeric air requirements were converted to CFM where the source used CMH.",
+        "Text-only air requirements were retained as NULL and reported separately.",
+        "Blank or NA air requirements were retained as NULL and reported separately.",
+        "Shared air loads were split equally across linked buildings for building-level summaries.",
+        "No air values were estimated or manually edited."
+      ]
+    },
+    "plant_summary": {
+      "total_equipment": 95,
+      "air_equipment_count": 13,
+      "air_equipment_with_null_requirement": 82,
+      "textual_requirement_count": 4,
+      "shared_equipment": 4,
+      "connected_load_cfm": 74509.33,
+      "demand_load_cfm": 63332.93,
+      "required_compressor_capacity_cfm": 63332.93,
+      "recommended_standard_compressor_cfm": 75000,
+      "largest_consumer_building_id": "BLD-002",
+      "largest_consumer_building_name": "Rear Shed (C)",
+      "largest_consumer_connected_load_cfm": 48516.22,
+      "largest_consumer_demand_load_cfm": 41238.79
+    },
+    "building_summary": [
+      {
+        "building_id": "BLD-001",
+        "building_name": "Phase-1 Front Shed (B)",
+        "equipment_count": 68,
+        "connected_load_cfm": 25993.11,
+        "demand_load_cfm": 22094.14,
+        "compressor_allocation": "Future",
+        "remarks": "Shared equipment allocated equally across linked buildings."
+      },
+      {
+        "building_id": "BLD-002",
+        "building_name": "Rear Shed (C)",
+        "equipment_count": 77,
+        "connected_load_cfm": 48516.22,
+        "demand_load_cfm": 41238.79,
+        "compressor_allocation": "Future",
+        "remarks": "Shared equipment allocated equally across linked buildings."
+      }
+    ],
+    "department_summary": [
+      {
+        "department_name": "Utility - HVAC",
+        "equipment_count": 4,
+        "connected_load_cfm": 47086.22,
+        "demand_load_cfm": 40023.29
+      },
+      {
+        "department_name": "Painting",
+        "equipment_count": 7,
+        "connected_load_cfm": 11771.56,
+        "demand_load_cfm": 10005.82
+      },
+      {
+        "department_name": "Utility - Paint Shop",
+        "equipment_count": 3,
+        "connected_load_cfm": 11771.56,
+        "demand_load_cfm": 10005.82
+      },
+      {
+        "department_name": "Structural Fabrication",
+        "equipment_count": 10,
+        "connected_load_cfm": 1700.0,
+        "demand_load_cfm": 1445.0
+      },
+      {
+        "department_name": "Utility - Compressed Air",
+        "equipment_count": 4,
+        "connected_load_cfm": 1500.0,
+        "demand_load_cfm": 1275.0
+      },
+      {
+        "department_name": "Final Assembly",
+        "equipment_count": 5,
+        "connected_load_cfm": 580.0,
+        "demand_load_cfm": 493.0
+      },
+      {
+        "department_name": "Inspection",
+        "equipment_count": 5,
+        "connected_load_cfm": 100.0,
+        "demand_load_cfm": 85.0
+      },
+      {
+        "department_name": "Body Assembly",
+        "equipment_count": 6,
+        "connected_load_cfm": 0.0,
+        "demand_load_cfm": 0.0
+      },
+      {
+        "department_name": "Material Handling",
+        "equipment_count": 6,
+        "connected_load_cfm": 0.0,
+        "demand_load_cfm": 0.0
+      },
+      {
+        "department_name": "Utility - ETP/STP",
+        "equipment_count": 4,
+        "connected_load_cfm": 0.0,
+        "demand_load_cfm": 0.0
+      },
+      {
+        "department_name": "Utility - Electrical",
+        "equipment_count": 11,
+        "connected_load_cfm": 0.0,
+        "demand_load_cfm": 0.0
+      },
+      {
+        "department_name": "Utility - Fire Fighting",
+        "equipment_count": 8,
+        "connected_load_cfm": 0.0,
+        "demand_load_cfm": 0.0
+      },
+      {
+        "department_name": "Utility - Gas System",
+        "equipment_count": 4,
+        "connected_load_cfm": 0.0,
+        "demand_load_cfm": 0.0
+      },
+      {
+        "department_name": "Utility - IT Infrastructure",
+        "equipment_count": 7,
+        "connected_load_cfm": 0.0,
+        "demand_load_cfm": 0.0
+      },
+      {
+        "department_name": "Utility - Water",
+        "equipment_count": 4,
+        "connected_load_cfm": 0.0,
+        "demand_load_cfm": 0.0
+      },
+      {
+        "department_name": "Welding",
+        "equipment_count": 7,
+        "connected_load_cfm": 0.0,
+        "demand_load_cfm": 0.0
+      }
+    ],
+    "executive_dashboard": {
+      "cards": [
+        {
+          "label": "Equipment",
+          "value": 95
+        },
+        {
+          "label": "Air Records",
+          "value": 13
+        },
+        {
+          "label": "Connected Air (CFM)",
+          "value": "74,509.33"
+        },
+        {
+          "label": "Demand Air (CFM)",
+          "value": "63,332.93"
+        },
+        {
+          "label": "Recommended Compressor (CFM)",
+          "value": "75000"
+        }
+      ],
+      "largest_consumer_building": {
+        "building_id": "BLD-002",
+        "building_name": "Rear Shed (C)",
+        "connected_load_cfm": 48516.22,
+        "demand_load_cfm": 41238.79
+      },
+      "chart_data": {
+        "building_loads": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "connected_load_cfm": 25993.11,
+            "demand_load_cfm": 22094.14
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "connected_load_cfm": 48516.22,
+            "demand_load_cfm": 41238.79
+          }
+        ],
+        "department_loads": [
+          {
+            "department_name": "Utility - HVAC",
+            "connected_load_cfm": 47086.22,
+            "demand_load_cfm": 40023.29
+          },
+          {
+            "department_name": "Painting",
+            "connected_load_cfm": 11771.56,
+            "demand_load_cfm": 10005.82
+          },
+          {
+            "department_name": "Utility - Paint Shop",
+            "connected_load_cfm": 11771.56,
+            "demand_load_cfm": 10005.82
+          },
+          {
+            "department_name": "Structural Fabrication",
+            "connected_load_cfm": 1700.0,
+            "demand_load_cfm": 1445.0
+          },
+          {
+            "department_name": "Utility - Compressed Air",
+            "connected_load_cfm": 1500.0,
+            "demand_load_cfm": 1275.0
+          },
+          {
+            "department_name": "Final Assembly",
+            "connected_load_cfm": 580.0,
+            "demand_load_cfm": 493.0
+          },
+          {
+            "department_name": "Inspection",
+            "connected_load_cfm": 100.0,
+            "demand_load_cfm": 85.0
+          },
+          {
+            "department_name": "Body Assembly",
+            "connected_load_cfm": 0.0,
+            "demand_load_cfm": 0.0
+          },
+          {
+            "department_name": "Material Handling",
+            "connected_load_cfm": 0.0,
+            "demand_load_cfm": 0.0
+          },
+          {
+            "department_name": "Utility - ETP/STP",
+            "connected_load_cfm": 0.0,
+            "demand_load_cfm": 0.0
+          },
+          {
+            "department_name": "Utility - Electrical",
+            "connected_load_cfm": 0.0,
+            "demand_load_cfm": 0.0
+          },
+          {
+            "department_name": "Utility - Fire Fighting",
+            "connected_load_cfm": 0.0,
+            "demand_load_cfm": 0.0
+          },
+          {
+            "department_name": "Utility - Gas System",
+            "connected_load_cfm": 0.0,
+            "demand_load_cfm": 0.0
+          },
+          {
+            "department_name": "Utility - IT Infrastructure",
+            "connected_load_cfm": 0.0,
+            "demand_load_cfm": 0.0
+          },
+          {
+            "department_name": "Utility - Water",
+            "connected_load_cfm": 0.0,
+            "demand_load_cfm": 0.0
+          },
+          {
+            "department_name": "Welding",
+            "connected_load_cfm": 0.0,
+            "demand_load_cfm": 0.0
+          }
+        ]
+      }
+    },
+    "source_repositories": {
+      "site_master": "PDP/Package-2/ICVMSP/04_PMDB/site_master.json",
+      "equipment_master": "PDP/Package-2/ICVMSP/04_PMDB/equipment_master.json",
+      "digital_factory_model": "PDP/Package-2/ICVMSP/08_Exports/Digital_Factory_Model.json"
+    },
+    "building_lookup": {
+      "BLD-001": "Phase-1 Front Shed (B)",
+      "BLD-002": "Rear Shed (C)"
+    }
+  },
+  "building_summary": [
+    {
+      "building_id": "BLD-001",
+      "building_name": "Phase-1 Front Shed (B)",
+      "equipment_count": 68,
+      "connected_load_cfm": 25993.11,
+      "demand_load_cfm": 22094.14,
+      "compressor_allocation": "Future",
+      "remarks": "Shared equipment allocated equally across linked buildings."
+    },
+    {
+      "building_id": "BLD-002",
+      "building_name": "Rear Shed (C)",
+      "equipment_count": 77,
+      "connected_load_cfm": 48516.22,
+      "demand_load_cfm": 41238.79,
+      "compressor_allocation": "Future",
+      "remarks": "Shared equipment allocated equally across linked buildings."
+    }
+  ],
+  "plant_summary": {
+    "total_equipment": 95,
+    "air_equipment_count": 13,
+    "air_equipment_with_null_requirement": 82,
+    "textual_requirement_count": 4,
+    "shared_equipment": 4,
+    "connected_load_cfm": 74509.33,
+    "demand_load_cfm": 63332.93,
+    "required_compressor_capacity_cfm": 63332.93,
+    "recommended_standard_compressor_cfm": 75000,
+    "largest_consumer_building_id": "BLD-002",
+    "largest_consumer_building_name": "Rear Shed (C)",
+    "largest_consumer_connected_load_cfm": 48516.22,
+    "largest_consumer_demand_load_cfm": 41238.79
+  },
+  "validation": {
+    "equipment_count_expected": 95,
+    "equipment_count_processed": 95,
+    "air_equipment_processed": 13,
+    "air_equipment_missing_requirement": 82,
+    "air_requirement_textual": 4,
+    "air_requirement_blank": 78,
+    "duplicate_equipment_ids": 0,
+    "missing_building_mapping": 0,
+    "negative_values": 0,
+    "zero_values": 0,
+    "calculation_errors": 0,
+    "validation_status": "PASS",
+    "notes": [
+      "Numeric air requirements were converted to CFM where the source used CMH.",
+      "Text-only air requirements were retained as NULL and reported separately.",
+      "Blank or NA air requirements were retained as NULL and reported separately.",
+      "Shared air loads were split equally across linked buildings for building-level summaries.",
+      "No air values were estimated or manually edited."
+    ]
+  },
+  "edqi": {
+    "engine_id": "EDF-001",
+    "architecture_version": "1.3.0",
+    "architecture_status": "FROZEN",
+    "processing_timestamp": "2026-07-20T14:31:46.652187+05:30",
+    "source_register": "MER-001",
+    "total_records": 95,
+    "attributes": [
+      {
+        "attribute": "Power Requirement",
+        "field": "power_requirement_kw",
+        "known_values": 57,
+        "missing_values": 38,
+        "invalid_values": 0,
+        "text_values": 0,
+        "completeness_percent": 60.0,
+        "quality_index": 60.0
+      },
+      {
+        "attribute": "Air Requirement",
+        "field": "air_requirement",
+        "known_values": 17,
+        "missing_values": 78,
+        "invalid_values": 4,
+        "text_values": 17,
+        "completeness_percent": 17.9,
+        "quality_index": 13.7
+      },
+      {
+        "attribute": "Water Requirement",
+        "field": "water_requirement",
+        "known_values": 13,
+        "missing_values": 82,
+        "invalid_values": 0,
+        "text_values": 13,
+        "completeness_percent": 13.7,
+        "quality_index": 13.7
+      },
+      {
+        "attribute": "Footprint Area",
+        "field": "floor_space_sqft",
+        "known_values": 75,
+        "missing_values": 20,
+        "invalid_values": 0,
+        "text_values": 0,
+        "completeness_percent": 78.9,
+        "quality_index": 78.9
+      },
+      {
+        "attribute": "Equipment Cost",
+        "field": "unit_cost_inr",
+        "known_values": 95,
+        "missing_values": 0,
+        "invalid_values": 0,
+        "text_values": 0,
+        "completeness_percent": 100.0,
+        "quality_index": 100.0
+      },
+      {
+        "attribute": "Useful Life",
+        "field": "useful_life_years",
+        "known_values": 95,
+        "missing_values": 0,
+        "invalid_values": 0,
+        "text_values": 0,
+        "completeness_percent": 100.0,
+        "quality_index": 100.0
+      },
+      {
+        "attribute": "Weight",
+        "field": "weight_kg",
+        "known_values": 0,
+        "missing_values": 95,
+        "invalid_values": 0,
+        "text_values": 0,
+        "completeness_percent": 0.0,
+        "quality_index": 0.0
+      },
+      {
+        "attribute": "Dimensions",
+        "field": "dimensions",
+        "known_values": 0,
+        "missing_values": 95,
+        "invalid_values": 0,
+        "text_values": 0,
+        "completeness_percent": 0.0,
+        "quality_index": 0.0
+      }
+    ],
+    "overall_quality_index": 45.8
+  }
+}

@@ -1,0 +1,3087 @@
+{
+  "engine_id": "LIF-001",
+  "title": "Asset Lifecycle Analytics Engine",
+  "revision": "Rev-00",
+  "architecture_version": "1.3.0",
+  "architecture_status": "FROZEN",
+  "processing_timestamp": "2026-07-20T15:11:54.081349+05:30",
+  "source_repositories": {
+    "site_master": "PDP/Package-2/ICVMSP/04_PMDB/site_master.json",
+    "equipment_master": "PDP/Package-2/ICVMSP/04_PMDB/equipment_master.json",
+    "digital_factory_model": "PDP/Package-2/ICVMSP/08_Exports/Digital_Factory_Model.json"
+  },
+  "validation": {
+    "equipment_count_expected": 95,
+    "equipment_count_processed": 95,
+    "missing_useful_life": 0,
+    "missing_installation_year": 95,
+    "negative_useful_life": 0,
+    "duplicate_equipment": 0,
+    "missing_cost": 0,
+    "validation_status": "PASS",
+    "notes": [
+      "Installation year is required for age and remaining-life calculations.",
+      "Unknown installation years remain NULL and are not estimated.",
+      "Five-year replacement plan skips assets with unavailable age."
+    ]
+  },
+  "summary": {
+    "engine_id": "LIF-001",
+    "title": "Asset Lifecycle Analytics Engine Summary",
+    "revision": "Rev-00",
+    "architecture_version": "1.3.0",
+    "architecture_status": "FROZEN",
+    "processing_timestamp": "2026-07-20T15:11:54.081349+05:30",
+    "source_baselines": {
+      "site_master_register": "SMR-001",
+      "equipment_master_register": "MER-001",
+      "digital_factory_model": "MSL-001",
+      "factory_intelligence_architecture": "1.3.0"
+    },
+    "validation_status": "PASS",
+    "validation": {
+      "equipment_count_expected": 95,
+      "equipment_count_processed": 95,
+      "missing_useful_life": 0,
+      "missing_installation_year": 95,
+      "negative_useful_life": 0,
+      "duplicate_equipment": 0,
+      "missing_cost": 0,
+      "validation_status": "PASS",
+      "notes": [
+        "Installation year is required for age and remaining-life calculations.",
+        "Unknown installation years remain NULL and are not estimated.",
+        "Five-year replacement plan skips assets with unavailable age."
+      ]
+    },
+    "plant_summary": {
+      "current_year": 2026,
+      "total_equipment": 95,
+      "equipment_with_known_age": 0,
+      "average_asset_age_years": null,
+      "remaining_plant_life_years": null,
+      "total_replacement_value_inr": 109510000.0,
+      "critical_asset_count": 0,
+      "critical_asset_percent": 0.0,
+      "lifecycle_risk_index": "Low",
+      "lifecycle_distribution": {
+        "Unknown": 95
+      }
+    },
+    "building_summary": [
+      {
+        "building_id": "BLD-001",
+        "building_name": "Phase-1 Front Shed (B)",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "replacement_value_due_inr": 42045000.0,
+        "critical_assets": 0,
+        "healthy_assets": 0
+      },
+      {
+        "building_id": "BLD-002",
+        "building_name": "Rear Shed (C)",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "replacement_value_due_inr": 67465000.0,
+        "critical_assets": 0,
+        "healthy_assets": 0
+      }
+    ],
+    "department_summary": [
+      {
+        "department_name": "Painting",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 7,
+        "replacement_value_inr": 18800000.0
+      },
+      {
+        "department_name": "Utility - Electrical",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 11,
+        "replacement_value_inr": 18000000.0
+      },
+      {
+        "department_name": "Structural Fabrication",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 10,
+        "replacement_value_inr": 10300000.0
+      },
+      {
+        "department_name": "Material Handling",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 6,
+        "replacement_value_inr": 8940000.0
+      },
+      {
+        "department_name": "Utility - Fire Fighting",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 8,
+        "replacement_value_inr": 7220000.0
+      },
+      {
+        "department_name": "Body Assembly",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 6,
+        "replacement_value_inr": 5900000.0
+      },
+      {
+        "department_name": "Utility - Paint Shop",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 3,
+        "replacement_value_inr": 5900000.0
+      },
+      {
+        "department_name": "Utility - ETP/STP",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 4,
+        "replacement_value_inr": 5850000.0
+      },
+      {
+        "department_name": "Utility - Compressed Air",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 4,
+        "replacement_value_inr": 5450000.0
+      },
+      {
+        "department_name": "Inspection",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 5,
+        "replacement_value_inr": 5180000.0
+      },
+      {
+        "department_name": "Utility - Water",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 4,
+        "replacement_value_inr": 4800000.0
+      },
+      {
+        "department_name": "Utility - HVAC",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 4,
+        "replacement_value_inr": 3860000.0
+      },
+      {
+        "department_name": "Welding",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 7,
+        "replacement_value_inr": 3310000.0
+      },
+      {
+        "department_name": "Utility - IT Infrastructure",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 7,
+        "replacement_value_inr": 2800000.0
+      },
+      {
+        "department_name": "Final Assembly",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 5,
+        "replacement_value_inr": 1900000.0
+      },
+      {
+        "department_name": "Utility - Gas System",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 4,
+        "replacement_value_inr": 1300000.0
+      }
+    ],
+    "five_year_replacement_plan": [],
+    "executive_dashboard": {
+      "cards": [
+        {
+          "label": "Average Asset Age",
+          "value": null
+        },
+        {
+          "label": "Remaining Plant Life",
+          "value": null
+        },
+        {
+          "label": "Total Replacement Value",
+          "value": 109510000.0
+        },
+        {
+          "label": "Critical Asset Count",
+          "value": 0
+        },
+        {
+          "label": "Lifecycle Risk Index",
+          "value": "Low"
+        }
+      ],
+      "lifecycle_distribution": {
+        "Unknown": 95
+      },
+      "five_year_replacement_plan": []
+    },
+    "source_repositories": {
+      "site_master": "PDP/Package-2/ICVMSP/04_PMDB/site_master.json",
+      "equipment_master": "PDP/Package-2/ICVMSP/04_PMDB/equipment_master.json",
+      "digital_factory_model": "PDP/Package-2/ICVMSP/08_Exports/Digital_Factory_Model.json"
+    }
+  },
+  "calculations": {
+    "engine_id": "LIF-001",
+    "processing_timestamp": "2026-07-20T15:11:54.081349+05:30",
+    "architecture_version": "1.3.0",
+    "architecture_status": "FROZEN",
+    "replacement_thresholds_percent": {
+      "healthy_max": 40.0,
+      "monitor_max": 70.0,
+      "plan_replacement_max": 90.0
+    },
+    "risk_thresholds_percent": {
+      "low_max": 10.0,
+      "medium_max": 25.0,
+      "high_max": 50.0
+    },
+    "equipment_records": [
+      {
+        "equipment_id": "SF-01",
+        "equipment_name": "CNC Plasma Cutting Machine",
+        "quantity": 2.0,
+        "equipment_cost_inr": 1500000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 3000000.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Structural Fabrication",
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 2,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "SF-02",
+        "equipment_name": "Fiber Laser Cutting Machine (optional)",
+        "quantity": 1.0,
+        "equipment_cost_inr": 2800000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 2800000.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Structural Fabrication",
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 3,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "SF-03",
+        "equipment_name": "Hydraulic Shearing Machine",
+        "quantity": 1.0,
+        "equipment_cost_inr": 900000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 900000.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Structural Fabrication",
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 4,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "SF-04",
+        "equipment_name": "CNC Press Brake",
+        "quantity": 1.0,
+        "equipment_cost_inr": 1200000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 1200000.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Structural Fabrication",
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 5,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "SF-05",
+        "equipment_name": "Plate Rolling Machine",
+        "quantity": 1.0,
+        "equipment_cost_inr": 800000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 800000.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Structural Fabrication",
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 6,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "SF-06",
+        "equipment_name": "Pipe Bending Machine",
+        "quantity": 1.0,
+        "equipment_cost_inr": 450000.0,
+        "useful_life_years": 12.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 450000.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Structural Fabrication",
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 7,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "SF-07",
+        "equipment_name": "Tube Cutting Machine",
+        "quantity": 1.0,
+        "equipment_cost_inr": 350000.0,
+        "useful_life_years": 12.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 350000.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Structural Fabrication",
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 8,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "SF-08",
+        "equipment_name": "Section Cutting Saw",
+        "quantity": 1.0,
+        "equipment_cost_inr": 250000.0,
+        "useful_life_years": 12.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 250000.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Structural Fabrication",
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 9,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "SF-09",
+        "equipment_name": "Iron Worker Machine",
+        "quantity": 1.0,
+        "equipment_cost_inr": 400000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 400000.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Structural Fabrication",
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 10,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "SF-10",
+        "equipment_name": "Drill Machine",
+        "quantity": 1.0,
+        "equipment_cost_inr": 150000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 150000.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Structural Fabrication",
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 11,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "WL-01",
+        "equipment_name": "MIG Welding Machine",
+        "quantity": 4.0,
+        "equipment_cost_inr": 150000.0,
+        "useful_life_years": 8.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 600000.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Welding",
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 12,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "WL-02",
+        "equipment_name": "TIG Welding Machine",
+        "quantity": 2.0,
+        "equipment_cost_inr": 180000.0,
+        "useful_life_years": 8.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 360000.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Welding",
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 13,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "WL-03",
+        "equipment_name": "Spot Welding Machine",
+        "quantity": 2.0,
+        "equipment_cost_inr": 350000.0,
+        "useful_life_years": 10.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 700000.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Welding",
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 14,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "WL-04",
+        "equipment_name": "Stud Welding Machine",
+        "quantity": 1.0,
+        "equipment_cost_inr": 250000.0,
+        "useful_life_years": 10.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 250000.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Welding",
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 15,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "WL-05",
+        "equipment_name": "Welding Positioner",
+        "quantity": 1.0,
+        "equipment_cost_inr": 300000.0,
+        "useful_life_years": 12.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 300000.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Welding",
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 16,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "WL-06",
+        "equipment_name": "Welding Rotator",
+        "quantity": 1.0,
+        "equipment_cost_inr": 400000.0,
+        "useful_life_years": 12.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 400000.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Welding",
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 17,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "WL-07",
+        "equipment_name": "Welding Fume Extraction Units",
+        "quantity": 2.0,
+        "equipment_cost_inr": 350000.0,
+        "useful_life_years": 10.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 700000.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Welding",
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 18,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "BA-01",
+        "equipment_name": "Assembly Fixtures (set)",
+        "quantity": 1.0,
+        "equipment_cost_inr": 1200000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 1200000.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Body Assembly",
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 19,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "BA-02",
+        "equipment_name": "Chassis Alignment Jig",
+        "quantity": 1.0,
+        "equipment_cost_inr": 800000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 800000.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Body Assembly",
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 20,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "BA-03",
+        "equipment_name": "Roof Assembly Jig",
+        "quantity": 1.0,
+        "equipment_cost_inr": 600000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 600000.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Body Assembly",
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 21,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "BA-04",
+        "equipment_name": "Side Panel Fixture",
+        "quantity": 2.0,
+        "equipment_cost_inr": 500000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 1000000.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Body Assembly",
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 22,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "BA-05",
+        "equipment_name": "Floor Assembly Fixture",
+        "quantity": 1.0,
+        "equipment_cost_inr": 500000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 500000.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Body Assembly",
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 23,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "BA-06",
+        "equipment_name": "Lifting Gantries",
+        "quantity": 2.0,
+        "equipment_cost_inr": 900000.0,
+        "useful_life_years": 20.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 1800000.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Body Assembly",
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 24,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "PT-01",
+        "equipment_name": "Pretreatment Tank (7-stage)",
+        "quantity": 1.0,
+        "equipment_cost_inr": 3500000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 3500000.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Painting",
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 25,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "PT-02",
+        "equipment_name": "Dip Painting Tank (E-coat)",
+        "quantity": 1.0,
+        "equipment_cost_inr": 4500000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 4500000.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Painting",
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 26,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "PT-03",
+        "equipment_name": "Drying Oven",
+        "quantity": 1.0,
+        "equipment_cost_inr": 3000000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 3000000.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Painting",
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 27,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "PT-04",
+        "equipment_name": "Paint Booth (bus size, downdraft)",
+        "quantity": 1.0,
+        "equipment_cost_inr": 3500000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 3500000.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Painting",
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 28,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "PT-05",
+        "equipment_name": "Baking Oven",
+        "quantity": 1.0,
+        "equipment_cost_inr": 2500000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 2500000.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Painting",
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 29,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "PT-06",
+        "equipment_name": "Air Handling Unit (Paint Shop)",
+        "quantity": 1.0,
+        "equipment_cost_inr": 1200000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 1200000.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Painting",
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 30,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "PT-07",
+        "equipment_name": "Paint Mixing Room Equipment",
+        "quantity": 1.0,
+        "equipment_cost_inr": 600000.0,
+        "useful_life_years": 10.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 600000.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Painting",
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 31,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "MH-01",
+        "equipment_name": "EOT Crane",
+        "quantity": 2.0,
+        "equipment_cost_inr": 1800000.0,
+        "useful_life_years": 20.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 3600000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Material Handling",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 32,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "MH-02",
+        "equipment_name": "Jib Crane",
+        "quantity": 3.0,
+        "equipment_cost_inr": 250000.0,
+        "useful_life_years": 20.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 750000.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Material Handling",
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 33,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "MH-03",
+        "equipment_name": "Forklift",
+        "quantity": 2.0,
+        "equipment_cost_inr": 1200000.0,
+        "useful_life_years": 10.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 2400000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Material Handling",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 34,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "MH-04",
+        "equipment_name": "Electric Pallet Truck",
+        "quantity": 3.0,
+        "equipment_cost_inr": 250000.0,
+        "useful_life_years": 8.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 750000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Material Handling",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 35,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "MH-05",
+        "equipment_name": "Hydraulic Trolley",
+        "quantity": 4.0,
+        "equipment_cost_inr": 60000.0,
+        "useful_life_years": 10.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 240000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Material Handling",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 36,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "MH-06",
+        "equipment_name": "Roller Conveyor",
+        "quantity": 3.0,
+        "equipment_cost_inr": 400000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 1200000.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Material Handling",
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 37,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "FA-01",
+        "equipment_name": "Pneumatic Tool System",
+        "quantity": 1.0,
+        "equipment_cost_inr": 600000.0,
+        "useful_life_years": 10.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 600000.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Final Assembly",
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 38,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "FA-02",
+        "equipment_name": "Torque Wrenches (calibrated set)",
+        "quantity": 1.0,
+        "equipment_cost_inr": 150000.0,
+        "useful_life_years": 8.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 150000.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Final Assembly",
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 39,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "FA-03",
+        "equipment_name": "Glass Installation Equipment",
+        "quantity": 1.0,
+        "equipment_cost_inr": 300000.0,
+        "useful_life_years": 10.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 300000.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Final Assembly",
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 40,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "FA-04",
+        "equipment_name": "Riveting Machines",
+        "quantity": 2.0,
+        "equipment_cost_inr": 250000.0,
+        "useful_life_years": 10.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 500000.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Final Assembly",
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 41,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "FA-05",
+        "equipment_name": "Sealant Dispensing Equipment",
+        "quantity": 1.0,
+        "equipment_cost_inr": 350000.0,
+        "useful_life_years": 8.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 350000.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Final Assembly",
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 42,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "IN-01",
+        "equipment_name": "Wheel Alignment Equipment",
+        "quantity": 1.0,
+        "equipment_cost_inr": 800000.0,
+        "useful_life_years": 10.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 800000.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Inspection",
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 43,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "IN-02",
+        "equipment_name": "Headlight Tester",
+        "quantity": 1.0,
+        "equipment_cost_inr": 80000.0,
+        "useful_life_years": 10.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 80000.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Inspection",
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 44,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "IN-03",
+        "equipment_name": "Air Leakage Test Equipment",
+        "quantity": 1.0,
+        "equipment_cost_inr": 300000.0,
+        "useful_life_years": 10.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 300000.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Inspection",
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 45,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "IN-04",
+        "equipment_name": "Measuring Instruments (set)",
+        "quantity": 1.0,
+        "equipment_cost_inr": 500000.0,
+        "useful_life_years": 8.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 500000.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Inspection",
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 46,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "IN-05",
+        "equipment_name": "CMM (optional)",
+        "quantity": 1.0,
+        "equipment_cost_inr": 3500000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 3500000.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Inspection",
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 47,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-EL-01",
+        "equipment_name": "HT Yard",
+        "quantity": 1.0,
+        "equipment_cost_inr": 5000000.0,
+        "useful_life_years": 25.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 5000000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Electrical",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 48,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-EL-02",
+        "equipment_name": "Transformer",
+        "quantity": 1.0,
+        "equipment_cost_inr": 2500000.0,
+        "useful_life_years": 25.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 2500000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Electrical",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 49,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-EL-03",
+        "equipment_name": "DG Set",
+        "quantity": 1.0,
+        "equipment_cost_inr": 3500000.0,
+        "useful_life_years": 20.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 3500000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Electrical",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 50,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-EL-04",
+        "equipment_name": "LT Panel",
+        "quantity": 1.0,
+        "equipment_cost_inr": 1200000.0,
+        "useful_life_years": 20.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 1200000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Electrical",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 51,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-EL-05",
+        "equipment_name": "PCC Panel",
+        "quantity": 1.0,
+        "equipment_cost_inr": 800000.0,
+        "useful_life_years": 20.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 800000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Electrical",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 52,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-EL-06",
+        "equipment_name": "MCC Panel",
+        "quantity": 1.0,
+        "equipment_cost_inr": 1500000.0,
+        "useful_life_years": 20.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 1500000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Electrical",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 53,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-EL-07",
+        "equipment_name": "APFC Panel",
+        "quantity": 1.0,
+        "equipment_cost_inr": 600000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 600000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Electrical",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 54,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-EL-08",
+        "equipment_name": "Bus Duct",
+        "quantity": 1.0,
+        "equipment_cost_inr": 1200000.0,
+        "useful_life_years": 25.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 1200000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Electrical",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 55,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-EL-09",
+        "equipment_name": "Cable Trays",
+        "quantity": 1.0,
+        "equipment_cost_inr": 800000.0,
+        "useful_life_years": 25.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 800000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Electrical",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 56,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-EL-10",
+        "equipment_name": "Earthing System",
+        "quantity": 1.0,
+        "equipment_cost_inr": 500000.0,
+        "useful_life_years": 25.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 500000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Electrical",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 57,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-EL-11",
+        "equipment_name": "Lightning Protection",
+        "quantity": 1.0,
+        "equipment_cost_inr": 400000.0,
+        "useful_life_years": 25.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 400000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Electrical",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 58,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-CA-01",
+        "equipment_name": "Air Compressor",
+        "quantity": 2.0,
+        "equipment_cost_inr": 1800000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 3600000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Compressed Air",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 59,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-CA-02",
+        "equipment_name": "Air Dryer",
+        "quantity": 1.0,
+        "equipment_cost_inr": 400000.0,
+        "useful_life_years": 12.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 400000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Compressed Air",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 60,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-CA-03",
+        "equipment_name": "Air Receiver",
+        "quantity": 1.0,
+        "equipment_cost_inr": 250000.0,
+        "useful_life_years": 20.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 250000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Compressed Air",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 61,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-CA-04",
+        "equipment_name": "Air Distribution Network",
+        "quantity": 1.0,
+        "equipment_cost_inr": 1200000.0,
+        "useful_life_years": 20.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 1200000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Compressed Air",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 62,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-WT-01",
+        "equipment_name": "Underground Water Tank",
+        "quantity": 1.0,
+        "equipment_cost_inr": 1500000.0,
+        "useful_life_years": 30.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 1500000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Water",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 63,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-WT-02",
+        "equipment_name": "Overhead Tank",
+        "quantity": 1.0,
+        "equipment_cost_inr": 800000.0,
+        "useful_life_years": 25.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 800000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Water",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 64,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-WT-03",
+        "equipment_name": "Pumps (transfer/booster set)",
+        "quantity": 3.0,
+        "equipment_cost_inr": 600000.0,
+        "useful_life_years": 12.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 1800000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Water",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 65,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-WT-04",
+        "equipment_name": "Hydropneumatic System",
+        "quantity": 1.0,
+        "equipment_cost_inr": 700000.0,
+        "useful_life_years": 12.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 700000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Water",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 66,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-FF-01",
+        "equipment_name": "Fire Water Tank",
+        "quantity": 1.0,
+        "equipment_cost_inr": 1200000.0,
+        "useful_life_years": 30.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 1200000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Fire Fighting",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 67,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-FF-02",
+        "equipment_name": "Fire Pump (Electric)",
+        "quantity": 1.0,
+        "equipment_cost_inr": 900000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 900000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Fire Fighting",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 68,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-FF-03",
+        "equipment_name": "Jockey Pump",
+        "quantity": 1.0,
+        "equipment_cost_inr": 150000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 150000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Fire Fighting",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 69,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-FF-04",
+        "equipment_name": "Diesel Fire Pump",
+        "quantity": 1.0,
+        "equipment_cost_inr": 1200000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 1200000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Fire Fighting",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 70,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-FF-05",
+        "equipment_name": "Hydrant Network",
+        "quantity": 1.0,
+        "equipment_cost_inr": 2000000.0,
+        "useful_life_years": 25.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 2000000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Fire Fighting",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 71,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-FF-06",
+        "equipment_name": "Sprinkler Network",
+        "quantity": 1.0,
+        "equipment_cost_inr": 1500000.0,
+        "useful_life_years": 25.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 1500000.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Fire Fighting",
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 72,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-FF-07",
+        "equipment_name": "Hose Reels",
+        "quantity": 10.0,
+        "equipment_cost_inr": 15000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 150000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Fire Fighting",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 73,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-FF-08",
+        "equipment_name": "Fire Extinguishers",
+        "quantity": 30.0,
+        "equipment_cost_inr": 4000.0,
+        "useful_life_years": 5.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 120000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Fire Fighting",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 74,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-HV-01",
+        "equipment_name": "Air Handling Units",
+        "quantity": 2.0,
+        "equipment_cost_inr": 900000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 1800000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - HVAC",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 75,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-HV-02",
+        "equipment_name": "Exhaust Fans",
+        "quantity": 10.0,
+        "equipment_cost_inr": 40000.0,
+        "useful_life_years": 10.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 400000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - HVAC",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 76,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-HV-03",
+        "equipment_name": "Roof Ventilators",
+        "quantity": 20.0,
+        "equipment_cost_inr": 8000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 160000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - HVAC",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 77,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-HV-04",
+        "equipment_name": "Industrial Ventilation System",
+        "quantity": 1.0,
+        "equipment_cost_inr": 1500000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 1500000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - HVAC",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 78,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-PS-01",
+        "equipment_name": "Paint Sludge System",
+        "quantity": 1.0,
+        "equipment_cost_inr": 800000.0,
+        "useful_life_years": 12.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 800000.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Paint Shop",
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 79,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-PS-02",
+        "equipment_name": "VOC Treatment (RTO/Carbon)",
+        "quantity": 1.0,
+        "equipment_cost_inr": 4500000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 4500000.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Paint Shop",
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 80,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-PS-03",
+        "equipment_name": "Dust Collector Filters",
+        "quantity": 1.0,
+        "equipment_cost_inr": 600000.0,
+        "useful_life_years": 10.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 600000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Paint Shop",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 81,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-ES-01",
+        "equipment_name": "ETP",
+        "quantity": 1.0,
+        "equipment_cost_inr": 3500000.0,
+        "useful_life_years": 20.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 3500000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - ETP/STP",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 82,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-ES-02",
+        "equipment_name": "STP",
+        "quantity": 1.0,
+        "equipment_cost_inr": 1800000.0,
+        "useful_life_years": 20.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 1800000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - ETP/STP",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 83,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-ES-03",
+        "equipment_name": "Oil Separator",
+        "quantity": 1.0,
+        "equipment_cost_inr": 300000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 300000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - ETP/STP",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 84,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-ES-04",
+        "equipment_name": "Chemical Dosing System",
+        "quantity": 1.0,
+        "equipment_cost_inr": 250000.0,
+        "useful_life_years": 10.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 250000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - ETP/STP",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 85,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-GS-01",
+        "equipment_name": "CO2 Manifold",
+        "quantity": 1.0,
+        "equipment_cost_inr": 350000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 350000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Gas System",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 86,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-GS-02",
+        "equipment_name": "Argon Manifold",
+        "quantity": 1.0,
+        "equipment_cost_inr": 350000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 350000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Gas System",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 87,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-GS-03",
+        "equipment_name": "Oxygen Manifold",
+        "quantity": 1.0,
+        "equipment_cost_inr": 350000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 350000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Gas System",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 88,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-GS-04",
+        "equipment_name": "Acetylene Manifold",
+        "quantity": 1.0,
+        "equipment_cost_inr": 250000.0,
+        "useful_life_years": 15.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 250000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Gas System",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 89,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-IT-01",
+        "equipment_name": "Server",
+        "quantity": 1.0,
+        "equipment_cost_inr": 500000.0,
+        "useful_life_years": 6.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 500000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - IT Infrastructure",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 90,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-IT-02",
+        "equipment_name": "UPS",
+        "quantity": 1.0,
+        "equipment_cost_inr": 400000.0,
+        "useful_life_years": 8.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 400000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - IT Infrastructure",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 91,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-IT-03",
+        "equipment_name": "CCTV",
+        "quantity": 1.0,
+        "equipment_cost_inr": 800000.0,
+        "useful_life_years": 8.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 800000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - IT Infrastructure",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 92,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-IT-04",
+        "equipment_name": "Access Control",
+        "quantity": 1.0,
+        "equipment_cost_inr": 400000.0,
+        "useful_life_years": 8.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 400000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - IT Infrastructure",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 93,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-IT-05",
+        "equipment_name": "Wi-Fi",
+        "quantity": 1.0,
+        "equipment_cost_inr": 300000.0,
+        "useful_life_years": 6.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 300000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - IT Infrastructure",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 94,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-IT-06",
+        "equipment_name": "PA System",
+        "quantity": 1.0,
+        "equipment_cost_inr": 250000.0,
+        "useful_life_years": 10.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 250000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - IT Infrastructure",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 95,
+        "source_register_id": "MER-001"
+      },
+      {
+        "equipment_id": "UT-IT-07",
+        "equipment_name": "Network Rack",
+        "quantity": 1.0,
+        "equipment_cost_inr": 150000.0,
+        "useful_life_years": 10.0,
+        "installation_year": null,
+        "asset_age_years": null,
+        "remaining_useful_life_years": null,
+        "replacement_percent": null,
+        "replacement_priority": null,
+        "replacement_value_inr": 150000.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - IT Infrastructure",
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "calculation_status": "NULL_INSTALLATION_YEAR_RETAINED",
+        "source_row": 96,
+        "source_register_id": "MER-001"
+      }
+    ],
+    "building_summary": [
+      {
+        "building_id": "BLD-001",
+        "building_name": "Phase-1 Front Shed (B)",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "replacement_value_due_inr": 42045000.0,
+        "critical_assets": 0,
+        "healthy_assets": 0
+      },
+      {
+        "building_id": "BLD-002",
+        "building_name": "Rear Shed (C)",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "replacement_value_due_inr": 67465000.0,
+        "critical_assets": 0,
+        "healthy_assets": 0
+      }
+    ],
+    "department_summary": [
+      {
+        "department_name": "Painting",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 7,
+        "replacement_value_inr": 18800000.0
+      },
+      {
+        "department_name": "Utility - Electrical",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 11,
+        "replacement_value_inr": 18000000.0
+      },
+      {
+        "department_name": "Structural Fabrication",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 10,
+        "replacement_value_inr": 10300000.0
+      },
+      {
+        "department_name": "Material Handling",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 6,
+        "replacement_value_inr": 8940000.0
+      },
+      {
+        "department_name": "Utility - Fire Fighting",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 8,
+        "replacement_value_inr": 7220000.0
+      },
+      {
+        "department_name": "Body Assembly",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 6,
+        "replacement_value_inr": 5900000.0
+      },
+      {
+        "department_name": "Utility - Paint Shop",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 3,
+        "replacement_value_inr": 5900000.0
+      },
+      {
+        "department_name": "Utility - ETP/STP",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 4,
+        "replacement_value_inr": 5850000.0
+      },
+      {
+        "department_name": "Utility - Compressed Air",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 4,
+        "replacement_value_inr": 5450000.0
+      },
+      {
+        "department_name": "Inspection",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 5,
+        "replacement_value_inr": 5180000.0
+      },
+      {
+        "department_name": "Utility - Water",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 4,
+        "replacement_value_inr": 4800000.0
+      },
+      {
+        "department_name": "Utility - HVAC",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 4,
+        "replacement_value_inr": 3860000.0
+      },
+      {
+        "department_name": "Welding",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 7,
+        "replacement_value_inr": 3310000.0
+      },
+      {
+        "department_name": "Utility - IT Infrastructure",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 7,
+        "replacement_value_inr": 2800000.0
+      },
+      {
+        "department_name": "Final Assembly",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 5,
+        "replacement_value_inr": 1900000.0
+      },
+      {
+        "department_name": "Utility - Gas System",
+        "average_asset_age_years": null,
+        "average_remaining_life_years": null,
+        "critical_equipment_count": 0,
+        "equipment_count": 4,
+        "replacement_value_inr": 1300000.0
+      }
+    ],
+    "plant_summary": {
+      "current_year": 2026,
+      "total_equipment": 95,
+      "equipment_with_known_age": 0,
+      "average_asset_age_years": null,
+      "remaining_plant_life_years": null,
+      "total_replacement_value_inr": 109510000.0,
+      "critical_asset_count": 0,
+      "critical_asset_percent": 0.0,
+      "lifecycle_risk_index": "Low",
+      "lifecycle_distribution": {
+        "Unknown": 95
+      }
+    },
+    "five_year_replacement_plan": [],
+    "dashboard": {
+      "cards": [
+        {
+          "label": "Average Asset Age",
+          "value": null
+        },
+        {
+          "label": "Remaining Plant Life",
+          "value": null
+        },
+        {
+          "label": "Total Replacement Value",
+          "value": 109510000.0
+        },
+        {
+          "label": "Critical Asset Count",
+          "value": 0
+        },
+        {
+          "label": "Lifecycle Risk Index",
+          "value": "Low"
+        }
+      ],
+      "lifecycle_distribution": {
+        "Unknown": 95
+      },
+      "five_year_replacement_plan": []
+    }
+  }
+}

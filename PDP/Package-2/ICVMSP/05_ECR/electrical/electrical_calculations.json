@@ -1,0 +1,3106 @@
+{
+  "engine_id": "ELE-001",
+  "title": "Electrical Load Engine",
+  "revision": "Rev-00",
+  "architecture_version": "1.3.0",
+  "architecture_status": "FROZEN",
+  "processing_timestamp": "2026-07-20T14:31:46.686097+05:30",
+  "diversity_factor": 0.8,
+  "transformer_power_factor": 0.9,
+  "dg_power_factor": 0.8,
+  "source_repositories": {
+    "site_master": "04_PMDB/site_master.json",
+    "equipment_master": "04_PMDB/equipment_master.json",
+    "digital_factory_model": "08_Exports/Digital_Factory_Model.json"
+  },
+  "validation": {
+    "equipment_count_expected": 95,
+    "equipment_count_processed": 95,
+    "equipment_with_missing_power": 38,
+    "duplicate_equipment_ids": 0,
+    "missing_building_mapping": 0,
+    "negative_values": 0,
+    "zero_values": 0,
+    "calculation_errors": 0,
+    "shared_equipment": 22,
+    "validation_status": "PASS",
+    "notes": [
+      "Unknown power values were retained as NULL and excluded from connected-load math.",
+      "Shared equipment was split equally across linked buildings for building-level load allocation."
+    ]
+  },
+  "summary": {
+    "engine_id": "ELE-001",
+    "title": "Electrical Load Engine Summary",
+    "revision": "Rev-00",
+    "architecture_version": "1.3.0",
+    "architecture_status": "FROZEN",
+    "processing_timestamp": "2026-07-20T14:31:46.686097+05:30",
+    "diversity_factor": 0.8,
+    "transformer_power_factor": 0.9,
+    "dg_power_factor": 0.8,
+    "source_baselines": {
+      "site_master_register": "SMR-001",
+      "equipment_master_register": "MER-001",
+      "digital_factory_model": "MSL-001",
+      "factory_intelligence_architecture": "1.3.0"
+    },
+    "validation_status": "PASS",
+    "validation": {
+      "equipment_count_expected": 95,
+      "equipment_count_processed": 95,
+      "equipment_with_missing_power": 38,
+      "duplicate_equipment_ids": 0,
+      "missing_building_mapping": 0,
+      "negative_values": 0,
+      "zero_values": 0,
+      "calculation_errors": 0,
+      "shared_equipment": 22,
+      "validation_status": "PASS",
+      "notes": [
+        "Unknown power values were retained as NULL and excluded from connected-load math.",
+        "Shared equipment was split equally across linked buildings for building-level load allocation."
+      ]
+    },
+    "plant_summary": {
+      "total_equipment": 95,
+      "powered_equipment": 57,
+      "equipment_with_missing_power": 38,
+      "shared_equipment": 22,
+      "connected_load_kw": 980.2,
+      "demand_load_kw": 784.16,
+      "required_transformer_kva": 871.29,
+      "recommended_transformer_rating_kva": 1000,
+      "required_dg_kva": 980.2,
+      "recommended_dg_rating_kva": 1000,
+      "largest_consumer_building_id": "BLD-001",
+      "largest_consumer_building_name": "Phase-1 Front Shed (B)",
+      "largest_consumer_connected_load_kw": 491.2,
+      "largest_consumer_demand_load_kw": 392.96
+    },
+    "building_summary": [
+      {
+        "building_id": "BLD-001",
+        "building_name": "Phase-1 Front Shed (B)",
+        "equipment_count": 68,
+        "connected_load_kw": 491.2,
+        "demand_load_kw": 392.96,
+        "transformer_allocation": "Future",
+        "remarks": "Shared equipment allocated equally across linked buildings."
+      },
+      {
+        "building_id": "BLD-002",
+        "building_name": "Rear Shed (C)",
+        "equipment_count": 77,
+        "connected_load_kw": 489.0,
+        "demand_load_kw": 391.2,
+        "transformer_allocation": "Future",
+        "remarks": "Shared equipment allocated equally across linked buildings."
+      }
+    ],
+    "department_summary": [
+      {
+        "department_name": "Painting",
+        "equipment_count": 7,
+        "connected_load_kw": 220.0,
+        "demand_load_kw": 176.0
+      },
+      {
+        "department_name": "Utility - Compressed Air",
+        "equipment_count": 4,
+        "connected_load_kw": 155.0,
+        "demand_load_kw": 124.0
+      },
+      {
+        "department_name": "Welding",
+        "equipment_count": 7,
+        "connected_load_kw": 154.2,
+        "demand_load_kw": 123.36
+      },
+      {
+        "department_name": "Structural Fabrication",
+        "equipment_count": 10,
+        "connected_load_kw": 119.0,
+        "demand_load_kw": 95.2
+      },
+      {
+        "department_name": "Material Handling",
+        "equipment_count": 6,
+        "connected_load_kw": 81.0,
+        "demand_load_kw": 64.8
+      },
+      {
+        "department_name": "Utility - HVAC",
+        "equipment_count": 4,
+        "connected_load_kw": 59.0,
+        "demand_load_kw": 47.2
+      },
+      {
+        "department_name": "Utility - Water",
+        "equipment_count": 4,
+        "connected_load_kw": 55.0,
+        "demand_load_kw": 44.0
+      },
+      {
+        "department_name": "Utility - Fire Fighting",
+        "equipment_count": 8,
+        "connected_load_kw": 50.5,
+        "demand_load_kw": 40.4
+      },
+      {
+        "department_name": "Utility - Paint Shop",
+        "equipment_count": 3,
+        "connected_load_kw": 32.5,
+        "demand_load_kw": 26.0
+      },
+      {
+        "department_name": "Utility - ETP/STP",
+        "equipment_count": 4,
+        "connected_load_kw": 19.5,
+        "demand_load_kw": 15.6
+      },
+      {
+        "department_name": "Body Assembly",
+        "equipment_count": 6,
+        "connected_load_kw": 10.0,
+        "demand_load_kw": 8.0
+      },
+      {
+        "department_name": "Final Assembly",
+        "equipment_count": 5,
+        "connected_load_kw": 10.0,
+        "demand_load_kw": 8.0
+      },
+      {
+        "department_name": "Inspection",
+        "equipment_count": 5,
+        "connected_load_kw": 9.0,
+        "demand_load_kw": 7.2
+      },
+      {
+        "department_name": "Utility - IT Infrastructure",
+        "equipment_count": 7,
+        "connected_load_kw": 5.5,
+        "demand_load_kw": 4.4
+      },
+      {
+        "department_name": "Utility - Electrical",
+        "equipment_count": 11,
+        "connected_load_kw": 0.0,
+        "demand_load_kw": 0.0
+      },
+      {
+        "department_name": "Utility - Gas System",
+        "equipment_count": 4,
+        "connected_load_kw": 0.0,
+        "demand_load_kw": 0.0
+      }
+    ],
+    "executive_dashboard": {
+      "cards": [
+        {
+          "label": "Equipment",
+          "value": 95
+        },
+        {
+          "label": "Connected Load (kW)",
+          "value": "980.2"
+        },
+        {
+          "label": "Demand Load (kW)",
+          "value": "784.16"
+        },
+        {
+          "label": "Recommended Transformer (kVA)",
+          "value": "1000"
+        },
+        {
+          "label": "Recommended DG (kVA)",
+          "value": "1000"
+        }
+      ],
+      "largest_consumer_building": {
+        "building_id": "BLD-001",
+        "building_name": "Phase-1 Front Shed (B)",
+        "connected_load_kw": 491.2,
+        "demand_load_kw": 392.96
+      },
+      "chart_data": {
+        "building_loads": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "connected_load_kw": 491.2,
+            "demand_load_kw": 392.96
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "connected_load_kw": 489.0,
+            "demand_load_kw": 391.2
+          }
+        ],
+        "department_loads": [
+          {
+            "department_name": "Painting",
+            "connected_load_kw": 220.0,
+            "demand_load_kw": 176.0
+          },
+          {
+            "department_name": "Utility - Compressed Air",
+            "connected_load_kw": 155.0,
+            "demand_load_kw": 124.0
+          },
+          {
+            "department_name": "Welding",
+            "connected_load_kw": 154.2,
+            "demand_load_kw": 123.36
+          },
+          {
+            "department_name": "Structural Fabrication",
+            "connected_load_kw": 119.0,
+            "demand_load_kw": 95.2
+          },
+          {
+            "department_name": "Material Handling",
+            "connected_load_kw": 81.0,
+            "demand_load_kw": 64.8
+          },
+          {
+            "department_name": "Utility - HVAC",
+            "connected_load_kw": 59.0,
+            "demand_load_kw": 47.2
+          },
+          {
+            "department_name": "Utility - Water",
+            "connected_load_kw": 55.0,
+            "demand_load_kw": 44.0
+          },
+          {
+            "department_name": "Utility - Fire Fighting",
+            "connected_load_kw": 50.5,
+            "demand_load_kw": 40.4
+          },
+          {
+            "department_name": "Utility - Paint Shop",
+            "connected_load_kw": 32.5,
+            "demand_load_kw": 26.0
+          },
+          {
+            "department_name": "Utility - ETP/STP",
+            "connected_load_kw": 19.5,
+            "demand_load_kw": 15.6
+          },
+          {
+            "department_name": "Body Assembly",
+            "connected_load_kw": 10.0,
+            "demand_load_kw": 8.0
+          },
+          {
+            "department_name": "Final Assembly",
+            "connected_load_kw": 10.0,
+            "demand_load_kw": 8.0
+          },
+          {
+            "department_name": "Inspection",
+            "connected_load_kw": 9.0,
+            "demand_load_kw": 7.2
+          },
+          {
+            "department_name": "Utility - IT Infrastructure",
+            "connected_load_kw": 5.5,
+            "demand_load_kw": 4.4
+          },
+          {
+            "department_name": "Utility - Electrical",
+            "connected_load_kw": 0.0,
+            "demand_load_kw": 0.0
+          },
+          {
+            "department_name": "Utility - Gas System",
+            "connected_load_kw": 0.0,
+            "demand_load_kw": 0.0
+          }
+        ]
+      }
+    },
+    "source_repositories": {
+      "site_master": "PDP/Package-2/ICVMSP/04_PMDB/site_master.json",
+      "equipment_master": "PDP/Package-2/ICVMSP/04_PMDB/equipment_master.json",
+      "digital_factory_model": "PDP/Package-2/ICVMSP/08_Exports/Digital_Factory_Model.json"
+    },
+    "building_lookup": {
+      "BLD-001": "Phase-1 Front Shed (B)",
+      "BLD-002": "Rear Shed (C)"
+    }
+  },
+  "calculations": {
+    "engine_id": "ELE-001",
+    "processing_timestamp": "2026-07-20T14:31:46.686097+05:30",
+    "diversity_factor": 0.8,
+    "transformer_power_factor": 0.9,
+    "dg_power_factor": 0.8,
+    "equipment_records": [
+      {
+        "equipment_id": "SF-01",
+        "equipment_name": "CNC Plasma Cutting Machine",
+        "category": "Structural Fabrication",
+        "area_building": "Fabrication Shop",
+        "quantity": 2.0,
+        "power_requirement_kw": 15.0,
+        "connected_load_kw": 30.0,
+        "demand_load_kw": 24.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 30.0,
+            "allocated_demand_load_kw": 24.0
+          }
+        ],
+        "source_row": 2,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-02",
+        "equipment_name": "Fiber Laser Cutting Machine (optional)",
+        "category": "Structural Fabrication",
+        "area_building": "Fabrication Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": 25.0,
+        "connected_load_kw": 25.0,
+        "demand_load_kw": 20.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 25.0,
+            "allocated_demand_load_kw": 20.0
+          }
+        ],
+        "source_row": 3,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-03",
+        "equipment_name": "Hydraulic Shearing Machine",
+        "category": "Structural Fabrication",
+        "area_building": "Fabrication Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": 11.0,
+        "connected_load_kw": 11.0,
+        "demand_load_kw": 8.8,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 11.0,
+            "allocated_demand_load_kw": 8.8
+          }
+        ],
+        "source_row": 4,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-04",
+        "equipment_name": "CNC Press Brake",
+        "category": "Structural Fabrication",
+        "area_building": "Fabrication Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": 15.0,
+        "connected_load_kw": 15.0,
+        "demand_load_kw": 12.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 15.0,
+            "allocated_demand_load_kw": 12.0
+          }
+        ],
+        "source_row": 5,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-05",
+        "equipment_name": "Plate Rolling Machine",
+        "category": "Structural Fabrication",
+        "area_building": "Fabrication Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": 11.0,
+        "connected_load_kw": 11.0,
+        "demand_load_kw": 8.8,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 11.0,
+            "allocated_demand_load_kw": 8.8
+          }
+        ],
+        "source_row": 6,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-06",
+        "equipment_name": "Pipe Bending Machine",
+        "category": "Structural Fabrication",
+        "area_building": "Fabrication Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": 7.5,
+        "connected_load_kw": 7.5,
+        "demand_load_kw": 6.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 7.5,
+            "allocated_demand_load_kw": 6.0
+          }
+        ],
+        "source_row": 7,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-07",
+        "equipment_name": "Tube Cutting Machine",
+        "category": "Structural Fabrication",
+        "area_building": "Fabrication Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": 5.5,
+        "connected_load_kw": 5.5,
+        "demand_load_kw": 4.4,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 5.5,
+            "allocated_demand_load_kw": 4.4
+          }
+        ],
+        "source_row": 8,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-08",
+        "equipment_name": "Section Cutting Saw",
+        "category": "Structural Fabrication",
+        "area_building": "Fabrication Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": 5.5,
+        "connected_load_kw": 5.5,
+        "demand_load_kw": 4.4,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 5.5,
+            "allocated_demand_load_kw": 4.4
+          }
+        ],
+        "source_row": 9,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-09",
+        "equipment_name": "Iron Worker Machine",
+        "category": "Structural Fabrication",
+        "area_building": "Fabrication Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": 5.5,
+        "connected_load_kw": 5.5,
+        "demand_load_kw": 4.4,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 5.5,
+            "allocated_demand_load_kw": 4.4
+          }
+        ],
+        "source_row": 10,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-10",
+        "equipment_name": "Drill Machine",
+        "category": "Structural Fabrication",
+        "area_building": "Fabrication Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": 3.0,
+        "connected_load_kw": 3.0,
+        "demand_load_kw": 2.4,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 3.0,
+            "allocated_demand_load_kw": 2.4
+          }
+        ],
+        "source_row": 11,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "WL-01",
+        "equipment_name": "MIG Welding Machine",
+        "category": "Welding",
+        "area_building": "Welding Shop",
+        "quantity": 4.0,
+        "power_requirement_kw": 15.0,
+        "connected_load_kw": 60.0,
+        "demand_load_kw": 48.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 60.0,
+            "allocated_demand_load_kw": 48.0
+          }
+        ],
+        "source_row": 12,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "WL-02",
+        "equipment_name": "TIG Welding Machine",
+        "category": "Welding",
+        "area_building": "Welding Shop",
+        "quantity": 2.0,
+        "power_requirement_kw": 10.0,
+        "connected_load_kw": 20.0,
+        "demand_load_kw": 16.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 20.0,
+            "allocated_demand_load_kw": 16.0
+          }
+        ],
+        "source_row": 13,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "WL-03",
+        "equipment_name": "Spot Welding Machine",
+        "category": "Welding",
+        "area_building": "Welding Shop",
+        "quantity": 2.0,
+        "power_requirement_kw": 25.0,
+        "connected_load_kw": 50.0,
+        "demand_load_kw": 40.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 50.0,
+            "allocated_demand_load_kw": 40.0
+          }
+        ],
+        "source_row": 14,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "WL-04",
+        "equipment_name": "Stud Welding Machine",
+        "category": "Welding",
+        "area_building": "Welding Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": 8.0,
+        "connected_load_kw": 8.0,
+        "demand_load_kw": 6.4,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 8.0,
+            "allocated_demand_load_kw": 6.4
+          }
+        ],
+        "source_row": 15,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "WL-05",
+        "equipment_name": "Welding Positioner",
+        "category": "Welding",
+        "area_building": "Welding Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": 2.2,
+        "connected_load_kw": 2.2,
+        "demand_load_kw": 1.76,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 2.2,
+            "allocated_demand_load_kw": 1.76
+          }
+        ],
+        "source_row": 16,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "WL-06",
+        "equipment_name": "Welding Rotator",
+        "category": "Welding",
+        "area_building": "Welding Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": 3.0,
+        "connected_load_kw": 3.0,
+        "demand_load_kw": 2.4,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 3.0,
+            "allocated_demand_load_kw": 2.4
+          }
+        ],
+        "source_row": 17,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "WL-07",
+        "equipment_name": "Welding Fume Extraction Units",
+        "category": "Welding",
+        "area_building": "Welding Shop",
+        "quantity": 2.0,
+        "power_requirement_kw": 5.5,
+        "connected_load_kw": 11.0,
+        "demand_load_kw": 8.8,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 11.0,
+            "allocated_demand_load_kw": 8.8
+          }
+        ],
+        "source_row": 18,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "BA-01",
+        "equipment_name": "Assembly Fixtures (set)",
+        "category": "Body Assembly",
+        "area_building": "Assembly Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 19,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "BA-02",
+        "equipment_name": "Chassis Alignment Jig",
+        "category": "Body Assembly",
+        "area_building": "Assembly Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 20,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "BA-03",
+        "equipment_name": "Roof Assembly Jig",
+        "category": "Body Assembly",
+        "area_building": "Assembly Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 21,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "BA-04",
+        "equipment_name": "Side Panel Fixture",
+        "category": "Body Assembly",
+        "area_building": "Assembly Shop",
+        "quantity": 2.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 22,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "BA-05",
+        "equipment_name": "Floor Assembly Fixture",
+        "category": "Body Assembly",
+        "area_building": "Assembly Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 23,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "BA-06",
+        "equipment_name": "Lifting Gantries",
+        "category": "Body Assembly",
+        "area_building": "Assembly Shop",
+        "quantity": 2.0,
+        "power_requirement_kw": 5.0,
+        "connected_load_kw": 10.0,
+        "demand_load_kw": 8.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 10.0,
+            "allocated_demand_load_kw": 8.0
+          }
+        ],
+        "source_row": 24,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "PT-01",
+        "equipment_name": "Pretreatment Tank (7-stage)",
+        "category": "Painting",
+        "area_building": "Paint Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": 10.0,
+        "connected_load_kw": 10.0,
+        "demand_load_kw": 8.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 10.0,
+            "allocated_demand_load_kw": 8.0
+          }
+        ],
+        "source_row": 25,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "PT-02",
+        "equipment_name": "Dip Painting Tank (E-coat)",
+        "category": "Painting",
+        "area_building": "Paint Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": 20.0,
+        "connected_load_kw": 20.0,
+        "demand_load_kw": 16.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 20.0,
+            "allocated_demand_load_kw": 16.0
+          }
+        ],
+        "source_row": 26,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "PT-03",
+        "equipment_name": "Drying Oven",
+        "category": "Painting",
+        "area_building": "Paint Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": 80.0,
+        "connected_load_kw": 80.0,
+        "demand_load_kw": 64.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 80.0,
+            "allocated_demand_load_kw": 64.0
+          }
+        ],
+        "source_row": 27,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "PT-04",
+        "equipment_name": "Paint Booth (bus size, downdraft)",
+        "category": "Painting",
+        "area_building": "Paint Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": 30.0,
+        "connected_load_kw": 30.0,
+        "demand_load_kw": 24.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 30.0,
+            "allocated_demand_load_kw": 24.0
+          }
+        ],
+        "source_row": 28,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "PT-05",
+        "equipment_name": "Baking Oven",
+        "category": "Painting",
+        "area_building": "Paint Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": 60.0,
+        "connected_load_kw": 60.0,
+        "demand_load_kw": 48.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 60.0,
+            "allocated_demand_load_kw": 48.0
+          }
+        ],
+        "source_row": 29,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "PT-06",
+        "equipment_name": "Air Handling Unit (Paint Shop)",
+        "category": "Painting",
+        "area_building": "Paint Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": 15.0,
+        "connected_load_kw": 15.0,
+        "demand_load_kw": 12.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 15.0,
+            "allocated_demand_load_kw": 12.0
+          }
+        ],
+        "source_row": 30,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "PT-07",
+        "equipment_name": "Paint Mixing Room Equipment",
+        "category": "Painting",
+        "area_building": "Paint Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": 5.0,
+        "connected_load_kw": 5.0,
+        "demand_load_kw": 4.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 5.0,
+            "allocated_demand_load_kw": 4.0
+          }
+        ],
+        "source_row": 31,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "MH-01",
+        "equipment_name": "EOT Crane",
+        "category": "Material Handling",
+        "area_building": "Fabrication & Assembly Shop",
+        "quantity": 2.0,
+        "power_requirement_kw": 15.0,
+        "connected_load_kw": 30.0,
+        "demand_load_kw": 24.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 15.0,
+            "allocated_demand_load_kw": 12.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 15.0,
+            "allocated_demand_load_kw": 12.0
+          }
+        ],
+        "source_row": 32,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "MH-02",
+        "equipment_name": "Jib Crane",
+        "category": "Material Handling",
+        "area_building": "Welding Shop",
+        "quantity": 3.0,
+        "power_requirement_kw": 3.0,
+        "connected_load_kw": 9.0,
+        "demand_load_kw": 7.2,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 9.0,
+            "allocated_demand_load_kw": 7.2
+          }
+        ],
+        "source_row": 33,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "MH-03",
+        "equipment_name": "Forklift",
+        "category": "Material Handling",
+        "area_building": "Plant-wide (Yard)",
+        "quantity": 2.0,
+        "power_requirement_kw": 15.0,
+        "connected_load_kw": 30.0,
+        "demand_load_kw": 24.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 15.0,
+            "allocated_demand_load_kw": 12.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 15.0,
+            "allocated_demand_load_kw": 12.0
+          }
+        ],
+        "source_row": 34,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "MH-04",
+        "equipment_name": "Electric Pallet Truck",
+        "category": "Material Handling",
+        "area_building": "Plant-wide",
+        "quantity": 3.0,
+        "power_requirement_kw": 2.0,
+        "connected_load_kw": 6.0,
+        "demand_load_kw": 4.8,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 3.0,
+            "allocated_demand_load_kw": 2.4
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 3.0,
+            "allocated_demand_load_kw": 2.4
+          }
+        ],
+        "source_row": 35,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "MH-05",
+        "equipment_name": "Hydraulic Trolley",
+        "category": "Material Handling",
+        "area_building": "Plant-wide",
+        "quantity": 4.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 36,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "MH-06",
+        "equipment_name": "Roller Conveyor",
+        "category": "Material Handling",
+        "area_building": "Assembly Shop",
+        "quantity": 3.0,
+        "power_requirement_kw": 2.0,
+        "connected_load_kw": 6.0,
+        "demand_load_kw": 4.8,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 6.0,
+            "allocated_demand_load_kw": 4.8
+          }
+        ],
+        "source_row": 37,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "FA-01",
+        "equipment_name": "Pneumatic Tool System",
+        "category": "Final Assembly",
+        "area_building": "Final Assembly Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 38,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "FA-02",
+        "equipment_name": "Torque Wrenches (calibrated set)",
+        "category": "Final Assembly",
+        "area_building": "Final Assembly Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 39,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "FA-03",
+        "equipment_name": "Glass Installation Equipment",
+        "category": "Final Assembly",
+        "area_building": "Final Assembly Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": 2.0,
+        "connected_load_kw": 2.0,
+        "demand_load_kw": 1.6,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 2.0,
+            "allocated_demand_load_kw": 1.6
+          }
+        ],
+        "source_row": 40,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "FA-04",
+        "equipment_name": "Riveting Machines",
+        "category": "Final Assembly",
+        "area_building": "Final Assembly Shop",
+        "quantity": 2.0,
+        "power_requirement_kw": 3.0,
+        "connected_load_kw": 6.0,
+        "demand_load_kw": 4.8,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 6.0,
+            "allocated_demand_load_kw": 4.8
+          }
+        ],
+        "source_row": 41,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "FA-05",
+        "equipment_name": "Sealant Dispensing Equipment",
+        "category": "Final Assembly",
+        "area_building": "Final Assembly Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": 2.0,
+        "connected_load_kw": 2.0,
+        "demand_load_kw": 1.6,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 2.0,
+            "allocated_demand_load_kw": 1.6
+          }
+        ],
+        "source_row": 42,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "IN-01",
+        "equipment_name": "Wheel Alignment Equipment",
+        "category": "Inspection",
+        "area_building": "Inspection Bay",
+        "quantity": 1.0,
+        "power_requirement_kw": 3.0,
+        "connected_load_kw": 3.0,
+        "demand_load_kw": 2.4,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 3.0,
+            "allocated_demand_load_kw": 2.4
+          }
+        ],
+        "source_row": 43,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "IN-02",
+        "equipment_name": "Headlight Tester",
+        "category": "Inspection",
+        "area_building": "Inspection Bay",
+        "quantity": 1.0,
+        "power_requirement_kw": 1.0,
+        "connected_load_kw": 1.0,
+        "demand_load_kw": 0.8,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 1.0,
+            "allocated_demand_load_kw": 0.8
+          }
+        ],
+        "source_row": 44,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "IN-03",
+        "equipment_name": "Air Leakage Test Equipment",
+        "category": "Inspection",
+        "area_building": "Inspection Bay",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 45,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "IN-04",
+        "equipment_name": "Measuring Instruments (set)",
+        "category": "Inspection",
+        "area_building": "Inspection Bay",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 46,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "IN-05",
+        "equipment_name": "CMM (optional)",
+        "category": "Inspection",
+        "area_building": "Inspection Bay",
+        "quantity": 1.0,
+        "power_requirement_kw": 5.0,
+        "connected_load_kw": 5.0,
+        "demand_load_kw": 4.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 5.0,
+            "allocated_demand_load_kw": 4.0
+          }
+        ],
+        "source_row": 47,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-EL-01",
+        "equipment_name": "HT Yard",
+        "category": "Utility - Electrical",
+        "area_building": "Substation/Utility Yard",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 48,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "UT-EL-02",
+        "equipment_name": "Transformer",
+        "category": "Utility - Electrical",
+        "area_building": "Substation",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 49,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "UT-EL-03",
+        "equipment_name": "DG Set",
+        "category": "Utility - Electrical",
+        "area_building": "DG Yard",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 50,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "UT-EL-04",
+        "equipment_name": "LT Panel",
+        "category": "Utility - Electrical",
+        "area_building": "Substation",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 51,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "UT-EL-05",
+        "equipment_name": "PCC Panel",
+        "category": "Utility - Electrical",
+        "area_building": "Substation",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 52,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "UT-EL-06",
+        "equipment_name": "MCC Panel",
+        "category": "Utility - Electrical",
+        "area_building": "Substation",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 53,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "UT-EL-07",
+        "equipment_name": "APFC Panel",
+        "category": "Utility - Electrical",
+        "area_building": "Substation",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 54,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "UT-EL-08",
+        "equipment_name": "Bus Duct",
+        "category": "Utility - Electrical",
+        "area_building": "Substation to LT Panel",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 55,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "UT-EL-09",
+        "equipment_name": "Cable Trays",
+        "category": "Utility - Electrical",
+        "area_building": "Plant-wide",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 56,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "UT-EL-10",
+        "equipment_name": "Earthing System",
+        "category": "Utility - Electrical",
+        "area_building": "Plant-wide",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 57,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "UT-EL-11",
+        "equipment_name": "Lightning Protection",
+        "category": "Utility - Electrical",
+        "area_building": "Plant-wide (Roof)",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 58,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "UT-CA-01",
+        "equipment_name": "Air Compressor",
+        "category": "Utility - Compressed Air",
+        "area_building": "Compressor Room",
+        "quantity": 2.0,
+        "power_requirement_kw": 75.0,
+        "connected_load_kw": 150.0,
+        "demand_load_kw": 120.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 75.0,
+            "allocated_demand_load_kw": 60.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 75.0,
+            "allocated_demand_load_kw": 60.0
+          }
+        ],
+        "source_row": 59,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-CA-02",
+        "equipment_name": "Air Dryer",
+        "category": "Utility - Compressed Air",
+        "area_building": "Compressor Room",
+        "quantity": 1.0,
+        "power_requirement_kw": 5.0,
+        "connected_load_kw": 5.0,
+        "demand_load_kw": 4.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 2.5,
+            "allocated_demand_load_kw": 2.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 2.5,
+            "allocated_demand_load_kw": 2.0
+          }
+        ],
+        "source_row": 60,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-CA-03",
+        "equipment_name": "Air Receiver",
+        "category": "Utility - Compressed Air",
+        "area_building": "Compressor Room",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 61,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "UT-CA-04",
+        "equipment_name": "Air Distribution Network",
+        "category": "Utility - Compressed Air",
+        "area_building": "Plant-wide",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 62,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "UT-WT-01",
+        "equipment_name": "Underground Water Tank",
+        "category": "Utility - Water",
+        "area_building": "Utility Yard",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 63,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "UT-WT-02",
+        "equipment_name": "Overhead Tank",
+        "category": "Utility - Water",
+        "area_building": "Utility Yard",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 64,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "UT-WT-03",
+        "equipment_name": "Pumps (transfer/booster set)",
+        "category": "Utility - Water",
+        "area_building": "Pump House",
+        "quantity": 3.0,
+        "power_requirement_kw": 15.0,
+        "connected_load_kw": 45.0,
+        "demand_load_kw": 36.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 22.5,
+            "allocated_demand_load_kw": 18.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 22.5,
+            "allocated_demand_load_kw": 18.0
+          }
+        ],
+        "source_row": 65,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-WT-04",
+        "equipment_name": "Hydropneumatic System",
+        "category": "Utility - Water",
+        "area_building": "Pump House",
+        "quantity": 1.0,
+        "power_requirement_kw": 10.0,
+        "connected_load_kw": 10.0,
+        "demand_load_kw": 8.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 5.0,
+            "allocated_demand_load_kw": 4.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 5.0,
+            "allocated_demand_load_kw": 4.0
+          }
+        ],
+        "source_row": 66,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-FF-01",
+        "equipment_name": "Fire Water Tank",
+        "category": "Utility - Fire Fighting",
+        "area_building": "Utility Yard",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 67,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "UT-FF-02",
+        "equipment_name": "Fire Pump (Electric)",
+        "category": "Utility - Fire Fighting",
+        "area_building": "Pump House",
+        "quantity": 1.0,
+        "power_requirement_kw": 45.0,
+        "connected_load_kw": 45.0,
+        "demand_load_kw": 36.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 22.5,
+            "allocated_demand_load_kw": 18.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 22.5,
+            "allocated_demand_load_kw": 18.0
+          }
+        ],
+        "source_row": 68,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-FF-03",
+        "equipment_name": "Jockey Pump",
+        "category": "Utility - Fire Fighting",
+        "area_building": "Pump House",
+        "quantity": 1.0,
+        "power_requirement_kw": 5.5,
+        "connected_load_kw": 5.5,
+        "demand_load_kw": 4.4,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 2.75,
+            "allocated_demand_load_kw": 2.2
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 2.75,
+            "allocated_demand_load_kw": 2.2
+          }
+        ],
+        "source_row": 69,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-FF-04",
+        "equipment_name": "Diesel Fire Pump",
+        "category": "Utility - Fire Fighting",
+        "area_building": "Pump House",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 70,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "UT-FF-05",
+        "equipment_name": "Hydrant Network",
+        "category": "Utility - Fire Fighting",
+        "area_building": "Plant-wide",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 71,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "UT-FF-06",
+        "equipment_name": "Sprinkler Network",
+        "category": "Utility - Fire Fighting",
+        "area_building": "Paint Shop/Warehouse",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 72,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "UT-FF-07",
+        "equipment_name": "Hose Reels",
+        "category": "Utility - Fire Fighting",
+        "area_building": "Plant-wide",
+        "quantity": 10.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 73,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "UT-FF-08",
+        "equipment_name": "Fire Extinguishers",
+        "category": "Utility - Fire Fighting",
+        "area_building": "Plant-wide",
+        "quantity": 30.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 74,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "UT-HV-01",
+        "equipment_name": "Air Handling Units",
+        "category": "Utility - HVAC",
+        "area_building": "Plant-wide",
+        "quantity": 2.0,
+        "power_requirement_kw": 11.0,
+        "connected_load_kw": 22.0,
+        "demand_load_kw": 17.6,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 11.0,
+            "allocated_demand_load_kw": 8.8
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 11.0,
+            "allocated_demand_load_kw": 8.8
+          }
+        ],
+        "source_row": 75,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-HV-02",
+        "equipment_name": "Exhaust Fans",
+        "category": "Utility - HVAC",
+        "area_building": "Plant-wide",
+        "quantity": 10.0,
+        "power_requirement_kw": 2.2,
+        "connected_load_kw": 22.0,
+        "demand_load_kw": 17.6,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 11.0,
+            "allocated_demand_load_kw": 8.8
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 11.0,
+            "allocated_demand_load_kw": 8.8
+          }
+        ],
+        "source_row": 76,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-HV-03",
+        "equipment_name": "Roof Ventilators",
+        "category": "Utility - HVAC",
+        "area_building": "Plant-wide (Roof)",
+        "quantity": 20.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 77,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "UT-HV-04",
+        "equipment_name": "Industrial Ventilation System",
+        "category": "Utility - HVAC",
+        "area_building": "Plant-wide",
+        "quantity": 1.0,
+        "power_requirement_kw": 15.0,
+        "connected_load_kw": 15.0,
+        "demand_load_kw": 12.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 7.5,
+            "allocated_demand_load_kw": 6.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 7.5,
+            "allocated_demand_load_kw": 6.0
+          }
+        ],
+        "source_row": 78,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-PS-01",
+        "equipment_name": "Paint Sludge System",
+        "category": "Utility - Paint Shop",
+        "area_building": "Paint Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": 5.0,
+        "connected_load_kw": 5.0,
+        "demand_load_kw": 4.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 5.0,
+            "allocated_demand_load_kw": 4.0
+          }
+        ],
+        "source_row": 79,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-PS-02",
+        "equipment_name": "VOC Treatment (RTO/Carbon)",
+        "category": "Utility - Paint Shop",
+        "area_building": "Paint Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": 20.0,
+        "connected_load_kw": 20.0,
+        "demand_load_kw": 16.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 20.0,
+            "allocated_demand_load_kw": 16.0
+          }
+        ],
+        "source_row": 80,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-PS-03",
+        "equipment_name": "Dust Collector Filters",
+        "category": "Utility - Paint Shop",
+        "area_building": "Fabrication/Paint Shop",
+        "quantity": 1.0,
+        "power_requirement_kw": 7.5,
+        "connected_load_kw": 7.5,
+        "demand_load_kw": 6.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 3.75,
+            "allocated_demand_load_kw": 3.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 3.75,
+            "allocated_demand_load_kw": 3.0
+          }
+        ],
+        "source_row": 81,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-ES-01",
+        "equipment_name": "ETP",
+        "category": "Utility - ETP/STP",
+        "area_building": "Utility Yard",
+        "quantity": 1.0,
+        "power_requirement_kw": 10.0,
+        "connected_load_kw": 10.0,
+        "demand_load_kw": 8.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 5.0,
+            "allocated_demand_load_kw": 4.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 5.0,
+            "allocated_demand_load_kw": 4.0
+          }
+        ],
+        "source_row": 82,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-ES-02",
+        "equipment_name": "STP",
+        "category": "Utility - ETP/STP",
+        "area_building": "Utility Yard",
+        "quantity": 1.0,
+        "power_requirement_kw": 7.5,
+        "connected_load_kw": 7.5,
+        "demand_load_kw": 6.0,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 3.75,
+            "allocated_demand_load_kw": 3.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 3.75,
+            "allocated_demand_load_kw": 3.0
+          }
+        ],
+        "source_row": 83,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-ES-03",
+        "equipment_name": "Oil Separator",
+        "category": "Utility - ETP/STP",
+        "area_building": "Utility Yard",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 84,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "UT-ES-04",
+        "equipment_name": "Chemical Dosing System",
+        "category": "Utility - ETP/STP",
+        "area_building": "Utility Yard",
+        "quantity": 1.0,
+        "power_requirement_kw": 2.0,
+        "connected_load_kw": 2.0,
+        "demand_load_kw": 1.6,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 1.0,
+            "allocated_demand_load_kw": 0.8
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 1.0,
+            "allocated_demand_load_kw": 0.8
+          }
+        ],
+        "source_row": 85,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-GS-01",
+        "equipment_name": "CO2 Manifold",
+        "category": "Utility - Gas System",
+        "area_building": "Gas Yard",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 86,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "UT-GS-02",
+        "equipment_name": "Argon Manifold",
+        "category": "Utility - Gas System",
+        "area_building": "Gas Yard",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 87,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "UT-GS-03",
+        "equipment_name": "Oxygen Manifold",
+        "category": "Utility - Gas System",
+        "area_building": "Gas Yard",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 88,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "UT-GS-04",
+        "equipment_name": "Acetylene Manifold",
+        "category": "Utility - Gas System",
+        "area_building": "Gas Yard",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 89,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "UT-IT-01",
+        "equipment_name": "Server",
+        "category": "Utility - IT Infrastructure",
+        "area_building": "Server Room",
+        "quantity": 1.0,
+        "power_requirement_kw": 2.0,
+        "connected_load_kw": 2.0,
+        "demand_load_kw": 1.6,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 1.0,
+            "allocated_demand_load_kw": 0.8
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 1.0,
+            "allocated_demand_load_kw": 0.8
+          }
+        ],
+        "source_row": 90,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-IT-02",
+        "equipment_name": "UPS",
+        "category": "Utility - IT Infrastructure",
+        "area_building": "Server Room",
+        "quantity": 1.0,
+        "power_requirement_kw": null,
+        "connected_load_kw": null,
+        "demand_load_kw": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_row": 91,
+        "source_register_id": "MER-001",
+        "calculation_status": "NULL_POWER_RETAINED"
+      },
+      {
+        "equipment_id": "UT-IT-03",
+        "equipment_name": "CCTV",
+        "category": "Utility - IT Infrastructure",
+        "area_building": "Plant-wide",
+        "quantity": 1.0,
+        "power_requirement_kw": 1.0,
+        "connected_load_kw": 1.0,
+        "demand_load_kw": 0.8,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 0.5,
+            "allocated_demand_load_kw": 0.4
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 0.5,
+            "allocated_demand_load_kw": 0.4
+          }
+        ],
+        "source_row": 92,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-IT-04",
+        "equipment_name": "Access Control",
+        "category": "Utility - IT Infrastructure",
+        "area_building": "Plant entry points",
+        "quantity": 1.0,
+        "power_requirement_kw": 0.5,
+        "connected_load_kw": 0.5,
+        "demand_load_kw": 0.4,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 0.25,
+            "allocated_demand_load_kw": 0.2
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 0.25,
+            "allocated_demand_load_kw": 0.2
+          }
+        ],
+        "source_row": 93,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-IT-05",
+        "equipment_name": "Wi-Fi",
+        "category": "Utility - IT Infrastructure",
+        "area_building": "Plant-wide",
+        "quantity": 1.0,
+        "power_requirement_kw": 0.5,
+        "connected_load_kw": 0.5,
+        "demand_load_kw": 0.4,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 0.25,
+            "allocated_demand_load_kw": 0.2
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 0.25,
+            "allocated_demand_load_kw": 0.2
+          }
+        ],
+        "source_row": 94,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-IT-06",
+        "equipment_name": "PA System",
+        "category": "Utility - IT Infrastructure",
+        "area_building": "Plant-wide",
+        "quantity": 1.0,
+        "power_requirement_kw": 1.0,
+        "connected_load_kw": 1.0,
+        "demand_load_kw": 0.8,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 0.5,
+            "allocated_demand_load_kw": 0.4
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 0.5,
+            "allocated_demand_load_kw": 0.4
+          }
+        ],
+        "source_row": 95,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-IT-07",
+        "equipment_name": "Network Rack",
+        "category": "Utility - IT Infrastructure",
+        "area_building": "Server Room",
+        "quantity": 1.0,
+        "power_requirement_kw": 0.5,
+        "connected_load_kw": 0.5,
+        "demand_load_kw": 0.4,
+        "demand_factor": 0.8,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_kw": 0.25,
+            "allocated_demand_load_kw": 0.2
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_kw": 0.25,
+            "allocated_demand_load_kw": 0.2
+          }
+        ],
+        "source_row": 96,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      }
+    ],
+    "building_summary": [
+      {
+        "building_id": "BLD-001",
+        "building_name": "Phase-1 Front Shed (B)",
+        "equipment_count": 68,
+        "connected_load_kw": 491.2,
+        "demand_load_kw": 392.96,
+        "transformer_allocation": "Future",
+        "remarks": "Shared equipment allocated equally across linked buildings."
+      },
+      {
+        "building_id": "BLD-002",
+        "building_name": "Rear Shed (C)",
+        "equipment_count": 77,
+        "connected_load_kw": 489.0,
+        "demand_load_kw": 391.2,
+        "transformer_allocation": "Future",
+        "remarks": "Shared equipment allocated equally across linked buildings."
+      }
+    ],
+    "department_summary": [
+      {
+        "department_name": "Painting",
+        "equipment_count": 7,
+        "connected_load_kw": 220.0,
+        "demand_load_kw": 176.0
+      },
+      {
+        "department_name": "Utility - Compressed Air",
+        "equipment_count": 4,
+        "connected_load_kw": 155.0,
+        "demand_load_kw": 124.0
+      },
+      {
+        "department_name": "Welding",
+        "equipment_count": 7,
+        "connected_load_kw": 154.2,
+        "demand_load_kw": 123.36
+      },
+      {
+        "department_name": "Structural Fabrication",
+        "equipment_count": 10,
+        "connected_load_kw": 119.0,
+        "demand_load_kw": 95.2
+      },
+      {
+        "department_name": "Material Handling",
+        "equipment_count": 6,
+        "connected_load_kw": 81.0,
+        "demand_load_kw": 64.8
+      },
+      {
+        "department_name": "Utility - HVAC",
+        "equipment_count": 4,
+        "connected_load_kw": 59.0,
+        "demand_load_kw": 47.2
+      },
+      {
+        "department_name": "Utility - Water",
+        "equipment_count": 4,
+        "connected_load_kw": 55.0,
+        "demand_load_kw": 44.0
+      },
+      {
+        "department_name": "Utility - Fire Fighting",
+        "equipment_count": 8,
+        "connected_load_kw": 50.5,
+        "demand_load_kw": 40.4
+      },
+      {
+        "department_name": "Utility - Paint Shop",
+        "equipment_count": 3,
+        "connected_load_kw": 32.5,
+        "demand_load_kw": 26.0
+      },
+      {
+        "department_name": "Utility - ETP/STP",
+        "equipment_count": 4,
+        "connected_load_kw": 19.5,
+        "demand_load_kw": 15.6
+      },
+      {
+        "department_name": "Body Assembly",
+        "equipment_count": 6,
+        "connected_load_kw": 10.0,
+        "demand_load_kw": 8.0
+      },
+      {
+        "department_name": "Final Assembly",
+        "equipment_count": 5,
+        "connected_load_kw": 10.0,
+        "demand_load_kw": 8.0
+      },
+      {
+        "department_name": "Inspection",
+        "equipment_count": 5,
+        "connected_load_kw": 9.0,
+        "demand_load_kw": 7.2
+      },
+      {
+        "department_name": "Utility - IT Infrastructure",
+        "equipment_count": 7,
+        "connected_load_kw": 5.5,
+        "demand_load_kw": 4.4
+      },
+      {
+        "department_name": "Utility - Electrical",
+        "equipment_count": 11,
+        "connected_load_kw": 0.0,
+        "demand_load_kw": 0.0
+      },
+      {
+        "department_name": "Utility - Gas System",
+        "equipment_count": 4,
+        "connected_load_kw": 0.0,
+        "demand_load_kw": 0.0
+      }
+    ],
+    "plant_summary": {
+      "total_equipment": 95,
+      "powered_equipment": 57,
+      "equipment_with_missing_power": 38,
+      "shared_equipment": 22,
+      "connected_load_kw": 980.2,
+      "demand_load_kw": 784.16,
+      "required_transformer_kva": 871.29,
+      "recommended_transformer_rating_kva": 1000,
+      "required_dg_kva": 980.2,
+      "recommended_dg_rating_kva": 1000,
+      "largest_consumer_building_id": "BLD-001",
+      "largest_consumer_building_name": "Phase-1 Front Shed (B)",
+      "largest_consumer_connected_load_kw": 491.2,
+      "largest_consumer_demand_load_kw": 392.96
+    }
+  }
+}

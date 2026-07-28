@@ -1,0 +1,62 @@
+[
+    {
+        "department_id":"D001",
+        "name":"Administration",
+        "code":"ADMIN",
+        "head":"General Manager"
+    },
+    {
+        "department_id":"D002",
+        "name":"Planning & PPC",
+        "code":"PPC",
+        "head":"Planning Manager"
+    },
+    {
+        "department_id":"D003",
+        "name":"Fabrication",
+        "code":"FAB",
+        "head":"Production Manager"
+    },
+    {
+        "department_id":"D004",
+        "name":"Body Assembly",
+        "code":"ASM",
+        "head":"Assembly Manager"
+    },
+    {
+        "department_id":"D005",
+        "name":"CED Dip Painting",
+        "code":"CED",
+        "head":"Paint Manager"
+    },
+    {
+        "department_id":"D006",
+        "name":"Quality Assurance",
+        "code":"QA",
+        "head":"Quality Manager"
+    },
+    {
+        "department_id":"D007",
+        "name":"Stores & Warehouse",
+        "code":"STORE",
+        "head":"Store Manager"
+    },
+    {
+        "department_id":"D008",
+        "name":"Maintenance",
+        "code":"MAIN",
+        "head":"Maintenance Manager"
+    },
+    {
+        "department_id":"D009",
+        "name":"Utilities",
+        "code":"UTIL",
+        "head":"Utility Manager"
+    },
+    {
+        "department_id":"D010",
+        "name":"Dispatch",
+        "code":"DISP",
+        "head":"Dispatch Manager"
+    }
+]

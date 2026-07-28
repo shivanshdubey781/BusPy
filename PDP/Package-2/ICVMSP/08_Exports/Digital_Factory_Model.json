@@ -1,0 +1,3753 @@
+{
+  "model_id": "MSL-001",
+  "title": "Master Site Layout",
+  "revision": "Rev-00",
+  "status": "Engineering Baseline",
+  "source": {
+    "path": "PDP\\Package-2\\ICVMSP\\01_Master_Inputs\\Drawings\\Plant_layout.jpeg",
+    "format": "JPEG",
+    "supported": true,
+    "size_bytes": 161479,
+    "width": 1206.0,
+    "height": 1430.0,
+    "checksum": "ca1fcd11e497486620dd7a1f8420ca09f34a5c6b0ce1f04e9d3c4f359bf63be4",
+    "metadata": {
+      "filename": "Plant_layout.jpeg",
+      "stem": "Plant_layout",
+      "extension": ".jpeg",
+      "mime_type": "image/jpeg",
+      "annotations": {
+        "layout_id": "MSL-001",
+        "title": "Master Site Layout",
+        "revision": "Rev-00",
+        "status": "Engineering Baseline",
+        "unit": "m",
+        "source": {
+          "original_file": "Plant_layout.jpeg",
+          "parent_drawing": "N/A"
+        },
+        "objects": [
+          {
+            "object_id": "PLT-001",
+            "object_type": "Plot Boundary",
+            "layer": "Boundary",
+            "geometry": {
+              "type": "polygon"
+            },
+            "coordinates": [
+              [
+                0,
+                0
+              ],
+              [
+                150,
+                0
+              ],
+              [
+                150,
+                111
+              ],
+              [
+                0,
+                111
+              ]
+            ],
+            "area": 16650.0,
+            "relationships": {
+              "contains": [
+                "BLD-001",
+                "BLD-002",
+                "ROA-001",
+                "GAT-001",
+                "GAT-002",
+                "PRK-001",
+                "PRK-002",
+                "PRK-003",
+                "GRN-001",
+                "UTL-001"
+              ]
+            },
+            "metadata": {
+              "reference_drawing": "MSL-001"
+            }
+          },
+          {
+            "object_id": "BLD-001",
+            "object_type": "Fabrication Shop",
+            "layer": "Buildings",
+            "geometry": {
+              "type": "polygon"
+            },
+            "coordinates": [
+              [
+                18,
+                20
+              ],
+              [
+                104.95,
+                20
+              ],
+              [
+                104.95,
+                58.5
+              ],
+              [
+                18,
+                58.5
+              ]
+            ],
+            "area": 3347.57,
+            "relationships": {
+              "within": [
+                "PLT-001"
+              ],
+              "nearest_road": [
+                "ROA-001"
+              ],
+              "connected_utilities": [
+                "UTL-001"
+              ]
+            },
+            "metadata": {
+              "label": "PHASE-1 FRONT SHED (B)"
+            }
+          },
+          {
+            "object_id": "BLD-002",
+            "object_type": "Rear Shed",
+            "layer": "Buildings",
+            "geometry": {
+              "type": "polygon"
+            },
+            "coordinates": [
+              [
+                18,
+                27
+              ],
+              [
+                104.95,
+                27
+              ],
+              [
+                104.95,
+                111
+              ],
+              [
+                18,
+                111
+              ]
+            ],
+            "area": 7303.8,
+            "relationships": {
+              "within": [
+                "PLT-001"
+              ],
+              "nearest_road": [
+                "ROA-001"
+              ],
+              "connected_utilities": [
+                "UTL-001"
+              ]
+            },
+            "metadata": {
+              "label": "REAR SHED (C)"
+            }
+          },
+          {
+            "object_id": "ROA-001",
+            "object_type": "Road",
+            "layer": "Circulation",
+            "geometry": {
+              "type": "polygon"
+            },
+            "coordinates": [
+              [
+                0,
+                0
+              ],
+              [
+                150,
+                0
+              ],
+              [
+                150,
+                18
+              ],
+              [
+                0,
+                18
+              ]
+            ],
+            "length": 150.0,
+            "metadata": {
+              "label": "ROAD 18M WIDE"
+            }
+          },
+          {
+            "object_id": "GAT-001",
+            "object_type": "Gate",
+            "layer": "Access",
+            "geometry": {
+              "type": "point"
+            },
+            "coordinates": [
+              [
+                0,
+                0
+              ]
+            ],
+            "metadata": {
+              "label": "MAIN GATE"
+            }
+          },
+          {
+            "object_id": "GAT-002",
+            "object_type": "Gate",
+            "layer": "Access",
+            "geometry": {
+              "type": "point"
+            },
+            "coordinates": [
+              [
+                150,
+                0
+              ]
+            ],
+            "metadata": {
+              "label": "MAIN GATE"
+            }
+          },
+          {
+            "object_id": "PRK-001",
+            "object_type": "Parking",
+            "layer": "Parking",
+            "geometry": {
+              "type": "polygon"
+            },
+            "coordinates": [
+              [
+                0,
+                0
+              ],
+              [
+                120,
+                0
+              ],
+              [
+                120,
+                8
+              ],
+              [
+                0,
+                8
+              ]
+            ],
+            "length": 120.0,
+            "area": 960.0,
+            "metadata": {
+              "label": "36 NOS. CAR PARKING"
+            }
+          },
+          {
+            "object_id": "PRK-002",
+            "object_type": "Parking",
+            "layer": "Parking",
+            "geometry": {
+              "type": "polygon"
+            },
+            "coordinates": [
+              [
+                18,
+                95
+              ],
+              [
+                88,
+                95
+              ],
+              [
+                88,
+                100
+              ],
+              [
+                18,
+                100
+              ]
+            ],
+            "length": 70.0,
+            "area": 350.0,
+            "metadata": {
+              "label": "30 NOS. TWO WHEELER PARKING"
+            }
+          },
+          {
+            "object_id": "PRK-003",
+            "object_type": "Parking",
+            "layer": "Parking",
+            "geometry": {
+              "type": "polygon"
+            },
+            "coordinates": [
+              [
+                110,
+                95
+              ],
+              [
+                145,
+                95
+              ],
+              [
+                145,
+                104
+              ],
+              [
+                110,
+                104
+              ]
+            ],
+            "length": 35.0,
+            "area": 315.0,
+            "metadata": {
+              "label": "8 NOS. CAR PARKING"
+            }
+          },
+          {
+            "object_id": "GRN-001",
+            "object_type": "Green Area",
+            "layer": "Site Features",
+            "geometry": {
+              "type": "polygon"
+            },
+            "coordinates": [
+              [
+                0,
+                100
+              ],
+              [
+                150,
+                100
+              ],
+              [
+                150,
+                111
+              ],
+              [
+                0,
+                111
+              ]
+            ],
+            "area": 1650.0,
+            "metadata": {
+              "label": "EXISTING PLANTATION"
+            }
+          },
+          {
+            "object_id": "UTL-001",
+            "object_type": "Utility Corridor",
+            "layer": "Utilities",
+            "geometry": {
+              "type": "polygon"
+            },
+            "coordinates": [
+              [
+                134,
+                18
+              ],
+              [
+                145,
+                18
+              ],
+              [
+                145,
+                95
+              ],
+              [
+                134,
+                95
+              ]
+            ],
+            "length": 77.0,
+            "metadata": {
+              "label": "RIGHT SIDE SETBACK UTILITY CORRIDOR"
+            }
+          },
+          {
+            "object_id": "LBL-001",
+            "object_type": "Label",
+            "layer": "Annotations",
+            "geometry": {
+              "type": "text"
+            },
+            "coordinates": [
+              [
+                54,
+                34
+              ]
+            ],
+            "metadata": {
+              "text": "PHASE-1 FRONT SHED (B)"
+            }
+          },
+          {
+            "object_id": "LBL-002",
+            "object_type": "Label",
+            "layer": "Annotations",
+            "geometry": {
+              "type": "text"
+            },
+            "coordinates": [
+              [
+                54,
+                83
+              ]
+            ],
+            "metadata": {
+              "text": "REAR SHED (C)"
+            }
+          },
+          {
+            "object_id": "LBL-003",
+            "object_type": "Label",
+            "layer": "Annotations",
+            "geometry": {
+              "type": "text"
+            },
+            "coordinates": [
+              [
+                72,
+                104
+              ]
+            ],
+            "metadata": {
+              "text": "EXISTING PLANTATION"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "objects": [
+    {
+      "object_id": "PLT-001",
+      "object_type": "Plot Boundary",
+      "geometry": {
+        "type": "polygon"
+      },
+      "layer": "Boundary",
+      "coordinates": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          150.0,
+          0.0
+        ],
+        [
+          150.0,
+          111.0
+        ],
+        [
+          0.0,
+          111.0
+        ]
+      ],
+      "area": 16650.0,
+      "length": null,
+      "relationships": {
+        "contains": [
+          "BLD-001",
+          "BLD-002",
+          "ROA-001",
+          "GAT-001",
+          "GAT-002",
+          "PRK-001",
+          "PRK-002",
+          "PRK-003",
+          "GRN-001",
+          "UTL-001",
+          "LBL-001",
+          "LBL-002",
+          "LBL-003"
+        ]
+      },
+      "metadata": {
+        "reference_drawing": "MSL-001",
+        "Source": "MSL-001.annotations.json",
+        "Confidence": "Manual Annotation",
+        "Last Updated": "2026-07-17"
+      },
+      "object_name": "Plot Boundary",
+      "bounding_box": {
+        "min_x": 0.0,
+        "min_y": 0.0,
+        "max_x": 150.0,
+        "max_y": 111.0,
+        "width": 150.0,
+        "height": 111.0
+      },
+      "centroid": {
+        "x": 75.0,
+        "y": 55.5
+      },
+      "engineering_information": {
+        "source": "MSL-001.annotations.json",
+        "confidence": "Manual Annotation",
+        "last_updated": "2026-07-17",
+        "geometry_type": "polygon",
+        "relationships": {
+          "contains": [
+            "BLD-001",
+            "BLD-002",
+            "ROA-001",
+            "GAT-001",
+            "GAT-002",
+            "PRK-001",
+            "PRK-002",
+            "PRK-003",
+            "GRN-001",
+            "UTL-001",
+            "LBL-001",
+            "LBL-002",
+            "LBL-003"
+          ]
+        },
+        "annotation_reference": "MSL-001",
+        "summary": "Parent boundary object for MSL-001."
+      },
+      "function": "Site Boundary",
+      "orientation": "Site Boundary",
+      "status": "Existing",
+      "parent_drawing": "MSL-001",
+      "drawing_revision": "Rev-00"
+    },
+    {
+      "object_id": "BLD-001",
+      "object_type": "Fabrication Shop",
+      "geometry": {
+        "type": "polygon"
+      },
+      "layer": "Buildings",
+      "coordinates": [
+        [
+          18.0,
+          20.0
+        ],
+        [
+          104.95,
+          20.0
+        ],
+        [
+          104.95,
+          58.5
+        ],
+        [
+          18.0,
+          58.5
+        ]
+      ],
+      "area": 3347.57,
+      "length": null,
+      "relationships": {
+        "within": [
+          "PLT-001"
+        ],
+        "nearest_road": [
+          "ROA-001"
+        ],
+        "connected_utilities": [
+          "UTL-001"
+        ],
+        "connected_roads": [
+          "ROA-001"
+        ],
+        "nearest_gate": "GAT-001",
+        "contains_equipment": [
+          "SF-01",
+          "SF-02",
+          "SF-03",
+          "SF-04",
+          "SF-05",
+          "SF-06",
+          "SF-07",
+          "SF-08",
+          "SF-09",
+          "SF-10",
+          "WL-01",
+          "WL-02",
+          "WL-03",
+          "WL-04",
+          "WL-05",
+          "WL-06",
+          "WL-07",
+          "MH-01",
+          "MH-02",
+          "MH-03",
+          "MH-04",
+          "MH-05",
+          "UT-EL-01",
+          "UT-EL-02",
+          "UT-EL-03",
+          "UT-EL-04",
+          "UT-EL-05",
+          "UT-EL-06",
+          "UT-EL-07",
+          "UT-EL-08",
+          "UT-EL-09",
+          "UT-EL-10",
+          "UT-EL-11",
+          "UT-CA-01",
+          "UT-CA-02",
+          "UT-CA-03",
+          "UT-CA-04",
+          "UT-WT-01",
+          "UT-WT-02",
+          "UT-WT-03",
+          "UT-WT-04",
+          "UT-FF-01",
+          "UT-FF-02",
+          "UT-FF-03",
+          "UT-FF-04",
+          "UT-FF-05",
+          "UT-FF-07",
+          "UT-FF-08",
+          "UT-HV-01",
+          "UT-HV-02",
+          "UT-HV-03",
+          "UT-HV-04",
+          "UT-PS-03",
+          "UT-ES-01",
+          "UT-ES-02",
+          "UT-ES-03",
+          "UT-ES-04",
+          "UT-GS-01",
+          "UT-GS-02",
+          "UT-GS-03",
+          "UT-GS-04",
+          "UT-IT-01",
+          "UT-IT-02",
+          "UT-IT-03",
+          "UT-IT-04",
+          "UT-IT-05",
+          "UT-IT-06",
+          "UT-IT-07"
+        ]
+      },
+      "metadata": {
+        "label": "PHASE-1 FRONT SHED (B)",
+        "Source": "MSL-001.annotations.json",
+        "Confidence": "Manual Annotation",
+        "Last Updated": "2026-07-17"
+      },
+      "object_name": "Phase-1 Front Shed (B)",
+      "bounding_box": {
+        "min_x": 18.0,
+        "min_y": 20.0,
+        "max_x": 104.95,
+        "max_y": 58.5,
+        "width": 86.95,
+        "height": 38.5
+      },
+      "centroid": {
+        "x": 61.475,
+        "y": 39.25000000000001
+      },
+      "engineering_information": {
+        "source": "MSL-001.annotations.json",
+        "confidence": "Manual Annotation",
+        "last_updated": "2026-07-17",
+        "geometry_type": "polygon",
+        "relationships": {
+          "within": [
+            "PLT-001"
+          ],
+          "nearest_road": [
+            "ROA-001"
+          ],
+          "connected_utilities": [
+            "UTL-001"
+          ],
+          "connected_roads": [
+            "ROA-001"
+          ],
+          "nearest_gate": "GAT-001",
+          "contains_equipment": [
+            "SF-01",
+            "SF-02",
+            "SF-03",
+            "SF-04",
+            "SF-05",
+            "SF-06",
+            "SF-07",
+            "SF-08",
+            "SF-09",
+            "SF-10",
+            "WL-01",
+            "WL-02",
+            "WL-03",
+            "WL-04",
+            "WL-05",
+            "WL-06",
+            "WL-07",
+            "MH-01",
+            "MH-02",
+            "MH-03",
+            "MH-04",
+            "MH-05",
+            "UT-EL-01",
+            "UT-EL-02",
+            "UT-EL-03",
+            "UT-EL-04",
+            "UT-EL-05",
+            "UT-EL-06",
+            "UT-EL-07",
+            "UT-EL-08",
+            "UT-EL-09",
+            "UT-EL-10",
+            "UT-EL-11",
+            "UT-CA-01",
+            "UT-CA-02",
+            "UT-CA-03",
+            "UT-CA-04",
+            "UT-WT-01",
+            "UT-WT-02",
+            "UT-WT-03",
+            "UT-WT-04",
+            "UT-FF-01",
+            "UT-FF-02",
+            "UT-FF-03",
+            "UT-FF-04",
+            "UT-FF-05",
+            "UT-FF-07",
+            "UT-FF-08",
+            "UT-HV-01",
+            "UT-HV-02",
+            "UT-HV-03",
+            "UT-HV-04",
+            "UT-PS-03",
+            "UT-ES-01",
+            "UT-ES-02",
+            "UT-ES-03",
+            "UT-ES-04",
+            "UT-GS-01",
+            "UT-GS-02",
+            "UT-GS-03",
+            "UT-GS-04",
+            "UT-IT-01",
+            "UT-IT-02",
+            "UT-IT-03",
+            "UT-IT-04",
+            "UT-IT-05",
+            "UT-IT-06",
+            "UT-IT-07"
+          ]
+        },
+        "annotation_reference": "MSL-001",
+        "summary": "Primary production building."
+      },
+      "function": "Production Area",
+      "orientation": "Horizontal",
+      "status": "Existing",
+      "parent_drawing": "MSL-001",
+      "drawing_revision": "Rev-00"
+    },
+    {
+      "object_id": "BLD-002",
+      "object_type": "Rear Shed",
+      "geometry": {
+        "type": "polygon"
+      },
+      "layer": "Buildings",
+      "coordinates": [
+        [
+          18.0,
+          27.0
+        ],
+        [
+          104.95,
+          27.0
+        ],
+        [
+          104.95,
+          111.0
+        ],
+        [
+          18.0,
+          111.0
+        ]
+      ],
+      "area": 7303.8,
+      "length": null,
+      "relationships": {
+        "within": [
+          "PLT-001"
+        ],
+        "nearest_road": [
+          "ROA-001"
+        ],
+        "connected_utilities": [
+          "UTL-001"
+        ],
+        "connected_roads": [
+          "ROA-001"
+        ],
+        "nearest_gate": "GAT-001",
+        "connected_open_area": [
+          "GRN-001"
+        ],
+        "contains_equipment": [
+          "BA-01",
+          "BA-02",
+          "BA-03",
+          "BA-04",
+          "BA-05",
+          "BA-06",
+          "PT-01",
+          "PT-02",
+          "PT-03",
+          "PT-04",
+          "PT-05",
+          "PT-06",
+          "PT-07",
+          "MH-01",
+          "MH-03",
+          "MH-04",
+          "MH-05",
+          "MH-06",
+          "FA-01",
+          "FA-02",
+          "FA-03",
+          "FA-04",
+          "FA-05",
+          "IN-01",
+          "IN-02",
+          "IN-03",
+          "IN-04",
+          "IN-05",
+          "UT-EL-01",
+          "UT-EL-02",
+          "UT-EL-03",
+          "UT-EL-04",
+          "UT-EL-05",
+          "UT-EL-06",
+          "UT-EL-07",
+          "UT-EL-08",
+          "UT-EL-09",
+          "UT-EL-10",
+          "UT-EL-11",
+          "UT-CA-01",
+          "UT-CA-02",
+          "UT-CA-03",
+          "UT-CA-04",
+          "UT-WT-01",
+          "UT-WT-02",
+          "UT-WT-03",
+          "UT-WT-04",
+          "UT-FF-01",
+          "UT-FF-02",
+          "UT-FF-03",
+          "UT-FF-04",
+          "UT-FF-05",
+          "UT-FF-06",
+          "UT-FF-07",
+          "UT-FF-08",
+          "UT-HV-01",
+          "UT-HV-02",
+          "UT-HV-03",
+          "UT-HV-04",
+          "UT-PS-01",
+          "UT-PS-02",
+          "UT-PS-03",
+          "UT-ES-01",
+          "UT-ES-02",
+          "UT-ES-03",
+          "UT-ES-04",
+          "UT-GS-01",
+          "UT-GS-02",
+          "UT-GS-03",
+          "UT-GS-04",
+          "UT-IT-01",
+          "UT-IT-02",
+          "UT-IT-03",
+          "UT-IT-04",
+          "UT-IT-05",
+          "UT-IT-06",
+          "UT-IT-07"
+        ]
+      },
+      "metadata": {
+        "label": "REAR SHED (C)",
+        "Source": "MSL-001.annotations.json",
+        "Confidence": "Manual Annotation",
+        "Last Updated": "2026-07-17"
+      },
+      "object_name": "Rear Shed (C)",
+      "bounding_box": {
+        "min_x": 18.0,
+        "min_y": 27.0,
+        "max_x": 104.95,
+        "max_y": 111.0,
+        "width": 86.95,
+        "height": 84.0
+      },
+      "centroid": {
+        "x": 61.475000000000016,
+        "y": 69.0
+      },
+      "engineering_information": {
+        "source": "MSL-001.annotations.json",
+        "confidence": "Manual Annotation",
+        "last_updated": "2026-07-17",
+        "geometry_type": "polygon",
+        "relationships": {
+          "within": [
+            "PLT-001"
+          ],
+          "nearest_road": [
+            "ROA-001"
+          ],
+          "connected_utilities": [
+            "UTL-001"
+          ],
+          "connected_roads": [
+            "ROA-001"
+          ],
+          "nearest_gate": "GAT-001",
+          "connected_open_area": [
+            "GRN-001"
+          ],
+          "contains_equipment": [
+            "BA-01",
+            "BA-02",
+            "BA-03",
+            "BA-04",
+            "BA-05",
+            "BA-06",
+            "PT-01",
+            "PT-02",
+            "PT-03",
+            "PT-04",
+            "PT-05",
+            "PT-06",
+            "PT-07",
+            "MH-01",
+            "MH-03",
+            "MH-04",
+            "MH-05",
+            "MH-06",
+            "FA-01",
+            "FA-02",
+            "FA-03",
+            "FA-04",
+            "FA-05",
+            "IN-01",
+            "IN-02",
+            "IN-03",
+            "IN-04",
+            "IN-05",
+            "UT-EL-01",
+            "UT-EL-02",
+            "UT-EL-03",
+            "UT-EL-04",
+            "UT-EL-05",
+            "UT-EL-06",
+            "UT-EL-07",
+            "UT-EL-08",
+            "UT-EL-09",
+            "UT-EL-10",
+            "UT-EL-11",
+            "UT-CA-01",
+            "UT-CA-02",
+            "UT-CA-03",
+            "UT-CA-04",
+            "UT-WT-01",
+            "UT-WT-02",
+            "UT-WT-03",
+            "UT-WT-04",
+            "UT-FF-01",
+            "UT-FF-02",
+            "UT-FF-03",
+            "UT-FF-04",
+            "UT-FF-05",
+            "UT-FF-06",
+            "UT-FF-07",
+            "UT-FF-08",
+            "UT-HV-01",
+            "UT-HV-02",
+            "UT-HV-03",
+            "UT-HV-04",
+            "UT-PS-01",
+            "UT-PS-02",
+            "UT-PS-03",
+            "UT-ES-01",
+            "UT-ES-02",
+            "UT-ES-03",
+            "UT-ES-04",
+            "UT-GS-01",
+            "UT-GS-02",
+            "UT-GS-03",
+            "UT-GS-04",
+            "UT-IT-01",
+            "UT-IT-02",
+            "UT-IT-03",
+            "UT-IT-04",
+            "UT-IT-05",
+            "UT-IT-06",
+            "UT-IT-07"
+          ]
+        },
+        "annotation_reference": "MSL-001",
+        "summary": "Existing rear production shed."
+      },
+      "function": "Production Area",
+      "orientation": "Horizontal",
+      "status": "Existing",
+      "parent_drawing": "MSL-001",
+      "drawing_revision": "Rev-00"
+    },
+    {
+      "object_id": "ROA-001",
+      "object_type": "Road",
+      "geometry": {
+        "type": "polygon"
+      },
+      "layer": "Circulation",
+      "coordinates": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          150.0,
+          0.0
+        ],
+        [
+          150.0,
+          18.0
+        ],
+        [
+          0.0,
+          18.0
+        ]
+      ],
+      "area": 2700.0,
+      "length": 150.0,
+      "relationships": {
+        "connected_buildings": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "connected_gates": [
+          "GAT-001",
+          "GAT-002"
+        ]
+      },
+      "metadata": {
+        "label": "ROAD 18M WIDE",
+        "Source": "MSL-001.annotations.json",
+        "Confidence": "Manual Annotation",
+        "Last Updated": "2026-07-17"
+      },
+      "object_name": "Road 18M Wide",
+      "bounding_box": {
+        "min_x": 0.0,
+        "min_y": 0.0,
+        "max_x": 150.0,
+        "max_y": 18.0,
+        "width": 150.0,
+        "height": 18.0
+      },
+      "centroid": {
+        "x": 75.0,
+        "y": 9.0
+      },
+      "engineering_information": {
+        "source": "MSL-001.annotations.json",
+        "confidence": "Manual Annotation",
+        "last_updated": "2026-07-17",
+        "geometry_type": "polygon",
+        "relationships": {
+          "connected_buildings": [
+            "BLD-001",
+            "BLD-002"
+          ],
+          "connected_gates": [
+            "GAT-001",
+            "GAT-002"
+          ]
+        },
+        "annotation_reference": "MSL-001",
+        "summary": "Primary internal access road."
+      },
+      "function": "Internal Circulation",
+      "orientation": "Horizontal",
+      "status": "Existing",
+      "parent_drawing": "MSL-001",
+      "drawing_revision": "Rev-00"
+    },
+    {
+      "object_id": "GAT-001",
+      "object_type": "Gate",
+      "geometry": {
+        "type": "point"
+      },
+      "layer": "Access",
+      "coordinates": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "area": null,
+      "length": null,
+      "relationships": {
+        "connected_roads": [
+          "ROA-001"
+        ],
+        "accessible_buildings": [
+          "BLD-001",
+          "BLD-002"
+        ]
+      },
+      "metadata": {
+        "label": "MAIN GATE",
+        "Source": "MSL-001.annotations.json",
+        "Confidence": "Manual Annotation",
+        "Last Updated": "2026-07-17"
+      },
+      "object_name": "Main Gate",
+      "bounding_box": {
+        "min_x": 0.0,
+        "min_y": 0.0,
+        "max_x": 0.0,
+        "max_y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+      },
+      "centroid": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "engineering_information": {
+        "source": "MSL-001.annotations.json",
+        "confidence": "Manual Annotation",
+        "last_updated": "2026-07-17",
+        "geometry_type": "point",
+        "relationships": {
+          "connected_roads": [
+            "ROA-001"
+          ],
+          "accessible_buildings": [
+            "BLD-001",
+            "BLD-002"
+          ]
+        },
+        "annotation_reference": "MSL-001",
+        "summary": "Existing site object."
+      },
+      "function": "Access Control",
+      "orientation": "Point",
+      "status": "Existing",
+      "parent_drawing": "MSL-001",
+      "drawing_revision": "Rev-00"
+    },
+    {
+      "object_id": "GAT-002",
+      "object_type": "Gate",
+      "geometry": {
+        "type": "point"
+      },
+      "layer": "Access",
+      "coordinates": [
+        [
+          150.0,
+          0.0
+        ]
+      ],
+      "area": null,
+      "length": null,
+      "relationships": {
+        "connected_roads": [
+          "ROA-001"
+        ],
+        "accessible_buildings": [
+          "BLD-001",
+          "BLD-002"
+        ]
+      },
+      "metadata": {
+        "label": "MAIN GATE",
+        "Source": "MSL-001.annotations.json",
+        "Confidence": "Manual Annotation",
+        "Last Updated": "2026-07-17"
+      },
+      "object_name": "Main Gate",
+      "bounding_box": {
+        "min_x": 150.0,
+        "min_y": 0.0,
+        "max_x": 150.0,
+        "max_y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+      },
+      "centroid": {
+        "x": 150.0,
+        "y": 0.0
+      },
+      "engineering_information": {
+        "source": "MSL-001.annotations.json",
+        "confidence": "Manual Annotation",
+        "last_updated": "2026-07-17",
+        "geometry_type": "point",
+        "relationships": {
+          "connected_roads": [
+            "ROA-001"
+          ],
+          "accessible_buildings": [
+            "BLD-001",
+            "BLD-002"
+          ]
+        },
+        "annotation_reference": "MSL-001",
+        "summary": "Existing site object."
+      },
+      "function": "Access Control",
+      "orientation": "Point",
+      "status": "Existing",
+      "parent_drawing": "MSL-001",
+      "drawing_revision": "Rev-00"
+    },
+    {
+      "object_id": "PRK-001",
+      "object_type": "Parking",
+      "geometry": {
+        "type": "polygon"
+      },
+      "layer": "Parking",
+      "coordinates": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          120.0,
+          0.0
+        ],
+        [
+          120.0,
+          8.0
+        ],
+        [
+          0.0,
+          8.0
+        ]
+      ],
+      "area": 960.0,
+      "length": 120.0,
+      "relationships": {
+        "connected_roads": [
+          "ROA-001"
+        ]
+      },
+      "metadata": {
+        "label": "36 NOS. CAR PARKING",
+        "Source": "MSL-001.annotations.json",
+        "Confidence": "Manual Annotation",
+        "Last Updated": "2026-07-17"
+      },
+      "object_name": "36 Nos. Car Parking",
+      "bounding_box": {
+        "min_x": 0.0,
+        "min_y": 0.0,
+        "max_x": 120.0,
+        "max_y": 8.0,
+        "width": 120.0,
+        "height": 8.0
+      },
+      "centroid": {
+        "x": 60.0,
+        "y": 4.0
+      },
+      "engineering_information": {
+        "source": "MSL-001.annotations.json",
+        "confidence": "Manual Annotation",
+        "last_updated": "2026-07-17",
+        "geometry_type": "polygon",
+        "relationships": {
+          "connected_roads": [
+            "ROA-001"
+          ]
+        },
+        "annotation_reference": "MSL-001",
+        "summary": "Existing site object."
+      },
+      "function": "Parking Area",
+      "orientation": "Horizontal",
+      "status": "Existing",
+      "parent_drawing": "MSL-001",
+      "drawing_revision": "Rev-00"
+    },
+    {
+      "object_id": "PRK-002",
+      "object_type": "Parking",
+      "geometry": {
+        "type": "polygon"
+      },
+      "layer": "Parking",
+      "coordinates": [
+        [
+          18.0,
+          95.0
+        ],
+        [
+          88.0,
+          95.0
+        ],
+        [
+          88.0,
+          100.0
+        ],
+        [
+          18.0,
+          100.0
+        ]
+      ],
+      "area": 350.0,
+      "length": 70.0,
+      "relationships": {},
+      "metadata": {
+        "label": "30 NOS. TWO WHEELER PARKING",
+        "Source": "MSL-001.annotations.json",
+        "Confidence": "Manual Annotation",
+        "Last Updated": "2026-07-17"
+      },
+      "object_name": "30 Nos. Two Wheeler Parking",
+      "bounding_box": {
+        "min_x": 18.0,
+        "min_y": 95.0,
+        "max_x": 88.0,
+        "max_y": 100.0,
+        "width": 70.0,
+        "height": 5.0
+      },
+      "centroid": {
+        "x": 53.0,
+        "y": 97.5
+      },
+      "engineering_information": {
+        "source": "MSL-001.annotations.json",
+        "confidence": "Manual Annotation",
+        "last_updated": "2026-07-17",
+        "geometry_type": "polygon",
+        "relationships": {},
+        "annotation_reference": "MSL-001",
+        "summary": "Existing site object."
+      },
+      "function": "Parking Area",
+      "orientation": "Horizontal",
+      "status": "Existing",
+      "parent_drawing": "MSL-001",
+      "drawing_revision": "Rev-00"
+    },
+    {
+      "object_id": "PRK-003",
+      "object_type": "Parking",
+      "geometry": {
+        "type": "polygon"
+      },
+      "layer": "Parking",
+      "coordinates": [
+        [
+          110.0,
+          95.0
+        ],
+        [
+          145.0,
+          95.0
+        ],
+        [
+          145.0,
+          104.0
+        ],
+        [
+          110.0,
+          104.0
+        ]
+      ],
+      "area": 315.0,
+      "length": 35.0,
+      "relationships": {},
+      "metadata": {
+        "label": "8 NOS. CAR PARKING",
+        "Source": "MSL-001.annotations.json",
+        "Confidence": "Manual Annotation",
+        "Last Updated": "2026-07-17"
+      },
+      "object_name": "8 Nos. Car Parking",
+      "bounding_box": {
+        "min_x": 110.0,
+        "min_y": 95.0,
+        "max_x": 145.0,
+        "max_y": 104.0,
+        "width": 35.0,
+        "height": 9.0
+      },
+      "centroid": {
+        "x": 127.5,
+        "y": 99.5
+      },
+      "engineering_information": {
+        "source": "MSL-001.annotations.json",
+        "confidence": "Manual Annotation",
+        "last_updated": "2026-07-17",
+        "geometry_type": "polygon",
+        "relationships": {},
+        "annotation_reference": "MSL-001",
+        "summary": "Existing site object."
+      },
+      "function": "Parking Area",
+      "orientation": "Horizontal",
+      "status": "Existing",
+      "parent_drawing": "MSL-001",
+      "drawing_revision": "Rev-00"
+    },
+    {
+      "object_id": "GRN-001",
+      "object_type": "Green Area",
+      "geometry": {
+        "type": "polygon"
+      },
+      "layer": "Site Features",
+      "coordinates": [
+        [
+          0.0,
+          100.0
+        ],
+        [
+          150.0,
+          100.0
+        ],
+        [
+          150.0,
+          111.0
+        ],
+        [
+          0.0,
+          111.0
+        ]
+      ],
+      "area": 1650.0,
+      "length": null,
+      "relationships": {},
+      "metadata": {
+        "label": "EXISTING PLANTATION",
+        "Source": "MSL-001.annotations.json",
+        "Confidence": "Manual Annotation",
+        "Last Updated": "2026-07-17"
+      },
+      "object_name": "Existing Plantation",
+      "bounding_box": {
+        "min_x": 0.0,
+        "min_y": 100.0,
+        "max_x": 150.0,
+        "max_y": 111.0,
+        "width": 150.0,
+        "height": 11.0
+      },
+      "centroid": {
+        "x": 75.0,
+        "y": 105.5
+      },
+      "engineering_information": {
+        "source": "MSL-001.annotations.json",
+        "confidence": "Manual Annotation",
+        "last_updated": "2026-07-17",
+        "geometry_type": "polygon",
+        "relationships": {},
+        "annotation_reference": "MSL-001",
+        "summary": "Existing site object."
+      },
+      "function": "Landscape Buffer",
+      "orientation": "Horizontal",
+      "status": "Existing",
+      "parent_drawing": "MSL-001",
+      "drawing_revision": "Rev-00"
+    },
+    {
+      "object_id": "UTL-001",
+      "object_type": "Utility Corridor",
+      "geometry": {
+        "type": "polygon"
+      },
+      "layer": "Utilities",
+      "coordinates": [
+        [
+          134.0,
+          18.0
+        ],
+        [
+          145.0,
+          18.0
+        ],
+        [
+          145.0,
+          95.0
+        ],
+        [
+          134.0,
+          95.0
+        ]
+      ],
+      "area": 847.0,
+      "length": 77.0,
+      "relationships": {},
+      "metadata": {
+        "label": "RIGHT SIDE SETBACK UTILITY CORRIDOR",
+        "Source": "MSL-001.annotations.json",
+        "Confidence": "Manual Annotation",
+        "Last Updated": "2026-07-17"
+      },
+      "object_name": "Right Side Setback Utility Corridor",
+      "bounding_box": {
+        "min_x": 134.0,
+        "min_y": 18.0,
+        "max_x": 145.0,
+        "max_y": 95.0,
+        "width": 11.0,
+        "height": 77.0
+      },
+      "centroid": {
+        "x": 139.5,
+        "y": 56.5
+      },
+      "engineering_information": {
+        "source": "MSL-001.annotations.json",
+        "confidence": "Manual Annotation",
+        "last_updated": "2026-07-17",
+        "geometry_type": "polygon",
+        "relationships": {},
+        "annotation_reference": "MSL-001",
+        "summary": "Utility routing and service corridor."
+      },
+      "function": "Utility Services Corridor",
+      "orientation": "Vertical",
+      "status": "Existing",
+      "parent_drawing": "MSL-001",
+      "drawing_revision": "Rev-00"
+    },
+    {
+      "object_id": "LBL-001",
+      "object_type": "Label",
+      "geometry": {
+        "type": "text"
+      },
+      "layer": "Annotations",
+      "coordinates": [
+        [
+          54.0,
+          34.0
+        ]
+      ],
+      "area": null,
+      "length": null,
+      "relationships": {},
+      "metadata": {
+        "text": "PHASE-1 FRONT SHED (B)",
+        "Source": "MSL-001.annotations.json",
+        "Confidence": "Manual Annotation",
+        "Last Updated": "2026-07-17"
+      },
+      "object_name": "Phase-1 Front Shed (B)",
+      "bounding_box": {
+        "min_x": 54.0,
+        "min_y": 34.0,
+        "max_x": 54.0,
+        "max_y": 34.0,
+        "width": 0.0,
+        "height": 0.0
+      },
+      "centroid": {
+        "x": 54.0,
+        "y": 34.0
+      },
+      "engineering_information": {
+        "source": "MSL-001.annotations.json",
+        "confidence": "Manual Annotation",
+        "last_updated": "2026-07-17",
+        "geometry_type": "text",
+        "relationships": {},
+        "annotation_reference": "MSL-001",
+        "summary": "Configurable annotation label."
+      },
+      "function": "Annotation Label",
+      "orientation": "Point",
+      "status": "Existing",
+      "parent_drawing": "MSL-001",
+      "drawing_revision": "Rev-00"
+    },
+    {
+      "object_id": "LBL-002",
+      "object_type": "Label",
+      "geometry": {
+        "type": "text"
+      },
+      "layer": "Annotations",
+      "coordinates": [
+        [
+          54.0,
+          83.0
+        ]
+      ],
+      "area": null,
+      "length": null,
+      "relationships": {},
+      "metadata": {
+        "text": "REAR SHED (C)",
+        "Source": "MSL-001.annotations.json",
+        "Confidence": "Manual Annotation",
+        "Last Updated": "2026-07-17"
+      },
+      "object_name": "Rear Shed (C)",
+      "bounding_box": {
+        "min_x": 54.0,
+        "min_y": 83.0,
+        "max_x": 54.0,
+        "max_y": 83.0,
+        "width": 0.0,
+        "height": 0.0
+      },
+      "centroid": {
+        "x": 54.0,
+        "y": 83.0
+      },
+      "engineering_information": {
+        "source": "MSL-001.annotations.json",
+        "confidence": "Manual Annotation",
+        "last_updated": "2026-07-17",
+        "geometry_type": "text",
+        "relationships": {},
+        "annotation_reference": "MSL-001",
+        "summary": "Configurable annotation label."
+      },
+      "function": "Annotation Label",
+      "orientation": "Point",
+      "status": "Existing",
+      "parent_drawing": "MSL-001",
+      "drawing_revision": "Rev-00"
+    },
+    {
+      "object_id": "LBL-003",
+      "object_type": "Label",
+      "geometry": {
+        "type": "text"
+      },
+      "layer": "Annotations",
+      "coordinates": [
+        [
+          72.0,
+          104.0
+        ]
+      ],
+      "area": null,
+      "length": null,
+      "relationships": {},
+      "metadata": {
+        "text": "EXISTING PLANTATION",
+        "Source": "MSL-001.annotations.json",
+        "Confidence": "Manual Annotation",
+        "Last Updated": "2026-07-17"
+      },
+      "object_name": "Existing Plantation",
+      "bounding_box": {
+        "min_x": 72.0,
+        "min_y": 104.0,
+        "max_x": 72.0,
+        "max_y": 104.0,
+        "width": 0.0,
+        "height": 0.0
+      },
+      "centroid": {
+        "x": 72.0,
+        "y": 104.0
+      },
+      "engineering_information": {
+        "source": "MSL-001.annotations.json",
+        "confidence": "Manual Annotation",
+        "last_updated": "2026-07-17",
+        "geometry_type": "text",
+        "relationships": {},
+        "annotation_reference": "MSL-001",
+        "summary": "Configurable annotation label."
+      },
+      "function": "Annotation Label",
+      "orientation": "Point",
+      "status": "Existing",
+      "parent_drawing": "MSL-001",
+      "drawing_revision": "Rev-00"
+    },
+    {
+      "object_id": "SITE-001",
+      "name": "Site Boundary",
+      "object_type": "Site Boundary",
+      "category": "Boundary",
+      "status": "Existing",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          150,
+          0
+        ],
+        [
+          150,
+          111
+        ],
+        [
+          0,
+          111
+        ]
+      ],
+      "bounding_box": [
+        0,
+        0,
+        150,
+        111
+      ],
+      "area": 16658.0,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": null,
+      "related_objects": [
+        "PLT-001",
+        "BLD-001",
+        "BLD-002",
+        "ROA-001",
+        "GAT-001",
+        "GAT-002",
+        "PRK-001",
+        "PRK-002",
+        "PRK-003",
+        "GRN-001",
+        "UTL-001"
+      ],
+      "remarks": "Controlled site boundary derived from the site master plan.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "NDR-001",
+      "name": "North Direction",
+      "object_type": "North Direction",
+      "category": "Orientation",
+      "status": "Existing",
+      "geometry": {
+        "type": "point"
+      },
+      "coordinates": [
+        [
+          12,
+          104
+        ]
+      ],
+      "bounding_box": [
+        12,
+        104,
+        12,
+        104
+      ],
+      "area": null,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [],
+      "remarks": "North marker shown on the site plan.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "FST-001",
+      "name": "Front Setback",
+      "object_type": "Front Setback",
+      "category": "Setback",
+      "status": "Existing",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          150,
+          0
+        ],
+        [
+          150,
+          20
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "bounding_box": [
+        0,
+        0,
+        150,
+        20
+      ],
+      "area": 3000.0,
+      "length": 150.0,
+      "width": 20.0,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [
+        "ROA-001",
+        "PRK-001",
+        "GAT-001",
+        "GAT-002"
+      ],
+      "remarks": "Front setback band indicated in the site plan.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "RST-001",
+      "name": "Rear Setback",
+      "object_type": "Rear Setback",
+      "category": "Setback",
+      "status": "Existing",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": [
+        [
+          0,
+          95.7
+        ],
+        [
+          150,
+          95.7
+        ],
+        [
+          150,
+          111
+        ],
+        [
+          0,
+          111
+        ]
+      ],
+      "bounding_box": [
+        0,
+        95.7,
+        150,
+        111
+      ],
+      "area": 2295.0,
+      "length": 150.0,
+      "width": 15.3,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [
+        "BLD-002"
+      ],
+      "remarks": "Rear setback band indicated in the site plan.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "LST-001",
+      "name": "Left Setback",
+      "object_type": "Left Setback",
+      "category": "Setback",
+      "status": "Existing",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          111
+        ],
+        [
+          0,
+          111
+        ]
+      ],
+      "bounding_box": [
+        0,
+        0,
+        6,
+        111
+      ],
+      "area": 666.0,
+      "length": 111.0,
+      "width": 6.0,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [],
+      "remarks": "Left setback band indicated in the site plan.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "RGT-001",
+      "name": "Right Setback",
+      "object_type": "Right Setback",
+      "category": "Setback",
+      "status": "Existing",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": [
+        [
+          140,
+          0
+        ],
+        [
+          150,
+          0
+        ],
+        [
+          150,
+          111
+        ],
+        [
+          140,
+          111
+        ]
+      ],
+      "bounding_box": [
+        140,
+        0,
+        150,
+        111
+      ],
+      "area": 1110.0,
+      "length": 111.0,
+      "width": 10.0,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [
+        "UTL-001"
+      ],
+      "remarks": "Right setback band indicated in the site plan.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "PKG-001",
+      "name": "Parking Area",
+      "object_type": "Parking Area",
+      "category": "Circulation",
+      "status": "Existing",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": null,
+      "bounding_box": null,
+      "area": null,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [
+        "PRK-001",
+        "PRK-002",
+        "PRK-003"
+      ],
+      "remarks": "Aggregate parking zone referenced by the site plan parking counts.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "PHS-001",
+      "name": "Phase-1",
+      "object_type": "Phase-1",
+      "category": "Phase Area",
+      "status": "Existing",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": [
+        [
+          18,
+          20
+        ],
+        [
+          104.95,
+          20
+        ],
+        [
+          104.95,
+          58.5
+        ],
+        [
+          18,
+          58.5
+        ]
+      ],
+      "bounding_box": [
+        18,
+        20,
+        104.95,
+        58.5
+      ],
+      "area": 3347.57,
+      "length": 86.95,
+      "width": 38.5,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [
+        "BLD-001",
+        "LBL-001"
+      ],
+      "remarks": "Phase-1 zone aligned to the front shed on the site plan.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "PHS-002",
+      "name": "Phase-2",
+      "object_type": "Phase-2",
+      "category": "Phase Area",
+      "status": "Reserved",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": null,
+      "bounding_box": null,
+      "area": null,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [],
+      "remarks": "Phase-2 is not explicitly depicted in the supplied source documents.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "PHS-003",
+      "name": "Phase-3",
+      "object_type": "Phase-3",
+      "category": "Phase Area",
+      "status": "Reserved",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": null,
+      "bounding_box": null,
+      "area": null,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [],
+      "remarks": "Phase-3 is not explicitly depicted in the supplied source documents.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "RMP-001",
+      "name": "Ramp",
+      "object_type": "Ramp",
+      "category": "Access",
+      "status": "Reserved",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": null,
+      "bounding_box": null,
+      "area": null,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [],
+      "remarks": "Ramp is not clearly delineated in the supplied source documents.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "DCK-001",
+      "name": "Dock Levelers",
+      "object_type": "Dock Levelers",
+      "category": "Logistics",
+      "status": "Reserved",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": null,
+      "bounding_box": null,
+      "area": null,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [],
+      "remarks": "Dock levelers are not explicitly shown in the supplied source documents.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "CAN-001",
+      "name": "Canopies",
+      "object_type": "Canopies",
+      "category": "Site Structure",
+      "status": "Reserved",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": null,
+      "bounding_box": null,
+      "area": null,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [],
+      "remarks": "Canopies are not explicitly shown in the supplied source documents.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "TNK-001",
+      "name": "Fire Water Tank",
+      "object_type": "Fire Water Tank",
+      "category": "Utility Asset",
+      "status": "Seed",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": null,
+      "bounding_box": null,
+      "area": null,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [
+        "UTL-001"
+      ],
+      "remarks": "Utility seed object requested by the site integration scope.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "TNK-002",
+      "name": "Domestic Water Tank",
+      "object_type": "Domestic Water Tank",
+      "category": "Utility Asset",
+      "status": "Seed",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": null,
+      "bounding_box": null,
+      "area": null,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [
+        "UTL-001"
+      ],
+      "remarks": "Utility seed object requested by the site integration scope.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "TNK-003",
+      "name": "Combined Water Tank",
+      "object_type": "Combined Water Tank",
+      "category": "Utility Asset",
+      "status": "Seed",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": null,
+      "bounding_box": null,
+      "area": null,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [
+        "UTL-001"
+      ],
+      "remarks": "Utility seed object requested by the site integration scope.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "TLB-001",
+      "name": "Toilet Block",
+      "object_type": "Toilet Block",
+      "category": "Support Block",
+      "status": "Reserved",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": null,
+      "bounding_box": null,
+      "area": null,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [],
+      "remarks": "Toilet block is not explicitly shown in the supplied source documents.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "CHG-001",
+      "name": "Changing Room",
+      "object_type": "Changing Room",
+      "category": "Support Block",
+      "status": "Reserved",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": null,
+      "bounding_box": null,
+      "area": null,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [],
+      "remarks": "Changing room is not explicitly shown in the supplied source documents.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "JAN-001",
+      "name": "Janitor Room",
+      "object_type": "Janitor Room",
+      "category": "Support Block",
+      "status": "Reserved",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": null,
+      "bounding_box": null,
+      "area": null,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [],
+      "remarks": "Janitor room is not explicitly shown in the supplied source documents.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "DRW-001",
+      "name": "Drinking Water Area",
+      "object_type": "Drinking Water Area",
+      "category": "Support Block",
+      "status": "Reserved",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": null,
+      "bounding_box": null,
+      "area": null,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [],
+      "remarks": "Drinking water area is not explicitly shown in the supplied source documents.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    }
+  ],
+  "analysis_inputs": {
+    "capacities": [],
+    "utilizations": [],
+    "layouts": [
+      {
+        "layout_name": "MSL-001 Master Site Layout",
+        "capacity": 3347.57,
+        "material_travel": 150.0,
+        "operating_cost": 1625.0,
+        "expandability": 70.1,
+        "safety": 100.0,
+        "utility_efficiency": 25.0
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Baseline Layout",
+        "target_production": 3347.57,
+        "additional_shift": 0.0,
+        "capacity_multiplier": 1.0,
+        "travel_multiplier": 1.0,
+        "cost_multiplier": 1.0,
+        "notes": "Baseline scenario derived from the master site layout."
+      }
+    ]
+  },
+  "created_at": "2026-07-17T07:38:17.680988+00:00",
+  "notes": "Baseline Digital Factory Model established from the uploaded master site layout. | Site master SMR-001 integrated with controlled source PDF and DWG documents.",
+  "metadata": {
+    "reader": {
+      "filename": "Plant_layout.jpeg",
+      "stem": "Plant_layout",
+      "extension": ".jpeg",
+      "mime_type": "image/jpeg",
+      "annotations": {
+        "layout_id": "MSL-001",
+        "title": "Master Site Layout",
+        "revision": "Rev-00",
+        "status": "Engineering Baseline",
+        "unit": "m",
+        "source": {
+          "original_file": "Plant_layout.jpeg",
+          "parent_drawing": "N/A"
+        },
+        "objects": [
+          {
+            "object_id": "PLT-001",
+            "object_type": "Plot Boundary",
+            "layer": "Boundary",
+            "geometry": {
+              "type": "polygon"
+            },
+            "coordinates": [
+              [
+                0,
+                0
+              ],
+              [
+                150,
+                0
+              ],
+              [
+                150,
+                111
+              ],
+              [
+                0,
+                111
+              ]
+            ],
+            "area": 16650.0,
+            "relationships": {
+              "contains": [
+                "BLD-001",
+                "BLD-002",
+                "ROA-001",
+                "GAT-001",
+                "GAT-002",
+                "PRK-001",
+                "PRK-002",
+                "PRK-003",
+                "GRN-001",
+                "UTL-001"
+              ]
+            },
+            "metadata": {
+              "reference_drawing": "MSL-001"
+            }
+          },
+          {
+            "object_id": "BLD-001",
+            "object_type": "Fabrication Shop",
+            "layer": "Buildings",
+            "geometry": {
+              "type": "polygon"
+            },
+            "coordinates": [
+              [
+                18,
+                20
+              ],
+              [
+                104.95,
+                20
+              ],
+              [
+                104.95,
+                58.5
+              ],
+              [
+                18,
+                58.5
+              ]
+            ],
+            "area": 3347.57,
+            "relationships": {
+              "within": [
+                "PLT-001"
+              ],
+              "nearest_road": [
+                "ROA-001"
+              ],
+              "connected_utilities": [
+                "UTL-001"
+              ]
+            },
+            "metadata": {
+              "label": "PHASE-1 FRONT SHED (B)"
+            }
+          },
+          {
+            "object_id": "BLD-002",
+            "object_type": "Rear Shed",
+            "layer": "Buildings",
+            "geometry": {
+              "type": "polygon"
+            },
+            "coordinates": [
+              [
+                18,
+                27
+              ],
+              [
+                104.95,
+                27
+              ],
+              [
+                104.95,
+                111
+              ],
+              [
+                18,
+                111
+              ]
+            ],
+            "area": 7303.8,
+            "relationships": {
+              "within": [
+                "PLT-001"
+              ],
+              "nearest_road": [
+                "ROA-001"
+              ],
+              "connected_utilities": [
+                "UTL-001"
+              ]
+            },
+            "metadata": {
+              "label": "REAR SHED (C)"
+            }
+          },
+          {
+            "object_id": "ROA-001",
+            "object_type": "Road",
+            "layer": "Circulation",
+            "geometry": {
+              "type": "polygon"
+            },
+            "coordinates": [
+              [
+                0,
+                0
+              ],
+              [
+                150,
+                0
+              ],
+              [
+                150,
+                18
+              ],
+              [
+                0,
+                18
+              ]
+            ],
+            "length": 150.0,
+            "metadata": {
+              "label": "ROAD 18M WIDE"
+            }
+          },
+          {
+            "object_id": "GAT-001",
+            "object_type": "Gate",
+            "layer": "Access",
+            "geometry": {
+              "type": "point"
+            },
+            "coordinates": [
+              [
+                0,
+                0
+              ]
+            ],
+            "metadata": {
+              "label": "MAIN GATE"
+            }
+          },
+          {
+            "object_id": "GAT-002",
+            "object_type": "Gate",
+            "layer": "Access",
+            "geometry": {
+              "type": "point"
+            },
+            "coordinates": [
+              [
+                150,
+                0
+              ]
+            ],
+            "metadata": {
+              "label": "MAIN GATE"
+            }
+          },
+          {
+            "object_id": "PRK-001",
+            "object_type": "Parking",
+            "layer": "Parking",
+            "geometry": {
+              "type": "polygon"
+            },
+            "coordinates": [
+              [
+                0,
+                0
+              ],
+              [
+                120,
+                0
+              ],
+              [
+                120,
+                8
+              ],
+              [
+                0,
+                8
+              ]
+            ],
+            "length": 120.0,
+            "area": 960.0,
+            "metadata": {
+              "label": "36 NOS. CAR PARKING"
+            }
+          },
+          {
+            "object_id": "PRK-002",
+            "object_type": "Parking",
+            "layer": "Parking",
+            "geometry": {
+              "type": "polygon"
+            },
+            "coordinates": [
+              [
+                18,
+                95
+              ],
+              [
+                88,
+                95
+              ],
+              [
+                88,
+                100
+              ],
+              [
+                18,
+                100
+              ]
+            ],
+            "length": 70.0,
+            "area": 350.0,
+            "metadata": {
+              "label": "30 NOS. TWO WHEELER PARKING"
+            }
+          },
+          {
+            "object_id": "PRK-003",
+            "object_type": "Parking",
+            "layer": "Parking",
+            "geometry": {
+              "type": "polygon"
+            },
+            "coordinates": [
+              [
+                110,
+                95
+              ],
+              [
+                145,
+                95
+              ],
+              [
+                145,
+                104
+              ],
+              [
+                110,
+                104
+              ]
+            ],
+            "length": 35.0,
+            "area": 315.0,
+            "metadata": {
+              "label": "8 NOS. CAR PARKING"
+            }
+          },
+          {
+            "object_id": "GRN-001",
+            "object_type": "Green Area",
+            "layer": "Site Features",
+            "geometry": {
+              "type": "polygon"
+            },
+            "coordinates": [
+              [
+                0,
+                100
+              ],
+              [
+                150,
+                100
+              ],
+              [
+                150,
+                111
+              ],
+              [
+                0,
+                111
+              ]
+            ],
+            "area": 1650.0,
+            "metadata": {
+              "label": "EXISTING PLANTATION"
+            }
+          },
+          {
+            "object_id": "UTL-001",
+            "object_type": "Utility Corridor",
+            "layer": "Utilities",
+            "geometry": {
+              "type": "polygon"
+            },
+            "coordinates": [
+              [
+                134,
+                18
+              ],
+              [
+                145,
+                18
+              ],
+              [
+                145,
+                95
+              ],
+              [
+                134,
+                95
+              ]
+            ],
+            "length": 77.0,
+            "metadata": {
+              "label": "RIGHT SIDE SETBACK UTILITY CORRIDOR"
+            }
+          },
+          {
+            "object_id": "LBL-001",
+            "object_type": "Label",
+            "layer": "Annotations",
+            "geometry": {
+              "type": "text"
+            },
+            "coordinates": [
+              [
+                54,
+                34
+              ]
+            ],
+            "metadata": {
+              "text": "PHASE-1 FRONT SHED (B)"
+            }
+          },
+          {
+            "object_id": "LBL-002",
+            "object_type": "Label",
+            "layer": "Annotations",
+            "geometry": {
+              "type": "text"
+            },
+            "coordinates": [
+              [
+                54,
+                83
+              ]
+            ],
+            "metadata": {
+              "text": "REAR SHED (C)"
+            }
+          },
+          {
+            "object_id": "LBL-003",
+            "object_type": "Label",
+            "layer": "Annotations",
+            "geometry": {
+              "type": "text"
+            },
+            "coordinates": [
+              [
+                72,
+                104
+              ]
+            ],
+            "metadata": {
+              "text": "EXISTING PLANTATION"
+            }
+          }
+        ]
+      }
+    },
+    "extraction": {
+      "annotation_count": 14,
+      "source_format": "JPEG",
+      "source_path": "PDP\\Package-2\\ICVMSP\\01_Master_Inputs\\Drawings\\Plant_layout.jpeg"
+    },
+    "mer_register_id": "MER-001",
+    "equipment_master_count": 95,
+    "smr_register_id": "SMR-001",
+    "site_master_count": 20,
+    "site_master_documents": [
+      "SITE PLAN SP6-69 GHILOTH.pdf",
+      "SPL-69 GHILOTH.dwg"
+    ],
+    "site_master_location": "Plot SP6-69, Industrial Area Ghiloth, District Alwar, Rajasthan",
+    "site_master_source_preserved": true
+  },
+  "site_master": {
+    "register_id": "SMR-001",
+    "title": "Site Master Plan",
+    "revision": "Rev-00",
+    "status": "Engineering Baseline",
+    "location": "Plot SP6-69, Industrial Area Ghiloth, District Alwar, Rajasthan",
+    "plot_number": "SP6-69",
+    "drawing_type": "Site Master Plan",
+    "source_documents": [
+      {
+        "file_name": "SITE PLAN SP6-69 GHILOTH.pdf",
+        "format": "PDF",
+        "copied_to": "PDP/Package-2/ICVMSP/01_Master_Inputs/Drawings/SITE PLAN SP6-69 GHILOTH.pdf",
+        "size_bytes": 205606,
+        "checksum": "9f4a5b856452cb6a4926755e302d2b07481c9eb42d37cf97ebd653e9eb73b928",
+        "preserved_unchanged": true
+      },
+      {
+        "file_name": "SPL-69 GHILOTH.dwg",
+        "format": "DWG",
+        "copied_to": "PDP/Package-2/ICVMSP/01_Master_Inputs/Drawings/SPL-69 GHILOTH.dwg",
+        "size_bytes": 153943,
+        "checksum": "ebdab1b60d0e8c7314d7d7c20d1817a82dbcd082a0eb4ddd27db571721bdcb57",
+        "preserved_unchanged": true
+      }
+    ],
+    "linked_model_object_ids": [
+      "PLT-001",
+      "BLD-001",
+      "BLD-002",
+      "ROA-001",
+      "GAT-001",
+      "GAT-002",
+      "PRK-001",
+      "PRK-002",
+      "PRK-003",
+      "GRN-001",
+      "UTL-001",
+      "LBL-001",
+      "LBL-002",
+      "LBL-003"
+    ],
+    "site_objects": [
+      {
+        "object_id": "SITE-001",
+        "name": "Site Boundary",
+        "object_type": "Site Boundary",
+        "category": "Boundary",
+        "status": "Existing",
+        "geometry": {
+          "type": "polygon"
+        },
+        "coordinates": [
+          [
+            0,
+            0
+          ],
+          [
+            150,
+            0
+          ],
+          [
+            150,
+            111
+          ],
+          [
+            0,
+            111
+          ]
+        ],
+        "bounding_box": [
+          0,
+          0,
+          150,
+          111
+        ],
+        "area": 16658.0,
+        "length": null,
+        "width": null,
+        "capacity": null,
+        "elevation": null,
+        "drawing_reference": "SMR-001",
+        "revision": "Rev-00",
+        "parent_object": null,
+        "related_objects": [
+          "PLT-001",
+          "BLD-001",
+          "BLD-002",
+          "ROA-001",
+          "GAT-001",
+          "GAT-002",
+          "PRK-001",
+          "PRK-002",
+          "PRK-003",
+          "GRN-001",
+          "UTL-001"
+        ],
+        "remarks": "Controlled site boundary derived from the site master plan.",
+        "metadata": {
+          "source_documents": [
+            "SITE PLAN SP6-69 GHILOTH.pdf",
+            "SPL-69 GHILOTH.dwg"
+          ],
+          "confidence": "Manual Review",
+          "last_updated": "2026-07-20T11:21:45.327049+05:30"
+        }
+      },
+      {
+        "object_id": "NDR-001",
+        "name": "North Direction",
+        "object_type": "North Direction",
+        "category": "Orientation",
+        "status": "Existing",
+        "geometry": {
+          "type": "point"
+        },
+        "coordinates": [
+          [
+            12,
+            104
+          ]
+        ],
+        "bounding_box": [
+          12,
+          104,
+          12,
+          104
+        ],
+        "area": null,
+        "length": null,
+        "width": null,
+        "capacity": null,
+        "elevation": null,
+        "drawing_reference": "SMR-001",
+        "revision": "Rev-00",
+        "parent_object": "SITE-001",
+        "related_objects": [],
+        "remarks": "North marker shown on the site plan.",
+        "metadata": {
+          "source_documents": [
+            "SITE PLAN SP6-69 GHILOTH.pdf",
+            "SPL-69 GHILOTH.dwg"
+          ],
+          "confidence": "Manual Review",
+          "last_updated": "2026-07-20T11:21:45.327049+05:30"
+        }
+      },
+      {
+        "object_id": "FST-001",
+        "name": "Front Setback",
+        "object_type": "Front Setback",
+        "category": "Setback",
+        "status": "Existing",
+        "geometry": {
+          "type": "polygon"
+        },
+        "coordinates": [
+          [
+            0,
+            0
+          ],
+          [
+            150,
+            0
+          ],
+          [
+            150,
+            20
+          ],
+          [
+            0,
+            20
+          ]
+        ],
+        "bounding_box": [
+          0,
+          0,
+          150,
+          20
+        ],
+        "area": 3000.0,
+        "length": 150.0,
+        "width": 20.0,
+        "capacity": null,
+        "elevation": null,
+        "drawing_reference": "SMR-001",
+        "revision": "Rev-00",
+        "parent_object": "SITE-001",
+        "related_objects": [
+          "ROA-001",
+          "PRK-001",
+          "GAT-001",
+          "GAT-002"
+        ],
+        "remarks": "Front setback band indicated in the site plan.",
+        "metadata": {
+          "source_documents": [
+            "SITE PLAN SP6-69 GHILOTH.pdf",
+            "SPL-69 GHILOTH.dwg"
+          ],
+          "confidence": "Manual Review",
+          "last_updated": "2026-07-20T11:21:45.327049+05:30"
+        }
+      },
+      {
+        "object_id": "RST-001",
+        "name": "Rear Setback",
+        "object_type": "Rear Setback",
+        "category": "Setback",
+        "status": "Existing",
+        "geometry": {
+          "type": "polygon"
+        },
+        "coordinates": [
+          [
+            0,
+            95.7
+          ],
+          [
+            150,
+            95.7
+          ],
+          [
+            150,
+            111
+          ],
+          [
+            0,
+            111
+          ]
+        ],
+        "bounding_box": [
+          0,
+          95.7,
+          150,
+          111
+        ],
+        "area": 2295.0,
+        "length": 150.0,
+        "width": 15.3,
+        "capacity": null,
+        "elevation": null,
+        "drawing_reference": "SMR-001",
+        "revision": "Rev-00",
+        "parent_object": "SITE-001",
+        "related_objects": [
+          "BLD-002"
+        ],
+        "remarks": "Rear setback band indicated in the site plan.",
+        "metadata": {
+          "source_documents": [
+            "SITE PLAN SP6-69 GHILOTH.pdf",
+            "SPL-69 GHILOTH.dwg"
+          ],
+          "confidence": "Manual Review",
+          "last_updated": "2026-07-20T11:21:45.327049+05:30"
+        }
+      },
+      {
+        "object_id": "LST-001",
+        "name": "Left Setback",
+        "object_type": "Left Setback",
+        "category": "Setback",
+        "status": "Existing",
+        "geometry": {
+          "type": "polygon"
+        },
+        "coordinates": [
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            111
+          ],
+          [
+            0,
+            111
+          ]
+        ],
+        "bounding_box": [
+          0,
+          0,
+          6,
+          111
+        ],
+        "area": 666.0,
+        "length": 111.0,
+        "width": 6.0,
+        "capacity": null,
+        "elevation": null,
+        "drawing_reference": "SMR-001",
+        "revision": "Rev-00",
+        "parent_object": "SITE-001",
+        "related_objects": [],
+        "remarks": "Left setback band indicated in the site plan.",
+        "metadata": {
+          "source_documents": [
+            "SITE PLAN SP6-69 GHILOTH.pdf",
+            "SPL-69 GHILOTH.dwg"
+          ],
+          "confidence": "Manual Review",
+          "last_updated": "2026-07-20T11:21:45.327049+05:30"
+        }
+      },
+      {
+        "object_id": "RGT-001",
+        "name": "Right Setback",
+        "object_type": "Right Setback",
+        "category": "Setback",
+        "status": "Existing",
+        "geometry": {
+          "type": "polygon"
+        },
+        "coordinates": [
+          [
+            140,
+            0
+          ],
+          [
+            150,
+            0
+          ],
+          [
+            150,
+            111
+          ],
+          [
+            140,
+            111
+          ]
+        ],
+        "bounding_box": [
+          140,
+          0,
+          150,
+          111
+        ],
+        "area": 1110.0,
+        "length": 111.0,
+        "width": 10.0,
+        "capacity": null,
+        "elevation": null,
+        "drawing_reference": "SMR-001",
+        "revision": "Rev-00",
+        "parent_object": "SITE-001",
+        "related_objects": [
+          "UTL-001"
+        ],
+        "remarks": "Right setback band indicated in the site plan.",
+        "metadata": {
+          "source_documents": [
+            "SITE PLAN SP6-69 GHILOTH.pdf",
+            "SPL-69 GHILOTH.dwg"
+          ],
+          "confidence": "Manual Review",
+          "last_updated": "2026-07-20T11:21:45.327049+05:30"
+        }
+      },
+      {
+        "object_id": "PKG-001",
+        "name": "Parking Area",
+        "object_type": "Parking Area",
+        "category": "Circulation",
+        "status": "Existing",
+        "geometry": {
+          "type": "polygon"
+        },
+        "coordinates": null,
+        "bounding_box": null,
+        "area": null,
+        "length": null,
+        "width": null,
+        "capacity": null,
+        "elevation": null,
+        "drawing_reference": "SMR-001",
+        "revision": "Rev-00",
+        "parent_object": "SITE-001",
+        "related_objects": [
+          "PRK-001",
+          "PRK-002",
+          "PRK-003"
+        ],
+        "remarks": "Aggregate parking zone referenced by the site plan parking counts.",
+        "metadata": {
+          "source_documents": [
+            "SITE PLAN SP6-69 GHILOTH.pdf",
+            "SPL-69 GHILOTH.dwg"
+          ],
+          "confidence": "Manual Review",
+          "last_updated": "2026-07-20T11:21:45.327049+05:30"
+        }
+      },
+      {
+        "object_id": "PHS-001",
+        "name": "Phase-1",
+        "object_type": "Phase-1",
+        "category": "Phase Area",
+        "status": "Existing",
+        "geometry": {
+          "type": "polygon"
+        },
+        "coordinates": [
+          [
+            18,
+            20
+          ],
+          [
+            104.95,
+            20
+          ],
+          [
+            104.95,
+            58.5
+          ],
+          [
+            18,
+            58.5
+          ]
+        ],
+        "bounding_box": [
+          18,
+          20,
+          104.95,
+          58.5
+        ],
+        "area": 3347.57,
+        "length": 86.95,
+        "width": 38.5,
+        "capacity": null,
+        "elevation": null,
+        "drawing_reference": "SMR-001",
+        "revision": "Rev-00",
+        "parent_object": "SITE-001",
+        "related_objects": [
+          "BLD-001",
+          "LBL-001"
+        ],
+        "remarks": "Phase-1 zone aligned to the front shed on the site plan.",
+        "metadata": {
+          "source_documents": [
+            "SITE PLAN SP6-69 GHILOTH.pdf",
+            "SPL-69 GHILOTH.dwg"
+          ],
+          "confidence": "Manual Review",
+          "last_updated": "2026-07-20T11:21:45.327049+05:30"
+        }
+      },
+      {
+        "object_id": "PHS-002",
+        "name": "Phase-2",
+        "object_type": "Phase-2",
+        "category": "Phase Area",
+        "status": "Reserved",
+        "geometry": {
+          "type": "polygon"
+        },
+        "coordinates": null,
+        "bounding_box": null,
+        "area": null,
+        "length": null,
+        "width": null,
+        "capacity": null,
+        "elevation": null,
+        "drawing_reference": "SMR-001",
+        "revision": "Rev-00",
+        "parent_object": "SITE-001",
+        "related_objects": [],
+        "remarks": "Phase-2 is not explicitly depicted in the supplied source documents.",
+        "metadata": {
+          "source_documents": [
+            "SITE PLAN SP6-69 GHILOTH.pdf",
+            "SPL-69 GHILOTH.dwg"
+          ],
+          "confidence": "Manual Review",
+          "last_updated": "2026-07-20T11:21:45.327049+05:30"
+        }
+      },
+      {
+        "object_id": "PHS-003",
+        "name": "Phase-3",
+        "object_type": "Phase-3",
+        "category": "Phase Area",
+        "status": "Reserved",
+        "geometry": {
+          "type": "polygon"
+        },
+        "coordinates": null,
+        "bounding_box": null,
+        "area": null,
+        "length": null,
+        "width": null,
+        "capacity": null,
+        "elevation": null,
+        "drawing_reference": "SMR-001",
+        "revision": "Rev-00",
+        "parent_object": "SITE-001",
+        "related_objects": [],
+        "remarks": "Phase-3 is not explicitly depicted in the supplied source documents.",
+        "metadata": {
+          "source_documents": [
+            "SITE PLAN SP6-69 GHILOTH.pdf",
+            "SPL-69 GHILOTH.dwg"
+          ],
+          "confidence": "Manual Review",
+          "last_updated": "2026-07-20T11:21:45.327049+05:30"
+        }
+      },
+      {
+        "object_id": "RMP-001",
+        "name": "Ramp",
+        "object_type": "Ramp",
+        "category": "Access",
+        "status": "Reserved",
+        "geometry": {
+          "type": "polygon"
+        },
+        "coordinates": null,
+        "bounding_box": null,
+        "area": null,
+        "length": null,
+        "width": null,
+        "capacity": null,
+        "elevation": null,
+        "drawing_reference": "SMR-001",
+        "revision": "Rev-00",
+        "parent_object": "SITE-001",
+        "related_objects": [],
+        "remarks": "Ramp is not clearly delineated in the supplied source documents.",
+        "metadata": {
+          "source_documents": [
+            "SITE PLAN SP6-69 GHILOTH.pdf",
+            "SPL-69 GHILOTH.dwg"
+          ],
+          "confidence": "Manual Review",
+          "last_updated": "2026-07-20T11:21:45.327049+05:30"
+        }
+      },
+      {
+        "object_id": "DCK-001",
+        "name": "Dock Levelers",
+        "object_type": "Dock Levelers",
+        "category": "Logistics",
+        "status": "Reserved",
+        "geometry": {
+          "type": "polygon"
+        },
+        "coordinates": null,
+        "bounding_box": null,
+        "area": null,
+        "length": null,
+        "width": null,
+        "capacity": null,
+        "elevation": null,
+        "drawing_reference": "SMR-001",
+        "revision": "Rev-00",
+        "parent_object": "SITE-001",
+        "related_objects": [],
+        "remarks": "Dock levelers are not explicitly shown in the supplied source documents.",
+        "metadata": {
+          "source_documents": [
+            "SITE PLAN SP6-69 GHILOTH.pdf",
+            "SPL-69 GHILOTH.dwg"
+          ],
+          "confidence": "Manual Review",
+          "last_updated": "2026-07-20T11:21:45.327049+05:30"
+        }
+      },
+      {
+        "object_id": "CAN-001",
+        "name": "Canopies",
+        "object_type": "Canopies",
+        "category": "Site Structure",
+        "status": "Reserved",
+        "geometry": {
+          "type": "polygon"
+        },
+        "coordinates": null,
+        "bounding_box": null,
+        "area": null,
+        "length": null,
+        "width": null,
+        "capacity": null,
+        "elevation": null,
+        "drawing_reference": "SMR-001",
+        "revision": "Rev-00",
+        "parent_object": "SITE-001",
+        "related_objects": [],
+        "remarks": "Canopies are not explicitly shown in the supplied source documents.",
+        "metadata": {
+          "source_documents": [
+            "SITE PLAN SP6-69 GHILOTH.pdf",
+            "SPL-69 GHILOTH.dwg"
+          ],
+          "confidence": "Manual Review",
+          "last_updated": "2026-07-20T11:21:45.327049+05:30"
+        }
+      },
+      {
+        "object_id": "TNK-001",
+        "name": "Fire Water Tank",
+        "object_type": "Fire Water Tank",
+        "category": "Utility Asset",
+        "status": "Seed",
+        "geometry": {
+          "type": "polygon"
+        },
+        "coordinates": null,
+        "bounding_box": null,
+        "area": null,
+        "length": null,
+        "width": null,
+        "capacity": null,
+        "elevation": null,
+        "drawing_reference": "SMR-001",
+        "revision": "Rev-00",
+        "parent_object": "SITE-001",
+        "related_objects": [
+          "UTL-001"
+        ],
+        "remarks": "Utility seed object requested by the site integration scope.",
+        "metadata": {
+          "source_documents": [
+            "SITE PLAN SP6-69 GHILOTH.pdf",
+            "SPL-69 GHILOTH.dwg"
+          ],
+          "confidence": "Manual Review",
+          "last_updated": "2026-07-20T11:21:45.327049+05:30"
+        }
+      },
+      {
+        "object_id": "TNK-002",
+        "name": "Domestic Water Tank",
+        "object_type": "Domestic Water Tank",
+        "category": "Utility Asset",
+        "status": "Seed",
+        "geometry": {
+          "type": "polygon"
+        },
+        "coordinates": null,
+        "bounding_box": null,
+        "area": null,
+        "length": null,
+        "width": null,
+        "capacity": null,
+        "elevation": null,
+        "drawing_reference": "SMR-001",
+        "revision": "Rev-00",
+        "parent_object": "SITE-001",
+        "related_objects": [
+          "UTL-001"
+        ],
+        "remarks": "Utility seed object requested by the site integration scope.",
+        "metadata": {
+          "source_documents": [
+            "SITE PLAN SP6-69 GHILOTH.pdf",
+            "SPL-69 GHILOTH.dwg"
+          ],
+          "confidence": "Manual Review",
+          "last_updated": "2026-07-20T11:21:45.327049+05:30"
+        }
+      },
+      {
+        "object_id": "TNK-003",
+        "name": "Combined Water Tank",
+        "object_type": "Combined Water Tank",
+        "category": "Utility Asset",
+        "status": "Seed",
+        "geometry": {
+          "type": "polygon"
+        },
+        "coordinates": null,
+        "bounding_box": null,
+        "area": null,
+        "length": null,
+        "width": null,
+        "capacity": null,
+        "elevation": null,
+        "drawing_reference": "SMR-001",
+        "revision": "Rev-00",
+        "parent_object": "SITE-001",
+        "related_objects": [
+          "UTL-001"
+        ],
+        "remarks": "Utility seed object requested by the site integration scope.",
+        "metadata": {
+          "source_documents": [
+            "SITE PLAN SP6-69 GHILOTH.pdf",
+            "SPL-69 GHILOTH.dwg"
+          ],
+          "confidence": "Manual Review",
+          "last_updated": "2026-07-20T11:21:45.327049+05:30"
+        }
+      },
+      {
+        "object_id": "TLB-001",
+        "name": "Toilet Block",
+        "object_type": "Toilet Block",
+        "category": "Support Block",
+        "status": "Reserved",
+        "geometry": {
+          "type": "polygon"
+        },
+        "coordinates": null,
+        "bounding_box": null,
+        "area": null,
+        "length": null,
+        "width": null,
+        "capacity": null,
+        "elevation": null,
+        "drawing_reference": "SMR-001",
+        "revision": "Rev-00",
+        "parent_object": "SITE-001",
+        "related_objects": [],
+        "remarks": "Toilet block is not explicitly shown in the supplied source documents.",
+        "metadata": {
+          "source_documents": [
+            "SITE PLAN SP6-69 GHILOTH.pdf",
+            "SPL-69 GHILOTH.dwg"
+          ],
+          "confidence": "Manual Review",
+          "last_updated": "2026-07-20T11:21:45.327049+05:30"
+        }
+      },
+      {
+        "object_id": "CHG-001",
+        "name": "Changing Room",
+        "object_type": "Changing Room",
+        "category": "Support Block",
+        "status": "Reserved",
+        "geometry": {
+          "type": "polygon"
+        },
+        "coordinates": null,
+        "bounding_box": null,
+        "area": null,
+        "length": null,
+        "width": null,
+        "capacity": null,
+        "elevation": null,
+        "drawing_reference": "SMR-001",
+        "revision": "Rev-00",
+        "parent_object": "SITE-001",
+        "related_objects": [],
+        "remarks": "Changing room is not explicitly shown in the supplied source documents.",
+        "metadata": {
+          "source_documents": [
+            "SITE PLAN SP6-69 GHILOTH.pdf",
+            "SPL-69 GHILOTH.dwg"
+          ],
+          "confidence": "Manual Review",
+          "last_updated": "2026-07-20T11:21:45.327049+05:30"
+        }
+      },
+      {
+        "object_id": "JAN-001",
+        "name": "Janitor Room",
+        "object_type": "Janitor Room",
+        "category": "Support Block",
+        "status": "Reserved",
+        "geometry": {
+          "type": "polygon"
+        },
+        "coordinates": null,
+        "bounding_box": null,
+        "area": null,
+        "length": null,
+        "width": null,
+        "capacity": null,
+        "elevation": null,
+        "drawing_reference": "SMR-001",
+        "revision": "Rev-00",
+        "parent_object": "SITE-001",
+        "related_objects": [],
+        "remarks": "Janitor room is not explicitly shown in the supplied source documents.",
+        "metadata": {
+          "source_documents": [
+            "SITE PLAN SP6-69 GHILOTH.pdf",
+            "SPL-69 GHILOTH.dwg"
+          ],
+          "confidence": "Manual Review",
+          "last_updated": "2026-07-20T11:21:45.327049+05:30"
+        }
+      },
+      {
+        "object_id": "DRW-001",
+        "name": "Drinking Water Area",
+        "object_type": "Drinking Water Area",
+        "category": "Support Block",
+        "status": "Reserved",
+        "geometry": {
+          "type": "polygon"
+        },
+        "coordinates": null,
+        "bounding_box": null,
+        "area": null,
+        "length": null,
+        "width": null,
+        "capacity": null,
+        "elevation": null,
+        "drawing_reference": "SMR-001",
+        "revision": "Rev-00",
+        "parent_object": "SITE-001",
+        "related_objects": [],
+        "remarks": "Drinking water area is not explicitly shown in the supplied source documents.",
+        "metadata": {
+          "source_documents": [
+            "SITE PLAN SP6-69 GHILOTH.pdf",
+            "SPL-69 GHILOTH.dwg"
+          ],
+          "confidence": "Manual Review",
+          "last_updated": "2026-07-20T11:21:45.327049+05:30"
+        }
+      }
+    ],
+    "validation_summary": {
+      "total_site_objects": 20,
+      "objects_with_geometry": 7,
+      "objects_with_null_geometry": 13,
+      "duplicate_ids": 0,
+      "broken_parent_links": 0,
+      "broken_equipment_links": 0,
+      "drawing_references_valid": true
+    },
+    "processing_timestamp": "2026-07-20T11:21:45.327049+05:30"
+  }
+}

@@ -1,0 +1,5072 @@
+{
+  "engine_id": "CAP-001",
+  "title": "Capital Expenditure Analytics Engine",
+  "revision": "Rev-00",
+  "architecture_version": "1.3.0",
+  "architecture_status": "FROZEN",
+  "processing_timestamp": "2026-07-20T14:58:34.062089+05:30",
+  "source_repositories": {
+    "site_master": "PDP/Package-2/ICVMSP/04_PMDB/site_master.json",
+    "equipment_master": "PDP/Package-2/ICVMSP/04_PMDB/equipment_master.json",
+    "digital_factory_model": "PDP/Package-2/ICVMSP/08_Exports/Digital_Factory_Model.json"
+  },
+  "validation": {
+    "equipment_count_expected": 95,
+    "equipment_count_processed": 95,
+    "missing_cost": 0,
+    "negative_cost": 0,
+    "duplicate_equipment": 0,
+    "missing_building": 0,
+    "missing_department": 0,
+    "missing_replacement_inputs": 0,
+    "validation_status": "PASS",
+    "notes": [
+      "Investment is Equipment Cost x Quantity.",
+      "Unknown costs and future replacement values remain NULL and are not estimated.",
+      "Shared equipment investment is split equally across linked buildings for building CAPEX."
+    ]
+  },
+  "summary": {
+    "engine_id": "CAP-001",
+    "title": "Capital Expenditure Analytics Engine Summary",
+    "revision": "Rev-00",
+    "architecture_version": "1.3.0",
+    "architecture_status": "FROZEN",
+    "processing_timestamp": "2026-07-20T14:58:34.062089+05:30",
+    "source_baselines": {
+      "site_master_register": "SMR-001",
+      "equipment_master_register": "MER-001",
+      "digital_factory_model": "MSL-001",
+      "factory_intelligence_architecture": "1.3.0"
+    },
+    "validation_status": "PASS",
+    "validation": {
+      "equipment_count_expected": 95,
+      "equipment_count_processed": 95,
+      "missing_cost": 0,
+      "negative_cost": 0,
+      "duplicate_equipment": 0,
+      "missing_building": 0,
+      "missing_department": 0,
+      "missing_replacement_inputs": 0,
+      "validation_status": "PASS",
+      "notes": [
+        "Investment is Equipment Cost x Quantity.",
+        "Unknown costs and future replacement values remain NULL and are not estimated.",
+        "Shared equipment investment is split equally across linked buildings for building CAPEX."
+      ]
+    },
+    "plant_summary": {
+      "total_equipment": 95,
+      "equipment_with_known_cost": 95,
+      "equipment_with_missing_cost": 0,
+      "total_equipment_investment_inr": 109510000.0,
+      "average_equipment_cost_inr": 1152736.84,
+      "highest_value_building_id": "BLD-002",
+      "highest_value_building_name": "Rear Shed (C)",
+      "highest_value_building_investment_inr": 67465000.0,
+      "highest_value_department": "Painting",
+      "highest_value_department_investment_inr": 18800000.0,
+      "average_investment_per_equipment_inr": 1152736.84,
+      "plant_area_sq_m": 10651.37,
+      "equipment_footprint_area_sq_m": 2007.62,
+      "investment_per_sq_m": 10281.31,
+      "current_replacement_value_inr": 109510000.0,
+      "future_replacement_value_inr": null
+    },
+    "building_summary": [
+      {
+        "building_id": "BLD-001",
+        "building_name": "Phase-1 Front Shed (B)",
+        "equipment_count": 68,
+        "building_investment_inr": 42045000.0,
+        "average_equipment_cost_inr": 618308.82,
+        "most_expensive_equipment": "HT Yard",
+        "most_expensive_equipment_id": "UT-EL-01",
+        "most_expensive_equipment_investment_inr": 5000000.0,
+        "building_area_sq_m": 3347.57,
+        "investment_density_inr_per_sq_m": 12559.86,
+        "capex_classification": "High Investment"
+      },
+      {
+        "building_id": "BLD-002",
+        "building_name": "Rear Shed (C)",
+        "equipment_count": 77,
+        "building_investment_inr": 67465000.0,
+        "average_equipment_cost_inr": 876168.83,
+        "most_expensive_equipment": "HT Yard",
+        "most_expensive_equipment_id": "UT-EL-01",
+        "most_expensive_equipment_investment_inr": 5000000.0,
+        "building_area_sq_m": 7303.8,
+        "investment_density_inr_per_sq_m": 9236.97,
+        "capex_classification": "Critical Investment"
+      }
+    ],
+    "department_summary": [
+      {
+        "department_name": "Painting",
+        "department_investment_inr": 18800000.0,
+        "equipment_count": 7,
+        "average_equipment_cost_inr": 2685714.29,
+        "footprint_area_sq_m": 631.73,
+        "investment_density_inr_per_sq_m": 29759.55
+      },
+      {
+        "department_name": "Utility - Electrical",
+        "department_investment_inr": 18000000.0,
+        "equipment_count": 11,
+        "average_equipment_cost_inr": 1636363.64,
+        "footprint_area_sq_m": 273.13,
+        "investment_density_inr_per_sq_m": 65902.68
+      },
+      {
+        "department_name": "Structural Fabrication",
+        "department_investment_inr": 10300000.0,
+        "equipment_count": 10,
+        "average_equipment_cost_inr": 1030000.0,
+        "footprint_area_sq_m": 189.52,
+        "investment_density_inr_per_sq_m": 54347.83
+      },
+      {
+        "department_name": "Material Handling",
+        "department_investment_inr": 8940000.0,
+        "equipment_count": 6,
+        "average_equipment_cost_inr": 1490000.0,
+        "footprint_area_sq_m": 32.52,
+        "investment_density_inr_per_sq_m": 274907.75
+      },
+      {
+        "department_name": "Utility - Fire Fighting",
+        "department_investment_inr": 7220000.0,
+        "equipment_count": 8,
+        "average_equipment_cost_inr": 902500.0,
+        "footprint_area_sq_m": 132.85,
+        "investment_density_inr_per_sq_m": 54347.01
+      },
+      {
+        "department_name": "Body Assembly",
+        "department_investment_inr": 5900000.0,
+        "equipment_count": 6,
+        "average_equipment_cost_inr": 983333.33,
+        "footprint_area_sq_m": 162.58,
+        "investment_density_inr_per_sq_m": 36289.83
+      },
+      {
+        "department_name": "Utility - Paint Shop",
+        "department_investment_inr": 5900000.0,
+        "equipment_count": 3,
+        "average_equipment_cost_inr": 1966666.67,
+        "footprint_area_sq_m": 46.45,
+        "investment_density_inr_per_sq_m": 127018.3
+      },
+      {
+        "department_name": "Utility - ETP/STP",
+        "department_investment_inr": 5850000.0,
+        "equipment_count": 4,
+        "average_equipment_cost_inr": 1462500.0,
+        "footprint_area_sq_m": 163.5,
+        "investment_density_inr_per_sq_m": 35779.82
+      },
+      {
+        "department_name": "Utility - Compressed Air",
+        "department_investment_inr": 5450000.0,
+        "equipment_count": 4,
+        "average_equipment_cost_inr": 1362500.0,
+        "footprint_area_sq_m": 24.16,
+        "investment_density_inr_per_sq_m": 225579.47
+      },
+      {
+        "department_name": "Inspection",
+        "department_investment_inr": 5180000.0,
+        "equipment_count": 5,
+        "average_equipment_cost_inr": 1036000.0,
+        "footprint_area_sq_m": 53.89,
+        "investment_density_inr_per_sq_m": 96121.73
+      },
+      {
+        "department_name": "Utility - Water",
+        "department_investment_inr": 4800000.0,
+        "equipment_count": 4,
+        "average_equipment_cost_inr": 1200000.0,
+        "footprint_area_sq_m": 176.51,
+        "investment_density_inr_per_sq_m": 27193.93
+      },
+      {
+        "department_name": "Utility - HVAC",
+        "department_investment_inr": 3860000.0,
+        "equipment_count": 4,
+        "average_equipment_cost_inr": 965000.0,
+        "footprint_area_sq_m": 13.94,
+        "investment_density_inr_per_sq_m": 276901.0
+      },
+      {
+        "department_name": "Welding",
+        "department_investment_inr": 3310000.0,
+        "equipment_count": 7,
+        "average_equipment_cost_inr": 472857.14,
+        "footprint_area_sq_m": 38.09,
+        "investment_density_inr_per_sq_m": 86899.45
+      },
+      {
+        "department_name": "Utility - IT Infrastructure",
+        "department_investment_inr": 2800000.0,
+        "equipment_count": 7,
+        "average_equipment_cost_inr": 400000.0,
+        "footprint_area_sq_m": 6.51,
+        "investment_density_inr_per_sq_m": 430107.53
+      },
+      {
+        "department_name": "Final Assembly",
+        "department_investment_inr": 1900000.0,
+        "equipment_count": 5,
+        "average_equipment_cost_inr": 380000.0,
+        "footprint_area_sq_m": 26.94,
+        "investment_density_inr_per_sq_m": 70527.1
+      },
+      {
+        "department_name": "Utility - Gas System",
+        "department_investment_inr": 1300000.0,
+        "equipment_count": 4,
+        "average_equipment_cost_inr": 325000.0,
+        "footprint_area_sq_m": 35.3,
+        "investment_density_inr_per_sq_m": 36827.2
+      }
+    ],
+    "executive_dashboard": {
+      "cards": [
+        {
+          "label": "Total Equipment Investment",
+          "value": 109510000.0
+        },
+        {
+          "label": "Average Equipment Cost",
+          "value": 1152736.84
+        },
+        {
+          "label": "Highest Value Building",
+          "value": "Rear Shed (C)"
+        },
+        {
+          "label": "Highest Value Department",
+          "value": "Painting"
+        },
+        {
+          "label": "Investment per sq.m",
+          "value": 10281.31
+        }
+      ],
+      "chart_data": {
+        "top_10_costliest_equipment": [
+          {
+            "equipment_id": "UT-EL-01",
+            "equipment_name": "HT Yard",
+            "equipment_cost_inr": 5000000.0,
+            "quantity": 1.0,
+            "building": [
+              "Phase-1 Front Shed (B)",
+              "Rear Shed (C)"
+            ],
+            "department": "Utility - Electrical",
+            "useful_life_years": 25.0,
+            "power_kw": null,
+            "air_requirement": "NA",
+            "water_requirement": "NA",
+            "footprint_area_sq_m": 185.81,
+            "investment_inr": 5000000.0,
+            "current_replacement_value_inr": 5000000.0,
+            "future_replacement_value_inr": null,
+            "linked_building_ids": [
+              "BLD-001",
+              "BLD-002"
+            ],
+            "linked_building_names": [
+              "Phase-1 Front Shed (B)",
+              "Rear Shed (C)"
+            ],
+            "building_allocations": [
+              {
+                "building_id": "BLD-001",
+                "building_name": "Phase-1 Front Shed (B)",
+                "allocated_investment_inr": 2500000.0
+              },
+              {
+                "building_id": "BLD-002",
+                "building_name": "Rear Shed (C)",
+                "allocated_investment_inr": 2500000.0
+              }
+            ],
+            "source_row": 48,
+            "source_register_id": "MER-001",
+            "calculation_status": "CALCULATED"
+          },
+          {
+            "equipment_id": "PT-02",
+            "equipment_name": "Dip Painting Tank (E-coat)",
+            "equipment_cost_inr": 4500000.0,
+            "quantity": 1.0,
+            "building": [
+              "Rear Shed (C)"
+            ],
+            "department": "Painting",
+            "useful_life_years": 15.0,
+            "power_kw": 20.0,
+            "air_requirement": "NA",
+            "water_requirement": "3 KLD",
+            "footprint_area_sq_m": 111.48,
+            "investment_inr": 4500000.0,
+            "current_replacement_value_inr": 4500000.0,
+            "future_replacement_value_inr": null,
+            "linked_building_ids": [
+              "BLD-002"
+            ],
+            "linked_building_names": [
+              "Rear Shed (C)"
+            ],
+            "building_allocations": [
+              {
+                "building_id": "BLD-002",
+                "building_name": "Rear Shed (C)",
+                "allocated_investment_inr": 4500000.0
+              }
+            ],
+            "source_row": 26,
+            "source_register_id": "MER-001",
+            "calculation_status": "CALCULATED"
+          },
+          {
+            "equipment_id": "UT-PS-02",
+            "equipment_name": "VOC Treatment (RTO/Carbon)",
+            "equipment_cost_inr": 4500000.0,
+            "quantity": 1.0,
+            "building": [
+              "Rear Shed (C)"
+            ],
+            "department": "Utility - Paint Shop",
+            "useful_life_years": 15.0,
+            "power_kw": 20.0,
+            "air_requirement": "20,000 CMH",
+            "water_requirement": "NA",
+            "footprint_area_sq_m": 27.87,
+            "investment_inr": 4500000.0,
+            "current_replacement_value_inr": 4500000.0,
+            "future_replacement_value_inr": null,
+            "linked_building_ids": [
+              "BLD-002"
+            ],
+            "linked_building_names": [
+              "Rear Shed (C)"
+            ],
+            "building_allocations": [
+              {
+                "building_id": "BLD-002",
+                "building_name": "Rear Shed (C)",
+                "allocated_investment_inr": 4500000.0
+              }
+            ],
+            "source_row": 80,
+            "source_register_id": "MER-001",
+            "calculation_status": "CALCULATED"
+          },
+          {
+            "equipment_id": "MH-01",
+            "equipment_name": "EOT Crane",
+            "equipment_cost_inr": 1800000.0,
+            "quantity": 2.0,
+            "building": [
+              "Phase-1 Front Shed (B)",
+              "Rear Shed (C)"
+            ],
+            "department": "Material Handling",
+            "useful_life_years": 20.0,
+            "power_kw": 15.0,
+            "air_requirement": "NA",
+            "water_requirement": "NA",
+            "footprint_area_sq_m": null,
+            "investment_inr": 3600000.0,
+            "current_replacement_value_inr": 3600000.0,
+            "future_replacement_value_inr": null,
+            "linked_building_ids": [
+              "BLD-001",
+              "BLD-002"
+            ],
+            "linked_building_names": [
+              "Phase-1 Front Shed (B)",
+              "Rear Shed (C)"
+            ],
+            "building_allocations": [
+              {
+                "building_id": "BLD-001",
+                "building_name": "Phase-1 Front Shed (B)",
+                "allocated_investment_inr": 1800000.0
+              },
+              {
+                "building_id": "BLD-002",
+                "building_name": "Rear Shed (C)",
+                "allocated_investment_inr": 1800000.0
+              }
+            ],
+            "source_row": 32,
+            "source_register_id": "MER-001",
+            "calculation_status": "CALCULATED"
+          },
+          {
+            "equipment_id": "UT-CA-01",
+            "equipment_name": "Air Compressor",
+            "equipment_cost_inr": 1800000.0,
+            "quantity": 2.0,
+            "building": [
+              "Phase-1 Front Shed (B)",
+              "Rear Shed (C)"
+            ],
+            "department": "Utility - Compressed Air",
+            "useful_life_years": 15.0,
+            "power_kw": 75.0,
+            "air_requirement": "500 CFM (output)",
+            "water_requirement": "NA",
+            "footprint_area_sq_m": 13.94,
+            "investment_inr": 3600000.0,
+            "current_replacement_value_inr": 3600000.0,
+            "future_replacement_value_inr": null,
+            "linked_building_ids": [
+              "BLD-001",
+              "BLD-002"
+            ],
+            "linked_building_names": [
+              "Phase-1 Front Shed (B)",
+              "Rear Shed (C)"
+            ],
+            "building_allocations": [
+              {
+                "building_id": "BLD-001",
+                "building_name": "Phase-1 Front Shed (B)",
+                "allocated_investment_inr": 1800000.0
+              },
+              {
+                "building_id": "BLD-002",
+                "building_name": "Rear Shed (C)",
+                "allocated_investment_inr": 1800000.0
+              }
+            ],
+            "source_row": 59,
+            "source_register_id": "MER-001",
+            "calculation_status": "CALCULATED"
+          },
+          {
+            "equipment_id": "PT-01",
+            "equipment_name": "Pretreatment Tank (7-stage)",
+            "equipment_cost_inr": 3500000.0,
+            "quantity": 1.0,
+            "building": [
+              "Rear Shed (C)"
+            ],
+            "department": "Painting",
+            "useful_life_years": 15.0,
+            "power_kw": 10.0,
+            "air_requirement": "NA",
+            "water_requirement": "5 KLD",
+            "footprint_area_sq_m": 139.35,
+            "investment_inr": 3500000.0,
+            "current_replacement_value_inr": 3500000.0,
+            "future_replacement_value_inr": null,
+            "linked_building_ids": [
+              "BLD-002"
+            ],
+            "linked_building_names": [
+              "Rear Shed (C)"
+            ],
+            "building_allocations": [
+              {
+                "building_id": "BLD-002",
+                "building_name": "Rear Shed (C)",
+                "allocated_investment_inr": 3500000.0
+              }
+            ],
+            "source_row": 25,
+            "source_register_id": "MER-001",
+            "calculation_status": "CALCULATED"
+          },
+          {
+            "equipment_id": "PT-04",
+            "equipment_name": "Paint Booth (bus size, downdraft)",
+            "equipment_cost_inr": 3500000.0,
+            "quantity": 1.0,
+            "building": [
+              "Rear Shed (C)"
+            ],
+            "department": "Painting",
+            "useful_life_years": 15.0,
+            "power_kw": 30.0,
+            "air_requirement": "Air handling integrated",
+            "water_requirement": "NA",
+            "footprint_area_sq_m": 185.81,
+            "investment_inr": 3500000.0,
+            "current_replacement_value_inr": 3500000.0,
+            "future_replacement_value_inr": null,
+            "linked_building_ids": [
+              "BLD-002"
+            ],
+            "linked_building_names": [
+              "Rear Shed (C)"
+            ],
+            "building_allocations": [
+              {
+                "building_id": "BLD-002",
+                "building_name": "Rear Shed (C)",
+                "allocated_investment_inr": 3500000.0
+              }
+            ],
+            "source_row": 28,
+            "source_register_id": "MER-001",
+            "calculation_status": "CALCULATED"
+          },
+          {
+            "equipment_id": "IN-05",
+            "equipment_name": "CMM (optional)",
+            "equipment_cost_inr": 3500000.0,
+            "quantity": 1.0,
+            "building": [
+              "Rear Shed (C)"
+            ],
+            "department": "Inspection",
+            "useful_life_years": 15.0,
+            "power_kw": 5.0,
+            "air_requirement": "NA",
+            "water_requirement": "NA",
+            "footprint_area_sq_m": 18.58,
+            "investment_inr": 3500000.0,
+            "current_replacement_value_inr": 3500000.0,
+            "future_replacement_value_inr": null,
+            "linked_building_ids": [
+              "BLD-002"
+            ],
+            "linked_building_names": [
+              "Rear Shed (C)"
+            ],
+            "building_allocations": [
+              {
+                "building_id": "BLD-002",
+                "building_name": "Rear Shed (C)",
+                "allocated_investment_inr": 3500000.0
+              }
+            ],
+            "source_row": 47,
+            "source_register_id": "MER-001",
+            "calculation_status": "CALCULATED"
+          },
+          {
+            "equipment_id": "UT-EL-03",
+            "equipment_name": "DG Set",
+            "equipment_cost_inr": 3500000.0,
+            "quantity": 1.0,
+            "building": [
+              "Phase-1 Front Shed (B)",
+              "Rear Shed (C)"
+            ],
+            "department": "Utility - Electrical",
+            "useful_life_years": 20.0,
+            "power_kw": null,
+            "air_requirement": "NA",
+            "water_requirement": "NA",
+            "footprint_area_sq_m": 27.87,
+            "investment_inr": 3500000.0,
+            "current_replacement_value_inr": 3500000.0,
+            "future_replacement_value_inr": null,
+            "linked_building_ids": [
+              "BLD-001",
+              "BLD-002"
+            ],
+            "linked_building_names": [
+              "Phase-1 Front Shed (B)",
+              "Rear Shed (C)"
+            ],
+            "building_allocations": [
+              {
+                "building_id": "BLD-001",
+                "building_name": "Phase-1 Front Shed (B)",
+                "allocated_investment_inr": 1750000.0
+              },
+              {
+                "building_id": "BLD-002",
+                "building_name": "Rear Shed (C)",
+                "allocated_investment_inr": 1750000.0
+              }
+            ],
+            "source_row": 50,
+            "source_register_id": "MER-001",
+            "calculation_status": "CALCULATED"
+          },
+          {
+            "equipment_id": "UT-ES-01",
+            "equipment_name": "ETP",
+            "equipment_cost_inr": 3500000.0,
+            "quantity": 1.0,
+            "building": [
+              "Phase-1 Front Shed (B)",
+              "Rear Shed (C)"
+            ],
+            "department": "Utility - ETP/STP",
+            "useful_life_years": 20.0,
+            "power_kw": 10.0,
+            "air_requirement": "NA",
+            "water_requirement": "50 KLD",
+            "footprint_area_sq_m": 92.9,
+            "investment_inr": 3500000.0,
+            "current_replacement_value_inr": 3500000.0,
+            "future_replacement_value_inr": null,
+            "linked_building_ids": [
+              "BLD-001",
+              "BLD-002"
+            ],
+            "linked_building_names": [
+              "Phase-1 Front Shed (B)",
+              "Rear Shed (C)"
+            ],
+            "building_allocations": [
+              {
+                "building_id": "BLD-001",
+                "building_name": "Phase-1 Front Shed (B)",
+                "allocated_investment_inr": 1750000.0
+              },
+              {
+                "building_id": "BLD-002",
+                "building_name": "Rear Shed (C)",
+                "allocated_investment_inr": 1750000.0
+              }
+            ],
+            "source_row": 82,
+            "source_register_id": "MER-001",
+            "calculation_status": "CALCULATED"
+          }
+        ],
+        "top_10_costliest_buildings": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "equipment_count": 77,
+            "building_investment_inr": 67465000.0,
+            "average_equipment_cost_inr": 876168.83,
+            "most_expensive_equipment": "HT Yard",
+            "most_expensive_equipment_id": "UT-EL-01",
+            "most_expensive_equipment_investment_inr": 5000000.0,
+            "building_area_sq_m": 7303.8,
+            "investment_density_inr_per_sq_m": 9236.97,
+            "capex_classification": "Critical Investment"
+          },
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "equipment_count": 68,
+            "building_investment_inr": 42045000.0,
+            "average_equipment_cost_inr": 618308.82,
+            "most_expensive_equipment": "HT Yard",
+            "most_expensive_equipment_id": "UT-EL-01",
+            "most_expensive_equipment_investment_inr": 5000000.0,
+            "building_area_sq_m": 3347.57,
+            "investment_density_inr_per_sq_m": 12559.86,
+            "capex_classification": "High Investment"
+          }
+        ],
+        "top_departments_by_investment": [
+          {
+            "department_name": "Painting",
+            "department_investment_inr": 18800000.0,
+            "equipment_count": 7,
+            "average_equipment_cost_inr": 2685714.29,
+            "footprint_area_sq_m": 631.73,
+            "investment_density_inr_per_sq_m": 29759.55
+          },
+          {
+            "department_name": "Utility - Electrical",
+            "department_investment_inr": 18000000.0,
+            "equipment_count": 11,
+            "average_equipment_cost_inr": 1636363.64,
+            "footprint_area_sq_m": 273.13,
+            "investment_density_inr_per_sq_m": 65902.68
+          },
+          {
+            "department_name": "Structural Fabrication",
+            "department_investment_inr": 10300000.0,
+            "equipment_count": 10,
+            "average_equipment_cost_inr": 1030000.0,
+            "footprint_area_sq_m": 189.52,
+            "investment_density_inr_per_sq_m": 54347.83
+          },
+          {
+            "department_name": "Material Handling",
+            "department_investment_inr": 8940000.0,
+            "equipment_count": 6,
+            "average_equipment_cost_inr": 1490000.0,
+            "footprint_area_sq_m": 32.52,
+            "investment_density_inr_per_sq_m": 274907.75
+          },
+          {
+            "department_name": "Utility - Fire Fighting",
+            "department_investment_inr": 7220000.0,
+            "equipment_count": 8,
+            "average_equipment_cost_inr": 902500.0,
+            "footprint_area_sq_m": 132.85,
+            "investment_density_inr_per_sq_m": 54347.01
+          },
+          {
+            "department_name": "Body Assembly",
+            "department_investment_inr": 5900000.0,
+            "equipment_count": 6,
+            "average_equipment_cost_inr": 983333.33,
+            "footprint_area_sq_m": 162.58,
+            "investment_density_inr_per_sq_m": 36289.83
+          },
+          {
+            "department_name": "Utility - Paint Shop",
+            "department_investment_inr": 5900000.0,
+            "equipment_count": 3,
+            "average_equipment_cost_inr": 1966666.67,
+            "footprint_area_sq_m": 46.45,
+            "investment_density_inr_per_sq_m": 127018.3
+          },
+          {
+            "department_name": "Utility - ETP/STP",
+            "department_investment_inr": 5850000.0,
+            "equipment_count": 4,
+            "average_equipment_cost_inr": 1462500.0,
+            "footprint_area_sq_m": 163.5,
+            "investment_density_inr_per_sq_m": 35779.82
+          },
+          {
+            "department_name": "Utility - Compressed Air",
+            "department_investment_inr": 5450000.0,
+            "equipment_count": 4,
+            "average_equipment_cost_inr": 1362500.0,
+            "footprint_area_sq_m": 24.16,
+            "investment_density_inr_per_sq_m": 225579.47
+          },
+          {
+            "department_name": "Inspection",
+            "department_investment_inr": 5180000.0,
+            "equipment_count": 5,
+            "average_equipment_cost_inr": 1036000.0,
+            "footprint_area_sq_m": 53.89,
+            "investment_density_inr_per_sq_m": 96121.73
+          }
+        ]
+      }
+    },
+    "source_repositories": {
+      "site_master": "PDP/Package-2/ICVMSP/04_PMDB/site_master.json",
+      "equipment_master": "PDP/Package-2/ICVMSP/04_PMDB/equipment_master.json",
+      "digital_factory_model": "PDP/Package-2/ICVMSP/08_Exports/Digital_Factory_Model.json"
+    }
+  },
+  "calculations": {
+    "engine_id": "CAP-001",
+    "processing_timestamp": "2026-07-20T14:58:34.062089+05:30",
+    "architecture_version": "1.3.0",
+    "architecture_status": "FROZEN",
+    "classification_thresholds_inr": {
+      "low_max": 10000000,
+      "medium_max": 25000000,
+      "high_max": 50000000
+    },
+    "equipment_records": [
+      {
+        "equipment_id": "SF-01",
+        "equipment_name": "CNC Plasma Cutting Machine",
+        "equipment_cost_inr": 1500000.0,
+        "quantity": 2.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Structural Fabrication",
+        "useful_life_years": 15.0,
+        "power_kw": 15.0,
+        "air_requirement": "600 CFM",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 37.16,
+        "investment_inr": 3000000.0,
+        "current_replacement_value_inr": 3000000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 3000000.0
+          }
+        ],
+        "source_row": 2,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-02",
+        "equipment_name": "Fiber Laser Cutting Machine (optional)",
+        "equipment_cost_inr": 2800000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Structural Fabrication",
+        "useful_life_years": 15.0,
+        "power_kw": 25.0,
+        "air_requirement": "500 CFM (assist gas)",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 46.45,
+        "investment_inr": 2800000.0,
+        "current_replacement_value_inr": 2800000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 2800000.0
+          }
+        ],
+        "source_row": 3,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-03",
+        "equipment_name": "Hydraulic Shearing Machine",
+        "equipment_cost_inr": 900000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Structural Fabrication",
+        "useful_life_years": 15.0,
+        "power_kw": 11.0,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 18.58,
+        "investment_inr": 900000.0,
+        "current_replacement_value_inr": 900000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 900000.0
+          }
+        ],
+        "source_row": 4,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-04",
+        "equipment_name": "CNC Press Brake",
+        "equipment_cost_inr": 1200000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Structural Fabrication",
+        "useful_life_years": 15.0,
+        "power_kw": 15.0,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 23.23,
+        "investment_inr": 1200000.0,
+        "current_replacement_value_inr": 1200000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 1200000.0
+          }
+        ],
+        "source_row": 5,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-05",
+        "equipment_name": "Plate Rolling Machine",
+        "equipment_cost_inr": 800000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Structural Fabrication",
+        "useful_life_years": 15.0,
+        "power_kw": 11.0,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 18.58,
+        "investment_inr": 800000.0,
+        "current_replacement_value_inr": 800000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 800000.0
+          }
+        ],
+        "source_row": 6,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-06",
+        "equipment_name": "Pipe Bending Machine",
+        "equipment_cost_inr": 450000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Structural Fabrication",
+        "useful_life_years": 12.0,
+        "power_kw": 7.5,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 13.94,
+        "investment_inr": 450000.0,
+        "current_replacement_value_inr": 450000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 450000.0
+          }
+        ],
+        "source_row": 7,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-07",
+        "equipment_name": "Tube Cutting Machine",
+        "equipment_cost_inr": 350000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Structural Fabrication",
+        "useful_life_years": 12.0,
+        "power_kw": 5.5,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 9.29,
+        "investment_inr": 350000.0,
+        "current_replacement_value_inr": 350000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 350000.0
+          }
+        ],
+        "source_row": 8,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-08",
+        "equipment_name": "Section Cutting Saw",
+        "equipment_cost_inr": 250000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Structural Fabrication",
+        "useful_life_years": 12.0,
+        "power_kw": 5.5,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 7.43,
+        "investment_inr": 250000.0,
+        "current_replacement_value_inr": 250000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 250000.0
+          }
+        ],
+        "source_row": 9,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-09",
+        "equipment_name": "Iron Worker Machine",
+        "equipment_cost_inr": 400000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Structural Fabrication",
+        "useful_life_years": 15.0,
+        "power_kw": 5.5,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 9.29,
+        "investment_inr": 400000.0,
+        "current_replacement_value_inr": 400000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 400000.0
+          }
+        ],
+        "source_row": 10,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-10",
+        "equipment_name": "Drill Machine",
+        "equipment_cost_inr": 150000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Structural Fabrication",
+        "useful_life_years": 15.0,
+        "power_kw": 3.0,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 5.57,
+        "investment_inr": 150000.0,
+        "current_replacement_value_inr": 150000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 150000.0
+          }
+        ],
+        "source_row": 11,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "WL-01",
+        "equipment_name": "MIG Welding Machine",
+        "equipment_cost_inr": 150000.0,
+        "quantity": 4.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Welding",
+        "useful_life_years": 8.0,
+        "power_kw": 15.0,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 3.72,
+        "investment_inr": 600000.0,
+        "current_replacement_value_inr": 600000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 600000.0
+          }
+        ],
+        "source_row": 12,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "WL-02",
+        "equipment_name": "TIG Welding Machine",
+        "equipment_cost_inr": 180000.0,
+        "quantity": 2.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Welding",
+        "useful_life_years": 8.0,
+        "power_kw": 10.0,
+        "air_requirement": "Argon gas line",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 3.72,
+        "investment_inr": 360000.0,
+        "current_replacement_value_inr": 360000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 360000.0
+          }
+        ],
+        "source_row": 13,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "WL-03",
+        "equipment_name": "Spot Welding Machine",
+        "equipment_cost_inr": 350000.0,
+        "quantity": 2.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Welding",
+        "useful_life_years": 10.0,
+        "power_kw": 25.0,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 5.57,
+        "investment_inr": 700000.0,
+        "current_replacement_value_inr": 700000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 700000.0
+          }
+        ],
+        "source_row": 14,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "WL-04",
+        "equipment_name": "Stud Welding Machine",
+        "equipment_cost_inr": 250000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Welding",
+        "useful_life_years": 10.0,
+        "power_kw": 8.0,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 2.79,
+        "investment_inr": 250000.0,
+        "current_replacement_value_inr": 250000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 250000.0
+          }
+        ],
+        "source_row": 15,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "WL-05",
+        "equipment_name": "Welding Positioner",
+        "equipment_cost_inr": 300000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Welding",
+        "useful_life_years": 12.0,
+        "power_kw": 2.2,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 5.57,
+        "investment_inr": 300000.0,
+        "current_replacement_value_inr": 300000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 300000.0
+          }
+        ],
+        "source_row": 16,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "WL-06",
+        "equipment_name": "Welding Rotator",
+        "equipment_cost_inr": 400000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Welding",
+        "useful_life_years": 12.0,
+        "power_kw": 3.0,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 9.29,
+        "investment_inr": 400000.0,
+        "current_replacement_value_inr": 400000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 400000.0
+          }
+        ],
+        "source_row": 17,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "WL-07",
+        "equipment_name": "Welding Fume Extraction Units",
+        "equipment_cost_inr": 350000.0,
+        "quantity": 2.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Welding",
+        "useful_life_years": 10.0,
+        "power_kw": 5.5,
+        "air_requirement": "Exhaust duct network",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 7.43,
+        "investment_inr": 700000.0,
+        "current_replacement_value_inr": 700000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 700000.0
+          }
+        ],
+        "source_row": 18,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "BA-01",
+        "equipment_name": "Assembly Fixtures (set)",
+        "equipment_cost_inr": 1200000.0,
+        "quantity": 1.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Body Assembly",
+        "useful_life_years": 15.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 46.45,
+        "investment_inr": 1200000.0,
+        "current_replacement_value_inr": 1200000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 1200000.0
+          }
+        ],
+        "source_row": 19,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "BA-02",
+        "equipment_name": "Chassis Alignment Jig",
+        "equipment_cost_inr": 800000.0,
+        "quantity": 1.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Body Assembly",
+        "useful_life_years": 15.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 27.87,
+        "investment_inr": 800000.0,
+        "current_replacement_value_inr": 800000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 800000.0
+          }
+        ],
+        "source_row": 20,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "BA-03",
+        "equipment_name": "Roof Assembly Jig",
+        "equipment_cost_inr": 600000.0,
+        "quantity": 1.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Body Assembly",
+        "useful_life_years": 15.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 23.23,
+        "investment_inr": 600000.0,
+        "current_replacement_value_inr": 600000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 600000.0
+          }
+        ],
+        "source_row": 21,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "BA-04",
+        "equipment_name": "Side Panel Fixture",
+        "equipment_cost_inr": 500000.0,
+        "quantity": 2.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Body Assembly",
+        "useful_life_years": 15.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 18.58,
+        "investment_inr": 1000000.0,
+        "current_replacement_value_inr": 1000000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 1000000.0
+          }
+        ],
+        "source_row": 22,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "BA-05",
+        "equipment_name": "Floor Assembly Fixture",
+        "equipment_cost_inr": 500000.0,
+        "quantity": 1.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Body Assembly",
+        "useful_life_years": 15.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 18.58,
+        "investment_inr": 500000.0,
+        "current_replacement_value_inr": 500000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 500000.0
+          }
+        ],
+        "source_row": 23,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "BA-06",
+        "equipment_name": "Lifting Gantries",
+        "equipment_cost_inr": 900000.0,
+        "quantity": 2.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Body Assembly",
+        "useful_life_years": 20.0,
+        "power_kw": 5.0,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 27.87,
+        "investment_inr": 1800000.0,
+        "current_replacement_value_inr": 1800000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 1800000.0
+          }
+        ],
+        "source_row": 24,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "PT-01",
+        "equipment_name": "Pretreatment Tank (7-stage)",
+        "equipment_cost_inr": 3500000.0,
+        "quantity": 1.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Painting",
+        "useful_life_years": 15.0,
+        "power_kw": 10.0,
+        "air_requirement": "NA",
+        "water_requirement": "5 KLD",
+        "footprint_area_sq_m": 139.35,
+        "investment_inr": 3500000.0,
+        "current_replacement_value_inr": 3500000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 3500000.0
+          }
+        ],
+        "source_row": 25,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "PT-02",
+        "equipment_name": "Dip Painting Tank (E-coat)",
+        "equipment_cost_inr": 4500000.0,
+        "quantity": 1.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Painting",
+        "useful_life_years": 15.0,
+        "power_kw": 20.0,
+        "air_requirement": "NA",
+        "water_requirement": "3 KLD",
+        "footprint_area_sq_m": 111.48,
+        "investment_inr": 4500000.0,
+        "current_replacement_value_inr": 4500000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 4500000.0
+          }
+        ],
+        "source_row": 26,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "PT-03",
+        "equipment_name": "Drying Oven",
+        "equipment_cost_inr": 3000000.0,
+        "quantity": 1.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Painting",
+        "useful_life_years": 15.0,
+        "power_kw": 80.0,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 74.32,
+        "investment_inr": 3000000.0,
+        "current_replacement_value_inr": 3000000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 3000000.0
+          }
+        ],
+        "source_row": 27,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "PT-04",
+        "equipment_name": "Paint Booth (bus size, downdraft)",
+        "equipment_cost_inr": 3500000.0,
+        "quantity": 1.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Painting",
+        "useful_life_years": 15.0,
+        "power_kw": 30.0,
+        "air_requirement": "Air handling integrated",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 185.81,
+        "investment_inr": 3500000.0,
+        "current_replacement_value_inr": 3500000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 3500000.0
+          }
+        ],
+        "source_row": 28,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "PT-05",
+        "equipment_name": "Baking Oven",
+        "equipment_cost_inr": 2500000.0,
+        "quantity": 1.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Painting",
+        "useful_life_years": 15.0,
+        "power_kw": 60.0,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 74.32,
+        "investment_inr": 2500000.0,
+        "current_replacement_value_inr": 2500000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 2500000.0
+          }
+        ],
+        "source_row": 29,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "PT-06",
+        "equipment_name": "Air Handling Unit (Paint Shop)",
+        "equipment_cost_inr": 1200000.0,
+        "quantity": 1.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Painting",
+        "useful_life_years": 15.0,
+        "power_kw": 15.0,
+        "air_requirement": "20,000 CMH",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 18.58,
+        "investment_inr": 1200000.0,
+        "current_replacement_value_inr": 1200000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 1200000.0
+          }
+        ],
+        "source_row": 30,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "PT-07",
+        "equipment_name": "Paint Mixing Room Equipment",
+        "equipment_cost_inr": 600000.0,
+        "quantity": 1.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Painting",
+        "useful_life_years": 10.0,
+        "power_kw": 5.0,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 27.87,
+        "investment_inr": 600000.0,
+        "current_replacement_value_inr": 600000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 600000.0
+          }
+        ],
+        "source_row": 31,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "MH-01",
+        "equipment_name": "EOT Crane",
+        "equipment_cost_inr": 1800000.0,
+        "quantity": 2.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Material Handling",
+        "useful_life_years": 20.0,
+        "power_kw": 15.0,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": null,
+        "investment_inr": 3600000.0,
+        "current_replacement_value_inr": 3600000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 1800000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 1800000.0
+          }
+        ],
+        "source_row": 32,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "MH-02",
+        "equipment_name": "Jib Crane",
+        "equipment_cost_inr": 250000.0,
+        "quantity": 3.0,
+        "building": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "department": "Material Handling",
+        "useful_life_years": 20.0,
+        "power_kw": 3.0,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 4.65,
+        "investment_inr": 750000.0,
+        "current_replacement_value_inr": 750000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 750000.0
+          }
+        ],
+        "source_row": 33,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "MH-03",
+        "equipment_name": "Forklift",
+        "equipment_cost_inr": 1200000.0,
+        "quantity": 2.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Material Handling",
+        "useful_life_years": 10.0,
+        "power_kw": 15.0,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": null,
+        "investment_inr": 2400000.0,
+        "current_replacement_value_inr": 2400000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 1200000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 1200000.0
+          }
+        ],
+        "source_row": 34,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "MH-04",
+        "equipment_name": "Electric Pallet Truck",
+        "equipment_cost_inr": 250000.0,
+        "quantity": 3.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Material Handling",
+        "useful_life_years": 8.0,
+        "power_kw": 2.0,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": null,
+        "investment_inr": 750000.0,
+        "current_replacement_value_inr": 750000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 375000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 375000.0
+          }
+        ],
+        "source_row": 35,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "MH-05",
+        "equipment_name": "Hydraulic Trolley",
+        "equipment_cost_inr": 60000.0,
+        "quantity": 4.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Material Handling",
+        "useful_life_years": 10.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": null,
+        "investment_inr": 240000.0,
+        "current_replacement_value_inr": 240000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 120000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 120000.0
+          }
+        ],
+        "source_row": 36,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "MH-06",
+        "equipment_name": "Roller Conveyor",
+        "equipment_cost_inr": 400000.0,
+        "quantity": 3.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Material Handling",
+        "useful_life_years": 15.0,
+        "power_kw": 2.0,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 27.87,
+        "investment_inr": 1200000.0,
+        "current_replacement_value_inr": 1200000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 1200000.0
+          }
+        ],
+        "source_row": 37,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "FA-01",
+        "equipment_name": "Pneumatic Tool System",
+        "equipment_cost_inr": 600000.0,
+        "quantity": 1.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Final Assembly",
+        "useful_life_years": 10.0,
+        "power_kw": null,
+        "air_requirement": "200 CFM",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 9.29,
+        "investment_inr": 600000.0,
+        "current_replacement_value_inr": 600000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 600000.0
+          }
+        ],
+        "source_row": 38,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "FA-02",
+        "equipment_name": "Torque Wrenches (calibrated set)",
+        "equipment_cost_inr": 150000.0,
+        "quantity": 1.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Final Assembly",
+        "useful_life_years": 8.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 1.86,
+        "investment_inr": 150000.0,
+        "current_replacement_value_inr": 150000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 150000.0
+          }
+        ],
+        "source_row": 39,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "FA-03",
+        "equipment_name": "Glass Installation Equipment",
+        "equipment_cost_inr": 300000.0,
+        "quantity": 1.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Final Assembly",
+        "useful_life_years": 10.0,
+        "power_kw": 2.0,
+        "air_requirement": "100 CFM",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 5.57,
+        "investment_inr": 300000.0,
+        "current_replacement_value_inr": 300000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 300000.0
+          }
+        ],
+        "source_row": 40,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "FA-04",
+        "equipment_name": "Riveting Machines",
+        "equipment_cost_inr": 250000.0,
+        "quantity": 2.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Final Assembly",
+        "useful_life_years": 10.0,
+        "power_kw": 3.0,
+        "air_requirement": "100 CFM",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 4.65,
+        "investment_inr": 500000.0,
+        "current_replacement_value_inr": 500000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 500000.0
+          }
+        ],
+        "source_row": 41,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "FA-05",
+        "equipment_name": "Sealant Dispensing Equipment",
+        "equipment_cost_inr": 350000.0,
+        "quantity": 1.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Final Assembly",
+        "useful_life_years": 8.0,
+        "power_kw": 2.0,
+        "air_requirement": "80 CFM",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 5.57,
+        "investment_inr": 350000.0,
+        "current_replacement_value_inr": 350000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 350000.0
+          }
+        ],
+        "source_row": 42,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "IN-01",
+        "equipment_name": "Wheel Alignment Equipment",
+        "equipment_cost_inr": 800000.0,
+        "quantity": 1.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Inspection",
+        "useful_life_years": 10.0,
+        "power_kw": 3.0,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 18.58,
+        "investment_inr": 800000.0,
+        "current_replacement_value_inr": 800000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 800000.0
+          }
+        ],
+        "source_row": 43,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "IN-02",
+        "equipment_name": "Headlight Tester",
+        "equipment_cost_inr": 80000.0,
+        "quantity": 1.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Inspection",
+        "useful_life_years": 10.0,
+        "power_kw": 1.0,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 2.79,
+        "investment_inr": 80000.0,
+        "current_replacement_value_inr": 80000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 80000.0
+          }
+        ],
+        "source_row": 44,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "IN-03",
+        "equipment_name": "Air Leakage Test Equipment",
+        "equipment_cost_inr": 300000.0,
+        "quantity": 1.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Inspection",
+        "useful_life_years": 10.0,
+        "power_kw": null,
+        "air_requirement": "100 CFM",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 9.29,
+        "investment_inr": 300000.0,
+        "current_replacement_value_inr": 300000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 300000.0
+          }
+        ],
+        "source_row": 45,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "IN-04",
+        "equipment_name": "Measuring Instruments (set)",
+        "equipment_cost_inr": 500000.0,
+        "quantity": 1.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Inspection",
+        "useful_life_years": 8.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 4.65,
+        "investment_inr": 500000.0,
+        "current_replacement_value_inr": 500000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 500000.0
+          }
+        ],
+        "source_row": 46,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "IN-05",
+        "equipment_name": "CMM (optional)",
+        "equipment_cost_inr": 3500000.0,
+        "quantity": 1.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Inspection",
+        "useful_life_years": 15.0,
+        "power_kw": 5.0,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 18.58,
+        "investment_inr": 3500000.0,
+        "current_replacement_value_inr": 3500000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 3500000.0
+          }
+        ],
+        "source_row": 47,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-EL-01",
+        "equipment_name": "HT Yard",
+        "equipment_cost_inr": 5000000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Electrical",
+        "useful_life_years": 25.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 185.81,
+        "investment_inr": 5000000.0,
+        "current_replacement_value_inr": 5000000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 2500000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 2500000.0
+          }
+        ],
+        "source_row": 48,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-EL-02",
+        "equipment_name": "Transformer",
+        "equipment_cost_inr": 2500000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Electrical",
+        "useful_life_years": 25.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 27.87,
+        "investment_inr": 2500000.0,
+        "current_replacement_value_inr": 2500000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 1250000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 1250000.0
+          }
+        ],
+        "source_row": 49,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-EL-03",
+        "equipment_name": "DG Set",
+        "equipment_cost_inr": 3500000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Electrical",
+        "useful_life_years": 20.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 27.87,
+        "investment_inr": 3500000.0,
+        "current_replacement_value_inr": 3500000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 1750000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 1750000.0
+          }
+        ],
+        "source_row": 50,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-EL-04",
+        "equipment_name": "LT Panel",
+        "equipment_cost_inr": 1200000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Electrical",
+        "useful_life_years": 20.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 9.29,
+        "investment_inr": 1200000.0,
+        "current_replacement_value_inr": 1200000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 600000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 600000.0
+          }
+        ],
+        "source_row": 51,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-EL-05",
+        "equipment_name": "PCC Panel",
+        "equipment_cost_inr": 800000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Electrical",
+        "useful_life_years": 20.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 7.43,
+        "investment_inr": 800000.0,
+        "current_replacement_value_inr": 800000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 400000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 400000.0
+          }
+        ],
+        "source_row": 52,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-EL-06",
+        "equipment_name": "MCC Panel",
+        "equipment_cost_inr": 1500000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Electrical",
+        "useful_life_years": 20.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 9.29,
+        "investment_inr": 1500000.0,
+        "current_replacement_value_inr": 1500000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 750000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 750000.0
+          }
+        ],
+        "source_row": 53,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-EL-07",
+        "equipment_name": "APFC Panel",
+        "equipment_cost_inr": 600000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Electrical",
+        "useful_life_years": 15.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 5.57,
+        "investment_inr": 600000.0,
+        "current_replacement_value_inr": 600000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 300000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 300000.0
+          }
+        ],
+        "source_row": 54,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-EL-08",
+        "equipment_name": "Bus Duct",
+        "equipment_cost_inr": 1200000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Electrical",
+        "useful_life_years": 25.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": null,
+        "investment_inr": 1200000.0,
+        "current_replacement_value_inr": 1200000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 600000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 600000.0
+          }
+        ],
+        "source_row": 55,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-EL-09",
+        "equipment_name": "Cable Trays",
+        "equipment_cost_inr": 800000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Electrical",
+        "useful_life_years": 25.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": null,
+        "investment_inr": 800000.0,
+        "current_replacement_value_inr": 800000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 400000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 400000.0
+          }
+        ],
+        "source_row": 56,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-EL-10",
+        "equipment_name": "Earthing System",
+        "equipment_cost_inr": 500000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Electrical",
+        "useful_life_years": 25.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": null,
+        "investment_inr": 500000.0,
+        "current_replacement_value_inr": 500000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 250000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 250000.0
+          }
+        ],
+        "source_row": 57,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-EL-11",
+        "equipment_name": "Lightning Protection",
+        "equipment_cost_inr": 400000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Electrical",
+        "useful_life_years": 25.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": null,
+        "investment_inr": 400000.0,
+        "current_replacement_value_inr": 400000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 200000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 200000.0
+          }
+        ],
+        "source_row": 58,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-CA-01",
+        "equipment_name": "Air Compressor",
+        "equipment_cost_inr": 1800000.0,
+        "quantity": 2.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Compressed Air",
+        "useful_life_years": 15.0,
+        "power_kw": 75.0,
+        "air_requirement": "500 CFM (output)",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 13.94,
+        "investment_inr": 3600000.0,
+        "current_replacement_value_inr": 3600000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 1800000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 1800000.0
+          }
+        ],
+        "source_row": 59,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-CA-02",
+        "equipment_name": "Air Dryer",
+        "equipment_cost_inr": 400000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Compressed Air",
+        "useful_life_years": 12.0,
+        "power_kw": 5.0,
+        "air_requirement": "500 CFM",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 5.57,
+        "investment_inr": 400000.0,
+        "current_replacement_value_inr": 400000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 200000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 200000.0
+          }
+        ],
+        "source_row": 60,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-CA-03",
+        "equipment_name": "Air Receiver",
+        "equipment_cost_inr": 250000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Compressed Air",
+        "useful_life_years": 20.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 4.65,
+        "investment_inr": 250000.0,
+        "current_replacement_value_inr": 250000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 125000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 125000.0
+          }
+        ],
+        "source_row": 61,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-CA-04",
+        "equipment_name": "Air Distribution Network",
+        "equipment_cost_inr": 1200000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Compressed Air",
+        "useful_life_years": 20.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": null,
+        "investment_inr": 1200000.0,
+        "current_replacement_value_inr": 1200000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 600000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 600000.0
+          }
+        ],
+        "source_row": 62,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-WT-01",
+        "equipment_name": "Underground Water Tank",
+        "equipment_cost_inr": 1500000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Water",
+        "useful_life_years": 30.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "200 KL storage",
+        "footprint_area_sq_m": 139.35,
+        "investment_inr": 1500000.0,
+        "current_replacement_value_inr": 1500000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 750000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 750000.0
+          }
+        ],
+        "source_row": 63,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-WT-02",
+        "equipment_name": "Overhead Tank",
+        "equipment_cost_inr": 800000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Water",
+        "useful_life_years": 25.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "50 KL storage",
+        "footprint_area_sq_m": 18.58,
+        "investment_inr": 800000.0,
+        "current_replacement_value_inr": 800000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 400000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 400000.0
+          }
+        ],
+        "source_row": 64,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-WT-03",
+        "equipment_name": "Pumps (transfer/booster set)",
+        "equipment_cost_inr": 600000.0,
+        "quantity": 3.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Water",
+        "useful_life_years": 12.0,
+        "power_kw": 15.0,
+        "air_requirement": "NA",
+        "water_requirement": "10,000 LPH",
+        "footprint_area_sq_m": 9.29,
+        "investment_inr": 1800000.0,
+        "current_replacement_value_inr": 1800000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 900000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 900000.0
+          }
+        ],
+        "source_row": 65,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-WT-04",
+        "equipment_name": "Hydropneumatic System",
+        "equipment_cost_inr": 700000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Water",
+        "useful_life_years": 12.0,
+        "power_kw": 10.0,
+        "air_requirement": "NA",
+        "water_requirement": "5000 LPH",
+        "footprint_area_sq_m": 9.29,
+        "investment_inr": 700000.0,
+        "current_replacement_value_inr": 700000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 350000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 350000.0
+          }
+        ],
+        "source_row": 66,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-FF-01",
+        "equipment_name": "Fire Water Tank",
+        "equipment_cost_inr": 1200000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Fire Fighting",
+        "useful_life_years": 30.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "150 KL storage",
+        "footprint_area_sq_m": 111.48,
+        "investment_inr": 1200000.0,
+        "current_replacement_value_inr": 1200000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 600000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 600000.0
+          }
+        ],
+        "source_row": 67,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-FF-02",
+        "equipment_name": "Fire Pump (Electric)",
+        "equipment_cost_inr": 900000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Fire Fighting",
+        "useful_life_years": 15.0,
+        "power_kw": 45.0,
+        "air_requirement": "NA",
+        "water_requirement": "2280 LPM",
+        "footprint_area_sq_m": 9.29,
+        "investment_inr": 900000.0,
+        "current_replacement_value_inr": 900000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 450000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 450000.0
+          }
+        ],
+        "source_row": 68,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-FF-03",
+        "equipment_name": "Jockey Pump",
+        "equipment_cost_inr": 150000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Fire Fighting",
+        "useful_life_years": 15.0,
+        "power_kw": 5.5,
+        "air_requirement": "NA",
+        "water_requirement": "180 LPM",
+        "footprint_area_sq_m": 2.79,
+        "investment_inr": 150000.0,
+        "current_replacement_value_inr": 150000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 75000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 75000.0
+          }
+        ],
+        "source_row": 69,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-FF-04",
+        "equipment_name": "Diesel Fire Pump",
+        "equipment_cost_inr": 1200000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Fire Fighting",
+        "useful_life_years": 15.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "2280 LPM",
+        "footprint_area_sq_m": 9.29,
+        "investment_inr": 1200000.0,
+        "current_replacement_value_inr": 1200000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 600000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 600000.0
+          }
+        ],
+        "source_row": 70,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-FF-05",
+        "equipment_name": "Hydrant Network",
+        "equipment_cost_inr": 2000000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Fire Fighting",
+        "useful_life_years": 25.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": null,
+        "investment_inr": 2000000.0,
+        "current_replacement_value_inr": 2000000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 1000000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 1000000.0
+          }
+        ],
+        "source_row": 71,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-FF-06",
+        "equipment_name": "Sprinkler Network",
+        "equipment_cost_inr": 1500000.0,
+        "quantity": 1.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Fire Fighting",
+        "useful_life_years": 25.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": null,
+        "investment_inr": 1500000.0,
+        "current_replacement_value_inr": 1500000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 1500000.0
+          }
+        ],
+        "source_row": 72,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-FF-07",
+        "equipment_name": "Hose Reels",
+        "equipment_cost_inr": 15000.0,
+        "quantity": 10.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Fire Fighting",
+        "useful_life_years": 15.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": null,
+        "investment_inr": 150000.0,
+        "current_replacement_value_inr": 150000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 75000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 75000.0
+          }
+        ],
+        "source_row": 73,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-FF-08",
+        "equipment_name": "Fire Extinguishers",
+        "equipment_cost_inr": 4000.0,
+        "quantity": 30.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Fire Fighting",
+        "useful_life_years": 5.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": null,
+        "investment_inr": 120000.0,
+        "current_replacement_value_inr": 120000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 60000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 60000.0
+          }
+        ],
+        "source_row": 74,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-HV-01",
+        "equipment_name": "Air Handling Units",
+        "equipment_cost_inr": 900000.0,
+        "quantity": 2.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - HVAC",
+        "useful_life_years": 15.0,
+        "power_kw": 11.0,
+        "air_requirement": "15,000 CMH",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 13.94,
+        "investment_inr": 1800000.0,
+        "current_replacement_value_inr": 1800000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 900000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 900000.0
+          }
+        ],
+        "source_row": 75,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-HV-02",
+        "equipment_name": "Exhaust Fans",
+        "equipment_cost_inr": 40000.0,
+        "quantity": 10.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - HVAC",
+        "useful_life_years": 10.0,
+        "power_kw": 2.2,
+        "air_requirement": "5000 CMH",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": null,
+        "investment_inr": 400000.0,
+        "current_replacement_value_inr": 400000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 200000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 200000.0
+          }
+        ],
+        "source_row": 76,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-HV-03",
+        "equipment_name": "Roof Ventilators",
+        "equipment_cost_inr": 8000.0,
+        "quantity": 20.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - HVAC",
+        "useful_life_years": 15.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": null,
+        "investment_inr": 160000.0,
+        "current_replacement_value_inr": 160000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 80000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 80000.0
+          }
+        ],
+        "source_row": 77,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-HV-04",
+        "equipment_name": "Industrial Ventilation System",
+        "equipment_cost_inr": 1500000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - HVAC",
+        "useful_life_years": 15.0,
+        "power_kw": 15.0,
+        "air_requirement": "Plant-wide",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": null,
+        "investment_inr": 1500000.0,
+        "current_replacement_value_inr": 1500000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 750000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 750000.0
+          }
+        ],
+        "source_row": 78,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-PS-01",
+        "equipment_name": "Paint Sludge System",
+        "equipment_cost_inr": 800000.0,
+        "quantity": 1.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Paint Shop",
+        "useful_life_years": 12.0,
+        "power_kw": 5.0,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 9.29,
+        "investment_inr": 800000.0,
+        "current_replacement_value_inr": 800000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 800000.0
+          }
+        ],
+        "source_row": 79,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-PS-02",
+        "equipment_name": "VOC Treatment (RTO/Carbon)",
+        "equipment_cost_inr": 4500000.0,
+        "quantity": 1.0,
+        "building": [
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Paint Shop",
+        "useful_life_years": 15.0,
+        "power_kw": 20.0,
+        "air_requirement": "20,000 CMH",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 27.87,
+        "investment_inr": 4500000.0,
+        "current_replacement_value_inr": 4500000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 4500000.0
+          }
+        ],
+        "source_row": 80,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-PS-03",
+        "equipment_name": "Dust Collector Filters",
+        "equipment_cost_inr": 600000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Paint Shop",
+        "useful_life_years": 10.0,
+        "power_kw": 7.5,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 9.29,
+        "investment_inr": 600000.0,
+        "current_replacement_value_inr": 600000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 300000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 300000.0
+          }
+        ],
+        "source_row": 81,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-ES-01",
+        "equipment_name": "ETP",
+        "equipment_cost_inr": 3500000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - ETP/STP",
+        "useful_life_years": 20.0,
+        "power_kw": 10.0,
+        "air_requirement": "NA",
+        "water_requirement": "50 KLD",
+        "footprint_area_sq_m": 92.9,
+        "investment_inr": 3500000.0,
+        "current_replacement_value_inr": 3500000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 1750000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 1750000.0
+          }
+        ],
+        "source_row": 82,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-ES-02",
+        "equipment_name": "STP",
+        "equipment_cost_inr": 1800000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - ETP/STP",
+        "useful_life_years": 20.0,
+        "power_kw": 7.5,
+        "air_requirement": "NA",
+        "water_requirement": "25 KLD",
+        "footprint_area_sq_m": 55.74,
+        "investment_inr": 1800000.0,
+        "current_replacement_value_inr": 1800000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 900000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 900000.0
+          }
+        ],
+        "source_row": 83,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-ES-03",
+        "equipment_name": "Oil Separator",
+        "equipment_cost_inr": 300000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - ETP/STP",
+        "useful_life_years": 15.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "10 KLD",
+        "footprint_area_sq_m": 9.29,
+        "investment_inr": 300000.0,
+        "current_replacement_value_inr": 300000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 150000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 150000.0
+          }
+        ],
+        "source_row": 84,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-ES-04",
+        "equipment_name": "Chemical Dosing System",
+        "equipment_cost_inr": 250000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - ETP/STP",
+        "useful_life_years": 10.0,
+        "power_kw": 2.0,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 5.57,
+        "investment_inr": 250000.0,
+        "current_replacement_value_inr": 250000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 125000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 125000.0
+          }
+        ],
+        "source_row": 85,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-GS-01",
+        "equipment_name": "CO2 Manifold",
+        "equipment_cost_inr": 350000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Gas System",
+        "useful_life_years": 15.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 9.29,
+        "investment_inr": 350000.0,
+        "current_replacement_value_inr": 350000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 175000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 175000.0
+          }
+        ],
+        "source_row": 86,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-GS-02",
+        "equipment_name": "Argon Manifold",
+        "equipment_cost_inr": 350000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Gas System",
+        "useful_life_years": 15.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 9.29,
+        "investment_inr": 350000.0,
+        "current_replacement_value_inr": 350000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 175000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 175000.0
+          }
+        ],
+        "source_row": 87,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-GS-03",
+        "equipment_name": "Oxygen Manifold",
+        "equipment_cost_inr": 350000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Gas System",
+        "useful_life_years": 15.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 9.29,
+        "investment_inr": 350000.0,
+        "current_replacement_value_inr": 350000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 175000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 175000.0
+          }
+        ],
+        "source_row": 88,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-GS-04",
+        "equipment_name": "Acetylene Manifold",
+        "equipment_cost_inr": 250000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - Gas System",
+        "useful_life_years": 15.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 7.43,
+        "investment_inr": 250000.0,
+        "current_replacement_value_inr": 250000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 125000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 125000.0
+          }
+        ],
+        "source_row": 89,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-IT-01",
+        "equipment_name": "Server",
+        "equipment_cost_inr": 500000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - IT Infrastructure",
+        "useful_life_years": 6.0,
+        "power_kw": 2.0,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 1.86,
+        "investment_inr": 500000.0,
+        "current_replacement_value_inr": 500000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 250000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 250000.0
+          }
+        ],
+        "source_row": 90,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-IT-02",
+        "equipment_name": "UPS",
+        "equipment_cost_inr": 400000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - IT Infrastructure",
+        "useful_life_years": 8.0,
+        "power_kw": null,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 2.79,
+        "investment_inr": 400000.0,
+        "current_replacement_value_inr": 400000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 200000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 200000.0
+          }
+        ],
+        "source_row": 91,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-IT-03",
+        "equipment_name": "CCTV",
+        "equipment_cost_inr": 800000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - IT Infrastructure",
+        "useful_life_years": 8.0,
+        "power_kw": 1.0,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": null,
+        "investment_inr": 800000.0,
+        "current_replacement_value_inr": 800000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 400000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 400000.0
+          }
+        ],
+        "source_row": 92,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-IT-04",
+        "equipment_name": "Access Control",
+        "equipment_cost_inr": 400000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - IT Infrastructure",
+        "useful_life_years": 8.0,
+        "power_kw": 0.5,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": null,
+        "investment_inr": 400000.0,
+        "current_replacement_value_inr": 400000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 200000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 200000.0
+          }
+        ],
+        "source_row": 93,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-IT-05",
+        "equipment_name": "Wi-Fi",
+        "equipment_cost_inr": 300000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - IT Infrastructure",
+        "useful_life_years": 6.0,
+        "power_kw": 0.5,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": null,
+        "investment_inr": 300000.0,
+        "current_replacement_value_inr": 300000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 150000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 150000.0
+          }
+        ],
+        "source_row": 94,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-IT-06",
+        "equipment_name": "PA System",
+        "equipment_cost_inr": 250000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - IT Infrastructure",
+        "useful_life_years": 10.0,
+        "power_kw": 1.0,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": null,
+        "investment_inr": 250000.0,
+        "current_replacement_value_inr": 250000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 125000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 125000.0
+          }
+        ],
+        "source_row": 95,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-IT-07",
+        "equipment_name": "Network Rack",
+        "equipment_cost_inr": 150000.0,
+        "quantity": 1.0,
+        "building": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "department": "Utility - IT Infrastructure",
+        "useful_life_years": 10.0,
+        "power_kw": 0.5,
+        "air_requirement": "NA",
+        "water_requirement": "NA",
+        "footprint_area_sq_m": 1.86,
+        "investment_inr": 150000.0,
+        "current_replacement_value_inr": 150000.0,
+        "future_replacement_value_inr": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_investment_inr": 75000.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_investment_inr": 75000.0
+          }
+        ],
+        "source_row": 96,
+        "source_register_id": "MER-001",
+        "calculation_status": "CALCULATED"
+      }
+    ],
+    "building_summary": [
+      {
+        "building_id": "BLD-001",
+        "building_name": "Phase-1 Front Shed (B)",
+        "equipment_count": 68,
+        "building_investment_inr": 42045000.0,
+        "average_equipment_cost_inr": 618308.82,
+        "most_expensive_equipment": "HT Yard",
+        "most_expensive_equipment_id": "UT-EL-01",
+        "most_expensive_equipment_investment_inr": 5000000.0,
+        "building_area_sq_m": 3347.57,
+        "investment_density_inr_per_sq_m": 12559.86,
+        "capex_classification": "High Investment"
+      },
+      {
+        "building_id": "BLD-002",
+        "building_name": "Rear Shed (C)",
+        "equipment_count": 77,
+        "building_investment_inr": 67465000.0,
+        "average_equipment_cost_inr": 876168.83,
+        "most_expensive_equipment": "HT Yard",
+        "most_expensive_equipment_id": "UT-EL-01",
+        "most_expensive_equipment_investment_inr": 5000000.0,
+        "building_area_sq_m": 7303.8,
+        "investment_density_inr_per_sq_m": 9236.97,
+        "capex_classification": "Critical Investment"
+      }
+    ],
+    "department_summary": [
+      {
+        "department_name": "Painting",
+        "department_investment_inr": 18800000.0,
+        "equipment_count": 7,
+        "average_equipment_cost_inr": 2685714.29,
+        "footprint_area_sq_m": 631.73,
+        "investment_density_inr_per_sq_m": 29759.55
+      },
+      {
+        "department_name": "Utility - Electrical",
+        "department_investment_inr": 18000000.0,
+        "equipment_count": 11,
+        "average_equipment_cost_inr": 1636363.64,
+        "footprint_area_sq_m": 273.13,
+        "investment_density_inr_per_sq_m": 65902.68
+      },
+      {
+        "department_name": "Structural Fabrication",
+        "department_investment_inr": 10300000.0,
+        "equipment_count": 10,
+        "average_equipment_cost_inr": 1030000.0,
+        "footprint_area_sq_m": 189.52,
+        "investment_density_inr_per_sq_m": 54347.83
+      },
+      {
+        "department_name": "Material Handling",
+        "department_investment_inr": 8940000.0,
+        "equipment_count": 6,
+        "average_equipment_cost_inr": 1490000.0,
+        "footprint_area_sq_m": 32.52,
+        "investment_density_inr_per_sq_m": 274907.75
+      },
+      {
+        "department_name": "Utility - Fire Fighting",
+        "department_investment_inr": 7220000.0,
+        "equipment_count": 8,
+        "average_equipment_cost_inr": 902500.0,
+        "footprint_area_sq_m": 132.85,
+        "investment_density_inr_per_sq_m": 54347.01
+      },
+      {
+        "department_name": "Body Assembly",
+        "department_investment_inr": 5900000.0,
+        "equipment_count": 6,
+        "average_equipment_cost_inr": 983333.33,
+        "footprint_area_sq_m": 162.58,
+        "investment_density_inr_per_sq_m": 36289.83
+      },
+      {
+        "department_name": "Utility - Paint Shop",
+        "department_investment_inr": 5900000.0,
+        "equipment_count": 3,
+        "average_equipment_cost_inr": 1966666.67,
+        "footprint_area_sq_m": 46.45,
+        "investment_density_inr_per_sq_m": 127018.3
+      },
+      {
+        "department_name": "Utility - ETP/STP",
+        "department_investment_inr": 5850000.0,
+        "equipment_count": 4,
+        "average_equipment_cost_inr": 1462500.0,
+        "footprint_area_sq_m": 163.5,
+        "investment_density_inr_per_sq_m": 35779.82
+      },
+      {
+        "department_name": "Utility - Compressed Air",
+        "department_investment_inr": 5450000.0,
+        "equipment_count": 4,
+        "average_equipment_cost_inr": 1362500.0,
+        "footprint_area_sq_m": 24.16,
+        "investment_density_inr_per_sq_m": 225579.47
+      },
+      {
+        "department_name": "Inspection",
+        "department_investment_inr": 5180000.0,
+        "equipment_count": 5,
+        "average_equipment_cost_inr": 1036000.0,
+        "footprint_area_sq_m": 53.89,
+        "investment_density_inr_per_sq_m": 96121.73
+      },
+      {
+        "department_name": "Utility - Water",
+        "department_investment_inr": 4800000.0,
+        "equipment_count": 4,
+        "average_equipment_cost_inr": 1200000.0,
+        "footprint_area_sq_m": 176.51,
+        "investment_density_inr_per_sq_m": 27193.93
+      },
+      {
+        "department_name": "Utility - HVAC",
+        "department_investment_inr": 3860000.0,
+        "equipment_count": 4,
+        "average_equipment_cost_inr": 965000.0,
+        "footprint_area_sq_m": 13.94,
+        "investment_density_inr_per_sq_m": 276901.0
+      },
+      {
+        "department_name": "Welding",
+        "department_investment_inr": 3310000.0,
+        "equipment_count": 7,
+        "average_equipment_cost_inr": 472857.14,
+        "footprint_area_sq_m": 38.09,
+        "investment_density_inr_per_sq_m": 86899.45
+      },
+      {
+        "department_name": "Utility - IT Infrastructure",
+        "department_investment_inr": 2800000.0,
+        "equipment_count": 7,
+        "average_equipment_cost_inr": 400000.0,
+        "footprint_area_sq_m": 6.51,
+        "investment_density_inr_per_sq_m": 430107.53
+      },
+      {
+        "department_name": "Final Assembly",
+        "department_investment_inr": 1900000.0,
+        "equipment_count": 5,
+        "average_equipment_cost_inr": 380000.0,
+        "footprint_area_sq_m": 26.94,
+        "investment_density_inr_per_sq_m": 70527.1
+      },
+      {
+        "department_name": "Utility - Gas System",
+        "department_investment_inr": 1300000.0,
+        "equipment_count": 4,
+        "average_equipment_cost_inr": 325000.0,
+        "footprint_area_sq_m": 35.3,
+        "investment_density_inr_per_sq_m": 36827.2
+      }
+    ],
+    "plant_summary": {
+      "total_equipment": 95,
+      "equipment_with_known_cost": 95,
+      "equipment_with_missing_cost": 0,
+      "total_equipment_investment_inr": 109510000.0,
+      "average_equipment_cost_inr": 1152736.84,
+      "highest_value_building_id": "BLD-002",
+      "highest_value_building_name": "Rear Shed (C)",
+      "highest_value_building_investment_inr": 67465000.0,
+      "highest_value_department": "Painting",
+      "highest_value_department_investment_inr": 18800000.0,
+      "average_investment_per_equipment_inr": 1152736.84,
+      "plant_area_sq_m": 10651.37,
+      "equipment_footprint_area_sq_m": 2007.62,
+      "investment_per_sq_m": 10281.31,
+      "current_replacement_value_inr": 109510000.0,
+      "future_replacement_value_inr": null
+    },
+    "dashboard": {
+      "top_10_costliest_equipment": [
+        {
+          "equipment_id": "UT-EL-01",
+          "equipment_name": "HT Yard",
+          "equipment_cost_inr": 5000000.0,
+          "quantity": 1.0,
+          "building": [
+            "Phase-1 Front Shed (B)",
+            "Rear Shed (C)"
+          ],
+          "department": "Utility - Electrical",
+          "useful_life_years": 25.0,
+          "power_kw": null,
+          "air_requirement": "NA",
+          "water_requirement": "NA",
+          "footprint_area_sq_m": 185.81,
+          "investment_inr": 5000000.0,
+          "current_replacement_value_inr": 5000000.0,
+          "future_replacement_value_inr": null,
+          "linked_building_ids": [
+            "BLD-001",
+            "BLD-002"
+          ],
+          "linked_building_names": [
+            "Phase-1 Front Shed (B)",
+            "Rear Shed (C)"
+          ],
+          "building_allocations": [
+            {
+              "building_id": "BLD-001",
+              "building_name": "Phase-1 Front Shed (B)",
+              "allocated_investment_inr": 2500000.0
+            },
+            {
+              "building_id": "BLD-002",
+              "building_name": "Rear Shed (C)",
+              "allocated_investment_inr": 2500000.0
+            }
+          ],
+          "source_row": 48,
+          "source_register_id": "MER-001",
+          "calculation_status": "CALCULATED"
+        },
+        {
+          "equipment_id": "PT-02",
+          "equipment_name": "Dip Painting Tank (E-coat)",
+          "equipment_cost_inr": 4500000.0,
+          "quantity": 1.0,
+          "building": [
+            "Rear Shed (C)"
+          ],
+          "department": "Painting",
+          "useful_life_years": 15.0,
+          "power_kw": 20.0,
+          "air_requirement": "NA",
+          "water_requirement": "3 KLD",
+          "footprint_area_sq_m": 111.48,
+          "investment_inr": 4500000.0,
+          "current_replacement_value_inr": 4500000.0,
+          "future_replacement_value_inr": null,
+          "linked_building_ids": [
+            "BLD-002"
+          ],
+          "linked_building_names": [
+            "Rear Shed (C)"
+          ],
+          "building_allocations": [
+            {
+              "building_id": "BLD-002",
+              "building_name": "Rear Shed (C)",
+              "allocated_investment_inr": 4500000.0
+            }
+          ],
+          "source_row": 26,
+          "source_register_id": "MER-001",
+          "calculation_status": "CALCULATED"
+        },
+        {
+          "equipment_id": "UT-PS-02",
+          "equipment_name": "VOC Treatment (RTO/Carbon)",
+          "equipment_cost_inr": 4500000.0,
+          "quantity": 1.0,
+          "building": [
+            "Rear Shed (C)"
+          ],
+          "department": "Utility - Paint Shop",
+          "useful_life_years": 15.0,
+          "power_kw": 20.0,
+          "air_requirement": "20,000 CMH",
+          "water_requirement": "NA",
+          "footprint_area_sq_m": 27.87,
+          "investment_inr": 4500000.0,
+          "current_replacement_value_inr": 4500000.0,
+          "future_replacement_value_inr": null,
+          "linked_building_ids": [
+            "BLD-002"
+          ],
+          "linked_building_names": [
+            "Rear Shed (C)"
+          ],
+          "building_allocations": [
+            {
+              "building_id": "BLD-002",
+              "building_name": "Rear Shed (C)",
+              "allocated_investment_inr": 4500000.0
+            }
+          ],
+          "source_row": 80,
+          "source_register_id": "MER-001",
+          "calculation_status": "CALCULATED"
+        },
+        {
+          "equipment_id": "MH-01",
+          "equipment_name": "EOT Crane",
+          "equipment_cost_inr": 1800000.0,
+          "quantity": 2.0,
+          "building": [
+            "Phase-1 Front Shed (B)",
+            "Rear Shed (C)"
+          ],
+          "department": "Material Handling",
+          "useful_life_years": 20.0,
+          "power_kw": 15.0,
+          "air_requirement": "NA",
+          "water_requirement": "NA",
+          "footprint_area_sq_m": null,
+          "investment_inr": 3600000.0,
+          "current_replacement_value_inr": 3600000.0,
+          "future_replacement_value_inr": null,
+          "linked_building_ids": [
+            "BLD-001",
+            "BLD-002"
+          ],
+          "linked_building_names": [
+            "Phase-1 Front Shed (B)",
+            "Rear Shed (C)"
+          ],
+          "building_allocations": [
+            {
+              "building_id": "BLD-001",
+              "building_name": "Phase-1 Front Shed (B)",
+              "allocated_investment_inr": 1800000.0
+            },
+            {
+              "building_id": "BLD-002",
+              "building_name": "Rear Shed (C)",
+              "allocated_investment_inr": 1800000.0
+            }
+          ],
+          "source_row": 32,
+          "source_register_id": "MER-001",
+          "calculation_status": "CALCULATED"
+        },
+        {
+          "equipment_id": "UT-CA-01",
+          "equipment_name": "Air Compressor",
+          "equipment_cost_inr": 1800000.0,
+          "quantity": 2.0,
+          "building": [
+            "Phase-1 Front Shed (B)",
+            "Rear Shed (C)"
+          ],
+          "department": "Utility - Compressed Air",
+          "useful_life_years": 15.0,
+          "power_kw": 75.0,
+          "air_requirement": "500 CFM (output)",
+          "water_requirement": "NA",
+          "footprint_area_sq_m": 13.94,
+          "investment_inr": 3600000.0,
+          "current_replacement_value_inr": 3600000.0,
+          "future_replacement_value_inr": null,
+          "linked_building_ids": [
+            "BLD-001",
+            "BLD-002"
+          ],
+          "linked_building_names": [
+            "Phase-1 Front Shed (B)",
+            "Rear Shed (C)"
+          ],
+          "building_allocations": [
+            {
+              "building_id": "BLD-001",
+              "building_name": "Phase-1 Front Shed (B)",
+              "allocated_investment_inr": 1800000.0
+            },
+            {
+              "building_id": "BLD-002",
+              "building_name": "Rear Shed (C)",
+              "allocated_investment_inr": 1800000.0
+            }
+          ],
+          "source_row": 59,
+          "source_register_id": "MER-001",
+          "calculation_status": "CALCULATED"
+        },
+        {
+          "equipment_id": "PT-01",
+          "equipment_name": "Pretreatment Tank (7-stage)",
+          "equipment_cost_inr": 3500000.0,
+          "quantity": 1.0,
+          "building": [
+            "Rear Shed (C)"
+          ],
+          "department": "Painting",
+          "useful_life_years": 15.0,
+          "power_kw": 10.0,
+          "air_requirement": "NA",
+          "water_requirement": "5 KLD",
+          "footprint_area_sq_m": 139.35,
+          "investment_inr": 3500000.0,
+          "current_replacement_value_inr": 3500000.0,
+          "future_replacement_value_inr": null,
+          "linked_building_ids": [
+            "BLD-002"
+          ],
+          "linked_building_names": [
+            "Rear Shed (C)"
+          ],
+          "building_allocations": [
+            {
+              "building_id": "BLD-002",
+              "building_name": "Rear Shed (C)",
+              "allocated_investment_inr": 3500000.0
+            }
+          ],
+          "source_row": 25,
+          "source_register_id": "MER-001",
+          "calculation_status": "CALCULATED"
+        },
+        {
+          "equipment_id": "PT-04",
+          "equipment_name": "Paint Booth (bus size, downdraft)",
+          "equipment_cost_inr": 3500000.0,
+          "quantity": 1.0,
+          "building": [
+            "Rear Shed (C)"
+          ],
+          "department": "Painting",
+          "useful_life_years": 15.0,
+          "power_kw": 30.0,
+          "air_requirement": "Air handling integrated",
+          "water_requirement": "NA",
+          "footprint_area_sq_m": 185.81,
+          "investment_inr": 3500000.0,
+          "current_replacement_value_inr": 3500000.0,
+          "future_replacement_value_inr": null,
+          "linked_building_ids": [
+            "BLD-002"
+          ],
+          "linked_building_names": [
+            "Rear Shed (C)"
+          ],
+          "building_allocations": [
+            {
+              "building_id": "BLD-002",
+              "building_name": "Rear Shed (C)",
+              "allocated_investment_inr": 3500000.0
+            }
+          ],
+          "source_row": 28,
+          "source_register_id": "MER-001",
+          "calculation_status": "CALCULATED"
+        },
+        {
+          "equipment_id": "IN-05",
+          "equipment_name": "CMM (optional)",
+          "equipment_cost_inr": 3500000.0,
+          "quantity": 1.0,
+          "building": [
+            "Rear Shed (C)"
+          ],
+          "department": "Inspection",
+          "useful_life_years": 15.0,
+          "power_kw": 5.0,
+          "air_requirement": "NA",
+          "water_requirement": "NA",
+          "footprint_area_sq_m": 18.58,
+          "investment_inr": 3500000.0,
+          "current_replacement_value_inr": 3500000.0,
+          "future_replacement_value_inr": null,
+          "linked_building_ids": [
+            "BLD-002"
+          ],
+          "linked_building_names": [
+            "Rear Shed (C)"
+          ],
+          "building_allocations": [
+            {
+              "building_id": "BLD-002",
+              "building_name": "Rear Shed (C)",
+              "allocated_investment_inr": 3500000.0
+            }
+          ],
+          "source_row": 47,
+          "source_register_id": "MER-001",
+          "calculation_status": "CALCULATED"
+        },
+        {
+          "equipment_id": "UT-EL-03",
+          "equipment_name": "DG Set",
+          "equipment_cost_inr": 3500000.0,
+          "quantity": 1.0,
+          "building": [
+            "Phase-1 Front Shed (B)",
+            "Rear Shed (C)"
+          ],
+          "department": "Utility - Electrical",
+          "useful_life_years": 20.0,
+          "power_kw": null,
+          "air_requirement": "NA",
+          "water_requirement": "NA",
+          "footprint_area_sq_m": 27.87,
+          "investment_inr": 3500000.0,
+          "current_replacement_value_inr": 3500000.0,
+          "future_replacement_value_inr": null,
+          "linked_building_ids": [
+            "BLD-001",
+            "BLD-002"
+          ],
+          "linked_building_names": [
+            "Phase-1 Front Shed (B)",
+            "Rear Shed (C)"
+          ],
+          "building_allocations": [
+            {
+              "building_id": "BLD-001",
+              "building_name": "Phase-1 Front Shed (B)",
+              "allocated_investment_inr": 1750000.0
+            },
+            {
+              "building_id": "BLD-002",
+              "building_name": "Rear Shed (C)",
+              "allocated_investment_inr": 1750000.0
+            }
+          ],
+          "source_row": 50,
+          "source_register_id": "MER-001",
+          "calculation_status": "CALCULATED"
+        },
+        {
+          "equipment_id": "UT-ES-01",
+          "equipment_name": "ETP",
+          "equipment_cost_inr": 3500000.0,
+          "quantity": 1.0,
+          "building": [
+            "Phase-1 Front Shed (B)",
+            "Rear Shed (C)"
+          ],
+          "department": "Utility - ETP/STP",
+          "useful_life_years": 20.0,
+          "power_kw": 10.0,
+          "air_requirement": "NA",
+          "water_requirement": "50 KLD",
+          "footprint_area_sq_m": 92.9,
+          "investment_inr": 3500000.0,
+          "current_replacement_value_inr": 3500000.0,
+          "future_replacement_value_inr": null,
+          "linked_building_ids": [
+            "BLD-001",
+            "BLD-002"
+          ],
+          "linked_building_names": [
+            "Phase-1 Front Shed (B)",
+            "Rear Shed (C)"
+          ],
+          "building_allocations": [
+            {
+              "building_id": "BLD-001",
+              "building_name": "Phase-1 Front Shed (B)",
+              "allocated_investment_inr": 1750000.0
+            },
+            {
+              "building_id": "BLD-002",
+              "building_name": "Rear Shed (C)",
+              "allocated_investment_inr": 1750000.0
+            }
+          ],
+          "source_row": 82,
+          "source_register_id": "MER-001",
+          "calculation_status": "CALCULATED"
+        }
+      ],
+      "top_10_costliest_buildings": [
+        {
+          "building_id": "BLD-002",
+          "building_name": "Rear Shed (C)",
+          "equipment_count": 77,
+          "building_investment_inr": 67465000.0,
+          "average_equipment_cost_inr": 876168.83,
+          "most_expensive_equipment": "HT Yard",
+          "most_expensive_equipment_id": "UT-EL-01",
+          "most_expensive_equipment_investment_inr": 5000000.0,
+          "building_area_sq_m": 7303.8,
+          "investment_density_inr_per_sq_m": 9236.97,
+          "capex_classification": "Critical Investment"
+        },
+        {
+          "building_id": "BLD-001",
+          "building_name": "Phase-1 Front Shed (B)",
+          "equipment_count": 68,
+          "building_investment_inr": 42045000.0,
+          "average_equipment_cost_inr": 618308.82,
+          "most_expensive_equipment": "HT Yard",
+          "most_expensive_equipment_id": "UT-EL-01",
+          "most_expensive_equipment_investment_inr": 5000000.0,
+          "building_area_sq_m": 3347.57,
+          "investment_density_inr_per_sq_m": 12559.86,
+          "capex_classification": "High Investment"
+        }
+      ],
+      "top_departments_by_investment": [
+        {
+          "department_name": "Painting",
+          "department_investment_inr": 18800000.0,
+          "equipment_count": 7,
+          "average_equipment_cost_inr": 2685714.29,
+          "footprint_area_sq_m": 631.73,
+          "investment_density_inr_per_sq_m": 29759.55
+        },
+        {
+          "department_name": "Utility - Electrical",
+          "department_investment_inr": 18000000.0,
+          "equipment_count": 11,
+          "average_equipment_cost_inr": 1636363.64,
+          "footprint_area_sq_m": 273.13,
+          "investment_density_inr_per_sq_m": 65902.68
+        },
+        {
+          "department_name": "Structural Fabrication",
+          "department_investment_inr": 10300000.0,
+          "equipment_count": 10,
+          "average_equipment_cost_inr": 1030000.0,
+          "footprint_area_sq_m": 189.52,
+          "investment_density_inr_per_sq_m": 54347.83
+        },
+        {
+          "department_name": "Material Handling",
+          "department_investment_inr": 8940000.0,
+          "equipment_count": 6,
+          "average_equipment_cost_inr": 1490000.0,
+          "footprint_area_sq_m": 32.52,
+          "investment_density_inr_per_sq_m": 274907.75
+        },
+        {
+          "department_name": "Utility - Fire Fighting",
+          "department_investment_inr": 7220000.0,
+          "equipment_count": 8,
+          "average_equipment_cost_inr": 902500.0,
+          "footprint_area_sq_m": 132.85,
+          "investment_density_inr_per_sq_m": 54347.01
+        },
+        {
+          "department_name": "Body Assembly",
+          "department_investment_inr": 5900000.0,
+          "equipment_count": 6,
+          "average_equipment_cost_inr": 983333.33,
+          "footprint_area_sq_m": 162.58,
+          "investment_density_inr_per_sq_m": 36289.83
+        },
+        {
+          "department_name": "Utility - Paint Shop",
+          "department_investment_inr": 5900000.0,
+          "equipment_count": 3,
+          "average_equipment_cost_inr": 1966666.67,
+          "footprint_area_sq_m": 46.45,
+          "investment_density_inr_per_sq_m": 127018.3
+        },
+        {
+          "department_name": "Utility - ETP/STP",
+          "department_investment_inr": 5850000.0,
+          "equipment_count": 4,
+          "average_equipment_cost_inr": 1462500.0,
+          "footprint_area_sq_m": 163.5,
+          "investment_density_inr_per_sq_m": 35779.82
+        },
+        {
+          "department_name": "Utility - Compressed Air",
+          "department_investment_inr": 5450000.0,
+          "equipment_count": 4,
+          "average_equipment_cost_inr": 1362500.0,
+          "footprint_area_sq_m": 24.16,
+          "investment_density_inr_per_sq_m": 225579.47
+        },
+        {
+          "department_name": "Inspection",
+          "department_investment_inr": 5180000.0,
+          "equipment_count": 5,
+          "average_equipment_cost_inr": 1036000.0,
+          "footprint_area_sq_m": 53.89,
+          "investment_density_inr_per_sq_m": 96121.73
+        }
+      ]
+    }
+  }
+}

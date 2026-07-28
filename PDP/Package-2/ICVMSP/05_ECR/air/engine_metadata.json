@@ -1,0 +1,24 @@
+{
+  "engine_id": "AIR-001",
+  "engine_name": "Compressed Air Load Engine",
+  "version": "Rev-00",
+  "architecture_version": "1.3.0",
+  "execution_status": "PASS",
+  "execution_timestamp": "2026-07-20T14:31:46.743437+05:30",
+  "input_files": [
+    "04_PMDB/site_master.json",
+    "04_PMDB/equipment_master.json",
+    "08_Exports/Digital_Factory_Model.json"
+  ],
+  "output_files": [
+    "05_ECR/air/air_summary.json",
+    "05_ECR/air/air_calculations.json",
+    "07_Deliverables/Air_Load_Report.md",
+    "07_Deliverables/Building_Air_Summary.md",
+    "07_Deliverables/Compressor_Recommendation.md",
+    "07_Deliverables/Air_Calculation_Report.md",
+    "07_Deliverables/Air_Validation_Report.md",
+    "05_ECR/air/engine_metadata.json"
+  ],
+  "validation_status": "PASS"
+}

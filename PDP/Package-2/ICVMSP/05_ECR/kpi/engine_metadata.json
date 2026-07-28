@@ -1,0 +1,25 @@
+{
+  "engine_id": "KPI-001",
+  "engine_name": "Unified Engineering KPI Engine",
+  "version": "Rev-00",
+  "architecture_version": "1.3.0",
+  "architecture_status": "FROZEN",
+  "execution_status": "PASS",
+  "execution_timestamp": "2026-07-20T15:26:55.730461+05:30",
+  "input_files": [
+    "05_ECR/electrical/electrical_summary.json",
+    "05_ECR/air/air_summary.json",
+    "05_ECR/water/water_summary.json",
+    "05_ECR/space/space_summary.json",
+    "05_ECR/capex/capex_summary.json",
+    "05_ECR/lifecycle/lifecycle_summary.json"
+  ],
+  "output_files": [
+    "05_ECR/kpi/engineering_kpi.json",
+    "05_ECR/kpi/engineering_scorecard.json",
+    "05_ECR/kpi/dashboard_dataset.json",
+    "05_ECR/kpi/engine_metadata.json",
+    "05_ECR/kpi/README.md"
+  ],
+  "validation_status": "PASS"
+}

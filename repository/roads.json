@@ -1,0 +1,50 @@
+[
+    {
+        "road_id": "R001",
+        "code": "R001",
+        "name": "Main Entry Road",
+        "width_m": 18.0,
+        "length_m": 150.0,
+        "offset_x": 0.0,
+        "offset_y": 0.0,
+        "length": 150.0,
+        "width": 3.0,
+        "surface": "Concrete"
+    },
+    {
+        "road_id": "R002",
+        "code": "R002",
+        "name": "Production Loop Road",
+        "width_m": 12.0,
+        "length_m": 300.0,
+        "offset_x": 58.5,
+        "offset_y": 40.0,
+        "length": 0.8,
+        "width": 85.0,
+        "surface": "Concrete"
+    },
+    {
+        "road_id": "R003",
+        "code": "R003",
+        "name": "Utility Access Road",
+        "width_m": 9.0,
+        "length_m": 120.0,
+        "offset_x": 210.0,
+        "offset_y": 35.0,
+        "length": 24.0,
+        "width": 3.0,
+        "surface": "Concrete"
+    },
+    {
+        "road_id": "R004",
+        "code": "R004",
+        "name": "Dispatch Road",
+        "width_m": 12.0,
+        "length_m": 100.0,
+        "offset_x": 0.0,
+        "offset_y": 176.0,
+        "length": 58.0,
+        "width": 3.0,
+        "surface": "Concrete"
+    }
+]

@@ -1,0 +1,25 @@
+{
+  "engine_id": "CAP-001",
+  "engine_name": "Capital Expenditure Analytics Engine",
+  "version": "Rev-00",
+  "architecture_version": "1.3.0",
+  "execution_status": "PASS",
+  "execution_timestamp": "2026-07-20T14:58:43.886571+05:30",
+  "input_files": [
+    "04_PMDB/site_master.json",
+    "04_PMDB/equipment_master.json",
+    "08_Exports/Digital_Factory_Model.json"
+  ],
+  "output_files": [
+    "05_ECR/capex/capex_summary.json",
+    "05_ECR/capex/capex_calculations.json",
+    "07_Deliverables/CAPEX_Report.md",
+    "07_Deliverables/Building_CAPEX_Summary.md",
+    "07_Deliverables/Department_CAPEX_Summary.md",
+    "07_Deliverables/Replacement_Value_Report.md",
+    "07_Deliverables/CAPEX_Validation_Report.md",
+    "07_Deliverables/CAPEX_Calculation_Report.md",
+    "05_ECR/capex/engine_metadata.json"
+  ],
+  "validation_status": "PASS"
+}

@@ -1,0 +1,863 @@
+{
+  "register_id": "SMR-001",
+  "title": "Site Master Plan",
+  "revision": "Rev-00",
+  "status": "Engineering Baseline",
+  "location": "Plot SP6-69, Industrial Area Ghiloth, District Alwar, Rajasthan",
+  "plot_number": "SP6-69",
+  "drawing_type": "Site Master Plan",
+  "source_documents": [
+    {
+      "file_name": "SITE PLAN SP6-69 GHILOTH.pdf",
+      "format": "PDF",
+      "copied_to": "PDP/Package-2/ICVMSP/01_Master_Inputs/Drawings/SITE PLAN SP6-69 GHILOTH.pdf",
+      "size_bytes": 205606,
+      "checksum": "9f4a5b856452cb6a4926755e302d2b07481c9eb42d37cf97ebd653e9eb73b928",
+      "preserved_unchanged": true
+    },
+    {
+      "file_name": "SPL-69 GHILOTH.dwg",
+      "format": "DWG",
+      "copied_to": "PDP/Package-2/ICVMSP/01_Master_Inputs/Drawings/SPL-69 GHILOTH.dwg",
+      "size_bytes": 153943,
+      "checksum": "ebdab1b60d0e8c7314d7d7c20d1817a82dbcd082a0eb4ddd27db571721bdcb57",
+      "preserved_unchanged": true
+    }
+  ],
+  "reference_model": {
+    "model_id": "MSL-001",
+    "revision": "Rev-00",
+    "status": "Engineering Baseline",
+    "linked_object_ids": [
+      "PLT-001",
+      "BLD-001",
+      "BLD-002",
+      "ROA-001",
+      "GAT-001",
+      "GAT-002",
+      "PRK-001",
+      "PRK-002",
+      "PRK-003",
+      "GRN-001",
+      "UTL-001",
+      "LBL-001",
+      "LBL-002",
+      "LBL-003"
+    ]
+  },
+  "site_objects": [
+    {
+      "object_id": "SITE-001",
+      "name": "Site Boundary",
+      "object_type": "Site Boundary",
+      "category": "Boundary",
+      "status": "Existing",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          150,
+          0
+        ],
+        [
+          150,
+          111
+        ],
+        [
+          0,
+          111
+        ]
+      ],
+      "bounding_box": [
+        0,
+        0,
+        150,
+        111
+      ],
+      "area": 16658.0,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": null,
+      "related_objects": [
+        "PLT-001",
+        "BLD-001",
+        "BLD-002",
+        "ROA-001",
+        "GAT-001",
+        "GAT-002",
+        "PRK-001",
+        "PRK-002",
+        "PRK-003",
+        "GRN-001",
+        "UTL-001"
+      ],
+      "remarks": "Controlled site boundary derived from the site master plan.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "NDR-001",
+      "name": "North Direction",
+      "object_type": "North Direction",
+      "category": "Orientation",
+      "status": "Existing",
+      "geometry": {
+        "type": "point"
+      },
+      "coordinates": [
+        [
+          12,
+          104
+        ]
+      ],
+      "bounding_box": [
+        12,
+        104,
+        12,
+        104
+      ],
+      "area": null,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [],
+      "remarks": "North marker shown on the site plan.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "FST-001",
+      "name": "Front Setback",
+      "object_type": "Front Setback",
+      "category": "Setback",
+      "status": "Existing",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          150,
+          0
+        ],
+        [
+          150,
+          20
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "bounding_box": [
+        0,
+        0,
+        150,
+        20
+      ],
+      "area": 3000.0,
+      "length": 150.0,
+      "width": 20.0,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [
+        "ROA-001",
+        "PRK-001",
+        "GAT-001",
+        "GAT-002"
+      ],
+      "remarks": "Front setback band indicated in the site plan.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "RST-001",
+      "name": "Rear Setback",
+      "object_type": "Rear Setback",
+      "category": "Setback",
+      "status": "Existing",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": [
+        [
+          0,
+          95.7
+        ],
+        [
+          150,
+          95.7
+        ],
+        [
+          150,
+          111
+        ],
+        [
+          0,
+          111
+        ]
+      ],
+      "bounding_box": [
+        0,
+        95.7,
+        150,
+        111
+      ],
+      "area": 2295.0,
+      "length": 150.0,
+      "width": 15.3,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [
+        "BLD-002"
+      ],
+      "remarks": "Rear setback band indicated in the site plan.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "LST-001",
+      "name": "Left Setback",
+      "object_type": "Left Setback",
+      "category": "Setback",
+      "status": "Existing",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          111
+        ],
+        [
+          0,
+          111
+        ]
+      ],
+      "bounding_box": [
+        0,
+        0,
+        6,
+        111
+      ],
+      "area": 666.0,
+      "length": 111.0,
+      "width": 6.0,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [],
+      "remarks": "Left setback band indicated in the site plan.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "RGT-001",
+      "name": "Right Setback",
+      "object_type": "Right Setback",
+      "category": "Setback",
+      "status": "Existing",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": [
+        [
+          140,
+          0
+        ],
+        [
+          150,
+          0
+        ],
+        [
+          150,
+          111
+        ],
+        [
+          140,
+          111
+        ]
+      ],
+      "bounding_box": [
+        140,
+        0,
+        150,
+        111
+      ],
+      "area": 1110.0,
+      "length": 111.0,
+      "width": 10.0,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [
+        "UTL-001"
+      ],
+      "remarks": "Right setback band indicated in the site plan.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "PKG-001",
+      "name": "Parking Area",
+      "object_type": "Parking Area",
+      "category": "Circulation",
+      "status": "Existing",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": null,
+      "bounding_box": null,
+      "area": null,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [
+        "PRK-001",
+        "PRK-002",
+        "PRK-003"
+      ],
+      "remarks": "Aggregate parking zone referenced by the site plan parking counts.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "PHS-001",
+      "name": "Phase-1",
+      "object_type": "Phase-1",
+      "category": "Phase Area",
+      "status": "Existing",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": [
+        [
+          18,
+          20
+        ],
+        [
+          104.95,
+          20
+        ],
+        [
+          104.95,
+          58.5
+        ],
+        [
+          18,
+          58.5
+        ]
+      ],
+      "bounding_box": [
+        18,
+        20,
+        104.95,
+        58.5
+      ],
+      "area": 3347.57,
+      "length": 86.95,
+      "width": 38.5,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [
+        "BLD-001",
+        "LBL-001"
+      ],
+      "remarks": "Phase-1 zone aligned to the front shed on the site plan.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "PHS-002",
+      "name": "Phase-2",
+      "object_type": "Phase-2",
+      "category": "Phase Area",
+      "status": "Reserved",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": null,
+      "bounding_box": null,
+      "area": null,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [],
+      "remarks": "Phase-2 is not explicitly depicted in the supplied source documents.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "PHS-003",
+      "name": "Phase-3",
+      "object_type": "Phase-3",
+      "category": "Phase Area",
+      "status": "Reserved",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": null,
+      "bounding_box": null,
+      "area": null,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [],
+      "remarks": "Phase-3 is not explicitly depicted in the supplied source documents.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "RMP-001",
+      "name": "Ramp",
+      "object_type": "Ramp",
+      "category": "Access",
+      "status": "Reserved",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": null,
+      "bounding_box": null,
+      "area": null,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [],
+      "remarks": "Ramp is not clearly delineated in the supplied source documents.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "DCK-001",
+      "name": "Dock Levelers",
+      "object_type": "Dock Levelers",
+      "category": "Logistics",
+      "status": "Reserved",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": null,
+      "bounding_box": null,
+      "area": null,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [],
+      "remarks": "Dock levelers are not explicitly shown in the supplied source documents.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "CAN-001",
+      "name": "Canopies",
+      "object_type": "Canopies",
+      "category": "Site Structure",
+      "status": "Reserved",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": null,
+      "bounding_box": null,
+      "area": null,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [],
+      "remarks": "Canopies are not explicitly shown in the supplied source documents.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "TNK-001",
+      "name": "Fire Water Tank",
+      "object_type": "Fire Water Tank",
+      "category": "Utility Asset",
+      "status": "Seed",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": null,
+      "bounding_box": null,
+      "area": null,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [
+        "UTL-001"
+      ],
+      "remarks": "Utility seed object requested by the site integration scope.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "TNK-002",
+      "name": "Domestic Water Tank",
+      "object_type": "Domestic Water Tank",
+      "category": "Utility Asset",
+      "status": "Seed",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": null,
+      "bounding_box": null,
+      "area": null,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [
+        "UTL-001"
+      ],
+      "remarks": "Utility seed object requested by the site integration scope.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "TNK-003",
+      "name": "Combined Water Tank",
+      "object_type": "Combined Water Tank",
+      "category": "Utility Asset",
+      "status": "Seed",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": null,
+      "bounding_box": null,
+      "area": null,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [
+        "UTL-001"
+      ],
+      "remarks": "Utility seed object requested by the site integration scope.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "TLB-001",
+      "name": "Toilet Block",
+      "object_type": "Toilet Block",
+      "category": "Support Block",
+      "status": "Reserved",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": null,
+      "bounding_box": null,
+      "area": null,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [],
+      "remarks": "Toilet block is not explicitly shown in the supplied source documents.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "CHG-001",
+      "name": "Changing Room",
+      "object_type": "Changing Room",
+      "category": "Support Block",
+      "status": "Reserved",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": null,
+      "bounding_box": null,
+      "area": null,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [],
+      "remarks": "Changing room is not explicitly shown in the supplied source documents.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "JAN-001",
+      "name": "Janitor Room",
+      "object_type": "Janitor Room",
+      "category": "Support Block",
+      "status": "Reserved",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": null,
+      "bounding_box": null,
+      "area": null,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [],
+      "remarks": "Janitor room is not explicitly shown in the supplied source documents.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    },
+    {
+      "object_id": "DRW-001",
+      "name": "Drinking Water Area",
+      "object_type": "Drinking Water Area",
+      "category": "Support Block",
+      "status": "Reserved",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": null,
+      "bounding_box": null,
+      "area": null,
+      "length": null,
+      "width": null,
+      "capacity": null,
+      "elevation": null,
+      "drawing_reference": "SMR-001",
+      "revision": "Rev-00",
+      "parent_object": "SITE-001",
+      "related_objects": [],
+      "remarks": "Drinking water area is not explicitly shown in the supplied source documents.",
+      "metadata": {
+        "source_documents": [
+          "SITE PLAN SP6-69 GHILOTH.pdf",
+          "SPL-69 GHILOTH.dwg"
+        ],
+        "confidence": "Manual Review",
+        "last_updated": "2026-07-20T11:21:45.327049+05:30"
+      }
+    }
+  ],
+  "drawing_metadata": {
+    "drawing_number": "SMR-001",
+    "revision": "Rev-00",
+    "date": "2026-07-20",
+    "location": "Plot SP6-69, Industrial Area Ghiloth, District Alwar, Rajasthan",
+    "plot_number": "SP6-69",
+    "drawing_type": "Site Master Plan",
+    "total_site_area_sq_m": 16658.0,
+    "building_areas_sq_m": {
+      "Front Shed (B)": 3347.57,
+      "Rear Shed (C)": 7303.8
+    },
+    "setbacks_m": {
+      "Front": 20.0,
+      "Rear": 15.3,
+      "Left": 6.0,
+      "Right": 10.0
+    },
+    "road_width_m": 18.0,
+    "parking": "36 car parking + 30 two-wheeler parking + 8 car parking",
+    "reference_documents": [
+      "SITE PLAN SP6-69 GHILOTH.pdf",
+      "SPL-69 GHILOTH.dwg",
+      "Plant_layout.jpeg",
+      "MSL-001.annotations.json"
+    ]
+  },
+  "validation_summary": {
+    "total_site_objects": 20,
+    "objects_with_geometry": 7,
+    "objects_with_null_geometry": 13,
+    "duplicate_ids": 0,
+    "broken_parent_links": 0,
+    "broken_equipment_links": 0,
+    "drawing_references_valid": true
+  },
+  "processing_timestamp": "2026-07-20T11:21:45.327049+05:30"
+}

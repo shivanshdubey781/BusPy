@@ -1,0 +1,37 @@
+{
+  "plot": {
+    "fill": "none",
+    "stroke": "#0000cc",
+    "stroke_width": "1.0"
+  },
+  "building": {
+    "fill": "#F5F5F5",
+    "stroke": "#404040",
+    "stroke_width": "0.75"
+  },
+  "machine": {
+    "fill": "#D9EDF7",
+    "stroke": "#005B96",
+    "stroke_width": "0.4"
+  },
+  "road": {
+    "fill": "#D9D9D9",
+    "stroke": "#000000",
+    "stroke_width": "0.4"
+  },
+  "parking": {
+    "fill": "#F7F7F7",
+    "stroke": "#555555",
+    "stroke_width": "0.4"
+  },
+  "utility": {
+    "fill": "#FFF3CD",
+    "stroke": "#856404",
+    "stroke_width": "0.4"
+  },
+  "logistics": {
+    "fill": "none",
+    "stroke": "#cc0000",
+    "stroke_width": "0.6"
+  }
+}

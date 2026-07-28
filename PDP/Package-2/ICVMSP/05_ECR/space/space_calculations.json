@@ -1,0 +1,3200 @@
+{
+  "engine_id": "SPA-001",
+  "title": "Space Utilization Analytics Engine",
+  "revision": "Rev-00",
+  "architecture_version": "1.3.0",
+  "architecture_status": "FROZEN",
+  "processing_timestamp": "2026-07-20T14:32:11.312975+05:30",
+  "source_repositories": {
+    "site_master": "PDP/Package-2/ICVMSP/04_PMDB/site_master.json",
+    "equipment_master": "PDP/Package-2/ICVMSP/04_PMDB/equipment_master.json",
+    "digital_factory_model": "PDP/Package-2/ICVMSP/08_Exports/Digital_Factory_Model.json"
+  },
+  "validation": {
+    "equipment_count_expected": 95,
+    "equipment_count_processed": 95,
+    "missing_building": 0,
+    "missing_floor_area": 0,
+    "missing_footprint": 20,
+    "negative_areas": 0,
+    "duplicate_equipment": 0,
+    "duplicate_equipment_ids": 0,
+    "invalid_mapping": 0,
+    "calculation_errors": 0,
+    "validation_status": "PASS",
+    "notes": [
+      "Equipment footprint is calculated from quantity multiplied by source floor space.",
+      "Source floor space is stored in sq.ft and converted to sq.m for standard reporting.",
+      "Missing footprint values remain NULL and are not estimated.",
+      "Shared equipment footprint is split equally across linked buildings.",
+      "Department floor area is allocated proportionally from occupied footprint within each building."
+    ]
+  },
+  "summary": {
+    "engine_id": "SPA-001",
+    "title": "Space Utilization Analytics Engine Summary",
+    "revision": "Rev-00",
+    "architecture_version": "1.3.0",
+    "architecture_status": "FROZEN",
+    "processing_timestamp": "2026-07-20T14:32:11.312975+05:30",
+    "source_baselines": {
+      "site_master_register": "SMR-001",
+      "equipment_master_register": "MER-001",
+      "digital_factory_model": "MSL-001",
+      "factory_intelligence_architecture": "1.3.0"
+    },
+    "validation_status": "PASS",
+    "validation": {
+      "equipment_count_expected": 95,
+      "equipment_count_processed": 95,
+      "missing_building": 0,
+      "missing_floor_area": 0,
+      "missing_footprint": 20,
+      "negative_areas": 0,
+      "duplicate_equipment": 0,
+      "duplicate_equipment_ids": 0,
+      "invalid_mapping": 0,
+      "calculation_errors": 0,
+      "validation_status": "PASS",
+      "notes": [
+        "Equipment footprint is calculated from quantity multiplied by source floor space.",
+        "Source floor space is stored in sq.ft and converted to sq.m for standard reporting.",
+        "Missing footprint values remain NULL and are not estimated.",
+        "Shared equipment footprint is split equally across linked buildings.",
+        "Department floor area is allocated proportionally from occupied footprint within each building."
+      ]
+    },
+    "plant_summary": {
+      "total_plant_area_sq_m": 16650.0,
+      "total_building_area_sq_m": 10651.37,
+      "occupied_area_sq_m": 2235.24,
+      "free_area_sq_m": 8416.13,
+      "overall_utilization_percent": 20.99,
+      "expansion_capacity_percent": 79.01,
+      "equipment_density_per_1000_sq_m": 8.92,
+      "total_equipment": 95,
+      "known_footprint_count": 75,
+      "missing_footprint_count": 20
+    },
+    "building_summary": [
+      {
+        "building_id": "BLD-001",
+        "building_name": "Phase-1 Front Shed (B)",
+        "total_floor_area_sq_m": 3347.57,
+        "occupied_area_sq_m": 747.4,
+        "free_area_sq_m": 2600.17,
+        "utilization_percent": 22.33,
+        "equipment_count": 68,
+        "largest_area_consumer": {
+          "equipment_id": "UT-EL-01",
+          "equipment_name": "HT Yard",
+          "occupied_area_sq_m": 92.90304
+        },
+        "space_classification": "Under Utilized",
+        "known_footprint_count": 49,
+        "missing_footprint_count": 19
+      },
+      {
+        "building_id": "BLD-002",
+        "building_name": "Rear Shed (C)",
+        "total_floor_area_sq_m": 7303.8,
+        "occupied_area_sq_m": 1487.84,
+        "free_area_sq_m": 5815.96,
+        "utilization_percent": 20.37,
+        "equipment_count": 77,
+        "largest_area_consumer": {
+          "equipment_id": "PT-04",
+          "equipment_name": "Paint Booth (bus size, downdraft)",
+          "occupied_area_sq_m": 185.80608
+        },
+        "space_classification": "Under Utilized",
+        "known_footprint_count": 57,
+        "missing_footprint_count": 20
+      }
+    ],
+    "department_summary": [
+      {
+        "department_name": "Body Assembly",
+        "department_area_sq_m": 1026.14,
+        "occupied_area_sq_m": 209.03,
+        "free_area_sq_m": 817.1,
+        "utilization_percent": 20.37,
+        "equipment_count": 6,
+        "known_footprint_count": 6,
+        "missing_footprint_count": 0
+      },
+      {
+        "department_name": "Final Assembly",
+        "department_area_sq_m": 155.06,
+        "occupied_area_sq_m": 31.59,
+        "free_area_sq_m": 123.47,
+        "utilization_percent": 20.37,
+        "equipment_count": 5,
+        "known_footprint_count": 5,
+        "missing_footprint_count": 0
+      },
+      {
+        "department_name": "Inspection",
+        "department_area_sq_m": 264.52,
+        "occupied_area_sq_m": 53.88,
+        "free_area_sq_m": 210.63,
+        "utilization_percent": 20.37,
+        "equipment_count": 5,
+        "known_footprint_count": 5,
+        "missing_footprint_count": 0
+      },
+      {
+        "department_name": "Material Handling",
+        "department_area_sq_m": 472.87,
+        "occupied_area_sq_m": 97.55,
+        "free_area_sq_m": 375.32,
+        "utilization_percent": 20.63,
+        "equipment_count": 6,
+        "known_footprint_count": 2,
+        "missing_footprint_count": 4
+      },
+      {
+        "department_name": "Painting",
+        "department_area_sq_m": 3101.21,
+        "occupied_area_sq_m": 631.74,
+        "free_area_sq_m": 2469.47,
+        "utilization_percent": 20.37,
+        "equipment_count": 7,
+        "known_footprint_count": 7,
+        "missing_footprint_count": 0
+      },
+      {
+        "department_name": "Structural Fabrication",
+        "department_area_sq_m": 1015.3,
+        "occupied_area_sq_m": 226.68,
+        "free_area_sq_m": 788.62,
+        "utilization_percent": 22.33,
+        "equipment_count": 10,
+        "known_footprint_count": 10,
+        "missing_footprint_count": 0
+      },
+      {
+        "department_name": "Utility - Compressed Air",
+        "department_area_sq_m": 178.79,
+        "occupied_area_sq_m": 38.09,
+        "free_area_sq_m": 140.7,
+        "utilization_percent": 21.3,
+        "equipment_count": 4,
+        "known_footprint_count": 3,
+        "missing_footprint_count": 1
+      },
+      {
+        "department_name": "Utility - ETP/STP",
+        "department_area_sq_m": 767.51,
+        "occupied_area_sq_m": 163.51,
+        "free_area_sq_m": 604.0,
+        "utilization_percent": 21.3,
+        "equipment_count": 4,
+        "known_footprint_count": 4,
+        "missing_footprint_count": 0
+      },
+      {
+        "department_name": "Utility - Electrical",
+        "department_area_sq_m": 1282.09,
+        "occupied_area_sq_m": 273.13,
+        "free_area_sq_m": 1008.95,
+        "utilization_percent": 21.3,
+        "equipment_count": 11,
+        "known_footprint_count": 7,
+        "missing_footprint_count": 4
+      },
+      {
+        "department_name": "Utility - Fire Fighting",
+        "department_area_sq_m": 623.6,
+        "occupied_area_sq_m": 132.85,
+        "free_area_sq_m": 490.75,
+        "utilization_percent": 21.3,
+        "equipment_count": 8,
+        "known_footprint_count": 4,
+        "missing_footprint_count": 4
+      },
+      {
+        "department_name": "Utility - Gas System",
+        "department_area_sq_m": 165.71,
+        "occupied_area_sq_m": 35.3,
+        "free_area_sq_m": 130.41,
+        "utilization_percent": 21.3,
+        "equipment_count": 4,
+        "known_footprint_count": 4,
+        "missing_footprint_count": 0
+      },
+      {
+        "department_name": "Utility - HVAC",
+        "department_area_sq_m": 130.83,
+        "occupied_area_sq_m": 27.87,
+        "free_area_sq_m": 102.95,
+        "utilization_percent": 21.3,
+        "equipment_count": 4,
+        "known_footprint_count": 1,
+        "missing_footprint_count": 3
+      },
+      {
+        "department_name": "Utility - IT Infrastructure",
+        "department_area_sq_m": 30.53,
+        "occupied_area_sq_m": 6.5,
+        "free_area_sq_m": 24.02,
+        "utilization_percent": 21.3,
+        "equipment_count": 7,
+        "known_footprint_count": 3,
+        "missing_footprint_count": 4
+      },
+      {
+        "department_name": "Utility - Paint Shop",
+        "department_area_sq_m": 226.03,
+        "occupied_area_sq_m": 46.45,
+        "free_area_sq_m": 179.58,
+        "utilization_percent": 20.55,
+        "equipment_count": 3,
+        "known_footprint_count": 3,
+        "missing_footprint_count": 0
+      },
+      {
+        "department_name": "Utility - Water",
+        "department_area_sq_m": 915.78,
+        "occupied_area_sq_m": 195.1,
+        "free_area_sq_m": 720.68,
+        "utilization_percent": 21.3,
+        "equipment_count": 4,
+        "known_footprint_count": 4,
+        "missing_footprint_count": 0
+      },
+      {
+        "department_name": "Welding",
+        "department_area_sq_m": 295.44,
+        "occupied_area_sq_m": 65.96,
+        "free_area_sq_m": 229.48,
+        "utilization_percent": 22.33,
+        "equipment_count": 7,
+        "known_footprint_count": 7,
+        "missing_footprint_count": 0
+      }
+    ],
+    "expansion_analysis": {
+      "buildings_with_maximum_free_area": [
+        {
+          "building_id": "BLD-002",
+          "building_name": "Rear Shed (C)",
+          "free_area_sq_m": 5815.96,
+          "utilization_percent": 20.37
+        },
+        {
+          "building_id": "BLD-001",
+          "building_name": "Phase-1 Front Shed (B)",
+          "free_area_sq_m": 2600.17,
+          "utilization_percent": 22.33
+        }
+      ],
+      "buildings_nearing_capacity": [],
+      "top_5_expansion_candidates": [
+        {
+          "building_id": "BLD-002",
+          "building_name": "Rear Shed (C)",
+          "free_area_sq_m": 5815.96,
+          "space_classification": "Under Utilized"
+        },
+        {
+          "building_id": "BLD-001",
+          "building_name": "Phase-1 Front Shed (B)",
+          "free_area_sq_m": 2600.17,
+          "space_classification": "Under Utilized"
+        }
+      ]
+    },
+    "executive_dashboard": {
+      "cards": [
+        {
+          "label": "Building Area (sq.m)",
+          "value": "10,651.37"
+        },
+        {
+          "label": "Occupied Area (sq.m)",
+          "value": "2,235.24"
+        },
+        {
+          "label": "Free Area (sq.m)",
+          "value": "8,416.13"
+        },
+        {
+          "label": "Utilization %",
+          "value": "20.99"
+        },
+        {
+          "label": "Equipment Density",
+          "value": "8.92"
+        }
+      ],
+      "chart_data": {
+        "building_utilization": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "utilization_percent": 22.33,
+            "free_area_sq_m": 2600.17
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "utilization_percent": 20.37,
+            "free_area_sq_m": 5815.96
+          }
+        ],
+        "department_utilization": [
+          {
+            "department_name": "Body Assembly",
+            "utilization_percent": 20.37,
+            "occupied_area_sq_m": 209.03
+          },
+          {
+            "department_name": "Final Assembly",
+            "utilization_percent": 20.37,
+            "occupied_area_sq_m": 31.59
+          },
+          {
+            "department_name": "Inspection",
+            "utilization_percent": 20.37,
+            "occupied_area_sq_m": 53.88
+          },
+          {
+            "department_name": "Material Handling",
+            "utilization_percent": 20.63,
+            "occupied_area_sq_m": 97.55
+          },
+          {
+            "department_name": "Painting",
+            "utilization_percent": 20.37,
+            "occupied_area_sq_m": 631.74
+          },
+          {
+            "department_name": "Structural Fabrication",
+            "utilization_percent": 22.33,
+            "occupied_area_sq_m": 226.68
+          },
+          {
+            "department_name": "Utility - Compressed Air",
+            "utilization_percent": 21.3,
+            "occupied_area_sq_m": 38.09
+          },
+          {
+            "department_name": "Utility - ETP/STP",
+            "utilization_percent": 21.3,
+            "occupied_area_sq_m": 163.51
+          },
+          {
+            "department_name": "Utility - Electrical",
+            "utilization_percent": 21.3,
+            "occupied_area_sq_m": 273.13
+          },
+          {
+            "department_name": "Utility - Fire Fighting",
+            "utilization_percent": 21.3,
+            "occupied_area_sq_m": 132.85
+          },
+          {
+            "department_name": "Utility - Gas System",
+            "utilization_percent": 21.3,
+            "occupied_area_sq_m": 35.3
+          },
+          {
+            "department_name": "Utility - HVAC",
+            "utilization_percent": 21.3,
+            "occupied_area_sq_m": 27.87
+          },
+          {
+            "department_name": "Utility - IT Infrastructure",
+            "utilization_percent": 21.3,
+            "occupied_area_sq_m": 6.5
+          },
+          {
+            "department_name": "Utility - Paint Shop",
+            "utilization_percent": 20.55,
+            "occupied_area_sq_m": 46.45
+          },
+          {
+            "department_name": "Utility - Water",
+            "utilization_percent": 21.3,
+            "occupied_area_sq_m": 195.1
+          },
+          {
+            "department_name": "Welding",
+            "utilization_percent": 22.33,
+            "occupied_area_sq_m": 65.96
+          }
+        ]
+      }
+    },
+    "source_repositories": {
+      "site_master": "PDP/Package-2/ICVMSP/04_PMDB/site_master.json",
+      "equipment_master": "PDP/Package-2/ICVMSP/04_PMDB/equipment_master.json",
+      "digital_factory_model": "PDP/Package-2/ICVMSP/08_Exports/Digital_Factory_Model.json"
+    }
+  },
+  "calculations": {
+    "engine_id": "SPA-001",
+    "processing_timestamp": "2026-07-20T14:32:11.312975+05:30",
+    "architecture_version": "1.3.0",
+    "architecture_status": "FROZEN",
+    "space_utilization_thresholds": {
+      "under_utilized_max": 40.0,
+      "normal_max": 75.0,
+      "highly_utilized_max": 90.0
+    },
+    "equipment_records": [
+      {
+        "equipment_id": "SF-01",
+        "equipment_name": "CNC Plasma Cutting Machine",
+        "department_name": "Structural Fabrication",
+        "quantity": 2.0,
+        "footprint_area_sqft_per_unit": 400.0,
+        "footprint_area_sq_m_per_unit": 37.16,
+        "occupied_area_sq_m": 74.32,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 74.32
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 2,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-02",
+        "equipment_name": "Fiber Laser Cutting Machine (optional)",
+        "department_name": "Structural Fabrication",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 500.0,
+        "footprint_area_sq_m_per_unit": 46.45,
+        "occupied_area_sq_m": 46.45,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 46.45
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 3,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-03",
+        "equipment_name": "Hydraulic Shearing Machine",
+        "department_name": "Structural Fabrication",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 200.0,
+        "footprint_area_sq_m_per_unit": 18.58,
+        "occupied_area_sq_m": 18.58,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 18.58
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 4,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-04",
+        "equipment_name": "CNC Press Brake",
+        "department_name": "Structural Fabrication",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 250.0,
+        "footprint_area_sq_m_per_unit": 23.23,
+        "occupied_area_sq_m": 23.23,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 23.23
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 5,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-05",
+        "equipment_name": "Plate Rolling Machine",
+        "department_name": "Structural Fabrication",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 200.0,
+        "footprint_area_sq_m_per_unit": 18.58,
+        "occupied_area_sq_m": 18.58,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 18.58
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 6,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-06",
+        "equipment_name": "Pipe Bending Machine",
+        "department_name": "Structural Fabrication",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 150.0,
+        "footprint_area_sq_m_per_unit": 13.94,
+        "occupied_area_sq_m": 13.94,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 13.94
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 7,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-07",
+        "equipment_name": "Tube Cutting Machine",
+        "department_name": "Structural Fabrication",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 100.0,
+        "footprint_area_sq_m_per_unit": 9.29,
+        "occupied_area_sq_m": 9.29,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 9.29
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 8,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-08",
+        "equipment_name": "Section Cutting Saw",
+        "department_name": "Structural Fabrication",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 80.0,
+        "footprint_area_sq_m_per_unit": 7.43,
+        "occupied_area_sq_m": 7.43,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 7.43
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 9,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-09",
+        "equipment_name": "Iron Worker Machine",
+        "department_name": "Structural Fabrication",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 100.0,
+        "footprint_area_sq_m_per_unit": 9.29,
+        "occupied_area_sq_m": 9.29,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 9.29
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 10,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-10",
+        "equipment_name": "Drill Machine",
+        "department_name": "Structural Fabrication",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 60.0,
+        "footprint_area_sq_m_per_unit": 5.57,
+        "occupied_area_sq_m": 5.57,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 5.57
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 11,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "WL-01",
+        "equipment_name": "MIG Welding Machine",
+        "department_name": "Welding",
+        "quantity": 4.0,
+        "footprint_area_sqft_per_unit": 40.0,
+        "footprint_area_sq_m_per_unit": 3.72,
+        "occupied_area_sq_m": 14.86,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 14.86
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 12,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "WL-02",
+        "equipment_name": "TIG Welding Machine",
+        "department_name": "Welding",
+        "quantity": 2.0,
+        "footprint_area_sqft_per_unit": 40.0,
+        "footprint_area_sq_m_per_unit": 3.72,
+        "occupied_area_sq_m": 7.43,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 7.43
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 13,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "WL-03",
+        "equipment_name": "Spot Welding Machine",
+        "department_name": "Welding",
+        "quantity": 2.0,
+        "footprint_area_sqft_per_unit": 60.0,
+        "footprint_area_sq_m_per_unit": 5.57,
+        "occupied_area_sq_m": 11.15,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 11.15
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 14,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "WL-04",
+        "equipment_name": "Stud Welding Machine",
+        "department_name": "Welding",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 30.0,
+        "footprint_area_sq_m_per_unit": 2.79,
+        "occupied_area_sq_m": 2.79,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 2.79
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 15,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "WL-05",
+        "equipment_name": "Welding Positioner",
+        "department_name": "Welding",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 60.0,
+        "footprint_area_sq_m_per_unit": 5.57,
+        "occupied_area_sq_m": 5.57,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 5.57
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 16,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "WL-06",
+        "equipment_name": "Welding Rotator",
+        "department_name": "Welding",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 100.0,
+        "footprint_area_sq_m_per_unit": 9.29,
+        "occupied_area_sq_m": 9.29,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 9.29
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 17,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "WL-07",
+        "equipment_name": "Welding Fume Extraction Units",
+        "department_name": "Welding",
+        "quantity": 2.0,
+        "footprint_area_sqft_per_unit": 80.0,
+        "footprint_area_sq_m_per_unit": 7.43,
+        "occupied_area_sq_m": 14.86,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 14.86
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 18,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "BA-01",
+        "equipment_name": "Assembly Fixtures (set)",
+        "department_name": "Body Assembly",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 500.0,
+        "footprint_area_sq_m_per_unit": 46.45,
+        "occupied_area_sq_m": 46.45,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 46.45
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 19,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "BA-02",
+        "equipment_name": "Chassis Alignment Jig",
+        "department_name": "Body Assembly",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 300.0,
+        "footprint_area_sq_m_per_unit": 27.87,
+        "occupied_area_sq_m": 27.87,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 27.87
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 20,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "BA-03",
+        "equipment_name": "Roof Assembly Jig",
+        "department_name": "Body Assembly",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 250.0,
+        "footprint_area_sq_m_per_unit": 23.23,
+        "occupied_area_sq_m": 23.23,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 23.23
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 21,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "BA-04",
+        "equipment_name": "Side Panel Fixture",
+        "department_name": "Body Assembly",
+        "quantity": 2.0,
+        "footprint_area_sqft_per_unit": 200.0,
+        "footprint_area_sq_m_per_unit": 18.58,
+        "occupied_area_sq_m": 37.16,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 37.16
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 22,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "BA-05",
+        "equipment_name": "Floor Assembly Fixture",
+        "department_name": "Body Assembly",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 200.0,
+        "footprint_area_sq_m_per_unit": 18.58,
+        "occupied_area_sq_m": 18.58,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 18.58
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 23,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "BA-06",
+        "equipment_name": "Lifting Gantries",
+        "department_name": "Body Assembly",
+        "quantity": 2.0,
+        "footprint_area_sqft_per_unit": 300.0,
+        "footprint_area_sq_m_per_unit": 27.87,
+        "occupied_area_sq_m": 55.74,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 55.74
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 24,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "PT-01",
+        "equipment_name": "Pretreatment Tank (7-stage)",
+        "department_name": "Painting",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 1500.0,
+        "footprint_area_sq_m_per_unit": 139.35,
+        "occupied_area_sq_m": 139.35,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 139.35
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 25,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "PT-02",
+        "equipment_name": "Dip Painting Tank (E-coat)",
+        "department_name": "Painting",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 1200.0,
+        "footprint_area_sq_m_per_unit": 111.48,
+        "occupied_area_sq_m": 111.48,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 111.48
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 26,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "PT-03",
+        "equipment_name": "Drying Oven",
+        "department_name": "Painting",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 800.0,
+        "footprint_area_sq_m_per_unit": 74.32,
+        "occupied_area_sq_m": 74.32,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 74.32
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 27,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "PT-04",
+        "equipment_name": "Paint Booth (bus size, downdraft)",
+        "department_name": "Painting",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 2000.0,
+        "footprint_area_sq_m_per_unit": 185.81,
+        "occupied_area_sq_m": 185.81,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 185.81
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 28,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "PT-05",
+        "equipment_name": "Baking Oven",
+        "department_name": "Painting",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 800.0,
+        "footprint_area_sq_m_per_unit": 74.32,
+        "occupied_area_sq_m": 74.32,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 74.32
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 29,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "PT-06",
+        "equipment_name": "Air Handling Unit (Paint Shop)",
+        "department_name": "Painting",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 200.0,
+        "footprint_area_sq_m_per_unit": 18.58,
+        "occupied_area_sq_m": 18.58,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 18.58
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 30,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "PT-07",
+        "equipment_name": "Paint Mixing Room Equipment",
+        "department_name": "Painting",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 300.0,
+        "footprint_area_sq_m_per_unit": 27.87,
+        "occupied_area_sq_m": 27.87,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 27.87
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 31,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "MH-01",
+        "equipment_name": "EOT Crane",
+        "department_name": "Material Handling",
+        "quantity": 2.0,
+        "footprint_area_sqft_per_unit": null,
+        "footprint_area_sq_m_per_unit": null,
+        "occupied_area_sq_m": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 32,
+        "calculation_status": "NULL_FOOTPRINT_RETAINED"
+      },
+      {
+        "equipment_id": "MH-02",
+        "equipment_name": "Jib Crane",
+        "department_name": "Material Handling",
+        "quantity": 3.0,
+        "footprint_area_sqft_per_unit": 50.0,
+        "footprint_area_sq_m_per_unit": 4.65,
+        "occupied_area_sq_m": 13.94,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 13.94
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 33,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "MH-03",
+        "equipment_name": "Forklift",
+        "department_name": "Material Handling",
+        "quantity": 2.0,
+        "footprint_area_sqft_per_unit": null,
+        "footprint_area_sq_m_per_unit": null,
+        "occupied_area_sq_m": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 34,
+        "calculation_status": "NULL_FOOTPRINT_RETAINED"
+      },
+      {
+        "equipment_id": "MH-04",
+        "equipment_name": "Electric Pallet Truck",
+        "department_name": "Material Handling",
+        "quantity": 3.0,
+        "footprint_area_sqft_per_unit": null,
+        "footprint_area_sq_m_per_unit": null,
+        "occupied_area_sq_m": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 35,
+        "calculation_status": "NULL_FOOTPRINT_RETAINED"
+      },
+      {
+        "equipment_id": "MH-05",
+        "equipment_name": "Hydraulic Trolley",
+        "department_name": "Material Handling",
+        "quantity": 4.0,
+        "footprint_area_sqft_per_unit": null,
+        "footprint_area_sq_m_per_unit": null,
+        "occupied_area_sq_m": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 36,
+        "calculation_status": "NULL_FOOTPRINT_RETAINED"
+      },
+      {
+        "equipment_id": "MH-06",
+        "equipment_name": "Roller Conveyor",
+        "department_name": "Material Handling",
+        "quantity": 3.0,
+        "footprint_area_sqft_per_unit": 300.0,
+        "footprint_area_sq_m_per_unit": 27.87,
+        "occupied_area_sq_m": 83.61,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 83.61
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 37,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "FA-01",
+        "equipment_name": "Pneumatic Tool System",
+        "department_name": "Final Assembly",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 100.0,
+        "footprint_area_sq_m_per_unit": 9.29,
+        "occupied_area_sq_m": 9.29,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 9.29
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 38,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "FA-02",
+        "equipment_name": "Torque Wrenches (calibrated set)",
+        "department_name": "Final Assembly",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 20.0,
+        "footprint_area_sq_m_per_unit": 1.86,
+        "occupied_area_sq_m": 1.86,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 1.86
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 39,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "FA-03",
+        "equipment_name": "Glass Installation Equipment",
+        "department_name": "Final Assembly",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 60.0,
+        "footprint_area_sq_m_per_unit": 5.57,
+        "occupied_area_sq_m": 5.57,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 5.57
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 40,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "FA-04",
+        "equipment_name": "Riveting Machines",
+        "department_name": "Final Assembly",
+        "quantity": 2.0,
+        "footprint_area_sqft_per_unit": 50.0,
+        "footprint_area_sq_m_per_unit": 4.65,
+        "occupied_area_sq_m": 9.29,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 9.29
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 41,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "FA-05",
+        "equipment_name": "Sealant Dispensing Equipment",
+        "department_name": "Final Assembly",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 60.0,
+        "footprint_area_sq_m_per_unit": 5.57,
+        "occupied_area_sq_m": 5.57,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 5.57
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 42,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "IN-01",
+        "equipment_name": "Wheel Alignment Equipment",
+        "department_name": "Inspection",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 200.0,
+        "footprint_area_sq_m_per_unit": 18.58,
+        "occupied_area_sq_m": 18.58,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 18.58
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 43,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "IN-02",
+        "equipment_name": "Headlight Tester",
+        "department_name": "Inspection",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 30.0,
+        "footprint_area_sq_m_per_unit": 2.79,
+        "occupied_area_sq_m": 2.79,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 2.79
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 44,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "IN-03",
+        "equipment_name": "Air Leakage Test Equipment",
+        "department_name": "Inspection",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 100.0,
+        "footprint_area_sq_m_per_unit": 9.29,
+        "occupied_area_sq_m": 9.29,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 9.29
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 45,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "IN-04",
+        "equipment_name": "Measuring Instruments (set)",
+        "department_name": "Inspection",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 50.0,
+        "footprint_area_sq_m_per_unit": 4.65,
+        "occupied_area_sq_m": 4.65,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 4.65
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 46,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "IN-05",
+        "equipment_name": "CMM (optional)",
+        "department_name": "Inspection",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 200.0,
+        "footprint_area_sq_m_per_unit": 18.58,
+        "occupied_area_sq_m": 18.58,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 18.58
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 47,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-EL-01",
+        "equipment_name": "HT Yard",
+        "department_name": "Utility - Electrical",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 2000.0,
+        "footprint_area_sq_m_per_unit": 185.81,
+        "occupied_area_sq_m": 185.81,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 92.9
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 92.9
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 48,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-EL-02",
+        "equipment_name": "Transformer",
+        "department_name": "Utility - Electrical",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 300.0,
+        "footprint_area_sq_m_per_unit": 27.87,
+        "occupied_area_sq_m": 27.87,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 13.94
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 13.94
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 49,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-EL-03",
+        "equipment_name": "DG Set",
+        "department_name": "Utility - Electrical",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 300.0,
+        "footprint_area_sq_m_per_unit": 27.87,
+        "occupied_area_sq_m": 27.87,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 13.94
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 13.94
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 50,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-EL-04",
+        "equipment_name": "LT Panel",
+        "department_name": "Utility - Electrical",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 100.0,
+        "footprint_area_sq_m_per_unit": 9.29,
+        "occupied_area_sq_m": 9.29,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 4.65
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 4.65
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 51,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-EL-05",
+        "equipment_name": "PCC Panel",
+        "department_name": "Utility - Electrical",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 80.0,
+        "footprint_area_sq_m_per_unit": 7.43,
+        "occupied_area_sq_m": 7.43,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 3.72
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 3.72
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 52,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-EL-06",
+        "equipment_name": "MCC Panel",
+        "department_name": "Utility - Electrical",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 100.0,
+        "footprint_area_sq_m_per_unit": 9.29,
+        "occupied_area_sq_m": 9.29,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 4.65
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 4.65
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 53,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-EL-07",
+        "equipment_name": "APFC Panel",
+        "department_name": "Utility - Electrical",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 60.0,
+        "footprint_area_sq_m_per_unit": 5.57,
+        "occupied_area_sq_m": 5.57,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 2.79
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 2.79
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 54,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-EL-08",
+        "equipment_name": "Bus Duct",
+        "department_name": "Utility - Electrical",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": null,
+        "footprint_area_sq_m_per_unit": null,
+        "occupied_area_sq_m": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 55,
+        "calculation_status": "NULL_FOOTPRINT_RETAINED"
+      },
+      {
+        "equipment_id": "UT-EL-09",
+        "equipment_name": "Cable Trays",
+        "department_name": "Utility - Electrical",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": null,
+        "footprint_area_sq_m_per_unit": null,
+        "occupied_area_sq_m": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 56,
+        "calculation_status": "NULL_FOOTPRINT_RETAINED"
+      },
+      {
+        "equipment_id": "UT-EL-10",
+        "equipment_name": "Earthing System",
+        "department_name": "Utility - Electrical",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": null,
+        "footprint_area_sq_m_per_unit": null,
+        "occupied_area_sq_m": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 57,
+        "calculation_status": "NULL_FOOTPRINT_RETAINED"
+      },
+      {
+        "equipment_id": "UT-EL-11",
+        "equipment_name": "Lightning Protection",
+        "department_name": "Utility - Electrical",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": null,
+        "footprint_area_sq_m_per_unit": null,
+        "occupied_area_sq_m": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 58,
+        "calculation_status": "NULL_FOOTPRINT_RETAINED"
+      },
+      {
+        "equipment_id": "UT-CA-01",
+        "equipment_name": "Air Compressor",
+        "department_name": "Utility - Compressed Air",
+        "quantity": 2.0,
+        "footprint_area_sqft_per_unit": 150.0,
+        "footprint_area_sq_m_per_unit": 13.94,
+        "occupied_area_sq_m": 27.87,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 13.94
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 13.94
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 59,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-CA-02",
+        "equipment_name": "Air Dryer",
+        "department_name": "Utility - Compressed Air",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 60.0,
+        "footprint_area_sq_m_per_unit": 5.57,
+        "occupied_area_sq_m": 5.57,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 2.79
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 2.79
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 60,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-CA-03",
+        "equipment_name": "Air Receiver",
+        "department_name": "Utility - Compressed Air",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 50.0,
+        "footprint_area_sq_m_per_unit": 4.65,
+        "occupied_area_sq_m": 4.65,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 2.32
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 2.32
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 61,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-CA-04",
+        "equipment_name": "Air Distribution Network",
+        "department_name": "Utility - Compressed Air",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": null,
+        "footprint_area_sq_m_per_unit": null,
+        "occupied_area_sq_m": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 62,
+        "calculation_status": "NULL_FOOTPRINT_RETAINED"
+      },
+      {
+        "equipment_id": "UT-WT-01",
+        "equipment_name": "Underground Water Tank",
+        "department_name": "Utility - Water",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 1500.0,
+        "footprint_area_sq_m_per_unit": 139.35,
+        "occupied_area_sq_m": 139.35,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 69.68
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 69.68
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 63,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-WT-02",
+        "equipment_name": "Overhead Tank",
+        "department_name": "Utility - Water",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 200.0,
+        "footprint_area_sq_m_per_unit": 18.58,
+        "occupied_area_sq_m": 18.58,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 9.29
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 9.29
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 64,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-WT-03",
+        "equipment_name": "Pumps (transfer/booster set)",
+        "department_name": "Utility - Water",
+        "quantity": 3.0,
+        "footprint_area_sqft_per_unit": 100.0,
+        "footprint_area_sq_m_per_unit": 9.29,
+        "occupied_area_sq_m": 27.87,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 13.94
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 13.94
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 65,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-WT-04",
+        "equipment_name": "Hydropneumatic System",
+        "department_name": "Utility - Water",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 100.0,
+        "footprint_area_sq_m_per_unit": 9.29,
+        "occupied_area_sq_m": 9.29,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 4.65
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 4.65
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 66,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-FF-01",
+        "equipment_name": "Fire Water Tank",
+        "department_name": "Utility - Fire Fighting",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 1200.0,
+        "footprint_area_sq_m_per_unit": 111.48,
+        "occupied_area_sq_m": 111.48,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 55.74
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 55.74
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 67,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-FF-02",
+        "equipment_name": "Fire Pump (Electric)",
+        "department_name": "Utility - Fire Fighting",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 100.0,
+        "footprint_area_sq_m_per_unit": 9.29,
+        "occupied_area_sq_m": 9.29,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 4.65
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 4.65
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 68,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-FF-03",
+        "equipment_name": "Jockey Pump",
+        "department_name": "Utility - Fire Fighting",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 30.0,
+        "footprint_area_sq_m_per_unit": 2.79,
+        "occupied_area_sq_m": 2.79,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 1.39
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 1.39
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 69,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-FF-04",
+        "equipment_name": "Diesel Fire Pump",
+        "department_name": "Utility - Fire Fighting",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 100.0,
+        "footprint_area_sq_m_per_unit": 9.29,
+        "occupied_area_sq_m": 9.29,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 4.65
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 4.65
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 70,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-FF-05",
+        "equipment_name": "Hydrant Network",
+        "department_name": "Utility - Fire Fighting",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": null,
+        "footprint_area_sq_m_per_unit": null,
+        "occupied_area_sq_m": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 71,
+        "calculation_status": "NULL_FOOTPRINT_RETAINED"
+      },
+      {
+        "equipment_id": "UT-FF-06",
+        "equipment_name": "Sprinkler Network",
+        "department_name": "Utility - Fire Fighting",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": null,
+        "footprint_area_sq_m_per_unit": null,
+        "occupied_area_sq_m": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 72,
+        "calculation_status": "NULL_FOOTPRINT_RETAINED"
+      },
+      {
+        "equipment_id": "UT-FF-07",
+        "equipment_name": "Hose Reels",
+        "department_name": "Utility - Fire Fighting",
+        "quantity": 10.0,
+        "footprint_area_sqft_per_unit": null,
+        "footprint_area_sq_m_per_unit": null,
+        "occupied_area_sq_m": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 73,
+        "calculation_status": "NULL_FOOTPRINT_RETAINED"
+      },
+      {
+        "equipment_id": "UT-FF-08",
+        "equipment_name": "Fire Extinguishers",
+        "department_name": "Utility - Fire Fighting",
+        "quantity": 30.0,
+        "footprint_area_sqft_per_unit": null,
+        "footprint_area_sq_m_per_unit": null,
+        "occupied_area_sq_m": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 74,
+        "calculation_status": "NULL_FOOTPRINT_RETAINED"
+      },
+      {
+        "equipment_id": "UT-HV-01",
+        "equipment_name": "Air Handling Units",
+        "department_name": "Utility - HVAC",
+        "quantity": 2.0,
+        "footprint_area_sqft_per_unit": 150.0,
+        "footprint_area_sq_m_per_unit": 13.94,
+        "occupied_area_sq_m": 27.87,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 13.94
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 13.94
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 75,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-HV-02",
+        "equipment_name": "Exhaust Fans",
+        "department_name": "Utility - HVAC",
+        "quantity": 10.0,
+        "footprint_area_sqft_per_unit": null,
+        "footprint_area_sq_m_per_unit": null,
+        "occupied_area_sq_m": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 76,
+        "calculation_status": "NULL_FOOTPRINT_RETAINED"
+      },
+      {
+        "equipment_id": "UT-HV-03",
+        "equipment_name": "Roof Ventilators",
+        "department_name": "Utility - HVAC",
+        "quantity": 20.0,
+        "footprint_area_sqft_per_unit": null,
+        "footprint_area_sq_m_per_unit": null,
+        "occupied_area_sq_m": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 77,
+        "calculation_status": "NULL_FOOTPRINT_RETAINED"
+      },
+      {
+        "equipment_id": "UT-HV-04",
+        "equipment_name": "Industrial Ventilation System",
+        "department_name": "Utility - HVAC",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": null,
+        "footprint_area_sq_m_per_unit": null,
+        "occupied_area_sq_m": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 78,
+        "calculation_status": "NULL_FOOTPRINT_RETAINED"
+      },
+      {
+        "equipment_id": "UT-PS-01",
+        "equipment_name": "Paint Sludge System",
+        "department_name": "Utility - Paint Shop",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 100.0,
+        "footprint_area_sq_m_per_unit": 9.29,
+        "occupied_area_sq_m": 9.29,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 9.29
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 79,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-PS-02",
+        "equipment_name": "VOC Treatment (RTO/Carbon)",
+        "department_name": "Utility - Paint Shop",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 300.0,
+        "footprint_area_sq_m_per_unit": 27.87,
+        "occupied_area_sq_m": 27.87,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 27.87
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 80,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-PS-03",
+        "equipment_name": "Dust Collector Filters",
+        "department_name": "Utility - Paint Shop",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 100.0,
+        "footprint_area_sq_m_per_unit": 9.29,
+        "occupied_area_sq_m": 9.29,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 4.65
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 4.65
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 81,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-ES-01",
+        "equipment_name": "ETP",
+        "department_name": "Utility - ETP/STP",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 1000.0,
+        "footprint_area_sq_m_per_unit": 92.9,
+        "occupied_area_sq_m": 92.9,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 46.45
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 46.45
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 82,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-ES-02",
+        "equipment_name": "STP",
+        "department_name": "Utility - ETP/STP",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 600.0,
+        "footprint_area_sq_m_per_unit": 55.74,
+        "occupied_area_sq_m": 55.74,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 27.87
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 27.87
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 83,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-ES-03",
+        "equipment_name": "Oil Separator",
+        "department_name": "Utility - ETP/STP",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 100.0,
+        "footprint_area_sq_m_per_unit": 9.29,
+        "occupied_area_sq_m": 9.29,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 4.65
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 4.65
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 84,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-ES-04",
+        "equipment_name": "Chemical Dosing System",
+        "department_name": "Utility - ETP/STP",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 60.0,
+        "footprint_area_sq_m_per_unit": 5.57,
+        "occupied_area_sq_m": 5.57,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 2.79
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 2.79
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 85,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-GS-01",
+        "equipment_name": "CO2 Manifold",
+        "department_name": "Utility - Gas System",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 100.0,
+        "footprint_area_sq_m_per_unit": 9.29,
+        "occupied_area_sq_m": 9.29,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 4.65
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 4.65
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 86,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-GS-02",
+        "equipment_name": "Argon Manifold",
+        "department_name": "Utility - Gas System",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 100.0,
+        "footprint_area_sq_m_per_unit": 9.29,
+        "occupied_area_sq_m": 9.29,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 4.65
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 4.65
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 87,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-GS-03",
+        "equipment_name": "Oxygen Manifold",
+        "department_name": "Utility - Gas System",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 100.0,
+        "footprint_area_sq_m_per_unit": 9.29,
+        "occupied_area_sq_m": 9.29,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 4.65
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 4.65
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 88,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-GS-04",
+        "equipment_name": "Acetylene Manifold",
+        "department_name": "Utility - Gas System",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 80.0,
+        "footprint_area_sq_m_per_unit": 7.43,
+        "occupied_area_sq_m": 7.43,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 3.72
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 3.72
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 89,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-IT-01",
+        "equipment_name": "Server",
+        "department_name": "Utility - IT Infrastructure",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 20.0,
+        "footprint_area_sq_m_per_unit": 1.86,
+        "occupied_area_sq_m": 1.86,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 0.93
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 0.93
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 90,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-IT-02",
+        "equipment_name": "UPS",
+        "department_name": "Utility - IT Infrastructure",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 30.0,
+        "footprint_area_sq_m_per_unit": 2.79,
+        "occupied_area_sq_m": 2.79,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 1.39
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 1.39
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 91,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-IT-03",
+        "equipment_name": "CCTV",
+        "department_name": "Utility - IT Infrastructure",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": null,
+        "footprint_area_sq_m_per_unit": null,
+        "occupied_area_sq_m": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 92,
+        "calculation_status": "NULL_FOOTPRINT_RETAINED"
+      },
+      {
+        "equipment_id": "UT-IT-04",
+        "equipment_name": "Access Control",
+        "department_name": "Utility - IT Infrastructure",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": null,
+        "footprint_area_sq_m_per_unit": null,
+        "occupied_area_sq_m": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 93,
+        "calculation_status": "NULL_FOOTPRINT_RETAINED"
+      },
+      {
+        "equipment_id": "UT-IT-05",
+        "equipment_name": "Wi-Fi",
+        "department_name": "Utility - IT Infrastructure",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": null,
+        "footprint_area_sq_m_per_unit": null,
+        "occupied_area_sq_m": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 94,
+        "calculation_status": "NULL_FOOTPRINT_RETAINED"
+      },
+      {
+        "equipment_id": "UT-IT-06",
+        "equipment_name": "PA System",
+        "department_name": "Utility - IT Infrastructure",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": null,
+        "footprint_area_sq_m_per_unit": null,
+        "occupied_area_sq_m": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 95,
+        "calculation_status": "NULL_FOOTPRINT_RETAINED"
+      },
+      {
+        "equipment_id": "UT-IT-07",
+        "equipment_name": "Network Rack",
+        "department_name": "Utility - IT Infrastructure",
+        "quantity": 1.0,
+        "footprint_area_sqft_per_unit": 20.0,
+        "footprint_area_sq_m_per_unit": 1.86,
+        "occupied_area_sq_m": 1.86,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_occupied_area_sq_m": 0.93
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_occupied_area_sq_m": 0.93
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 96,
+        "calculation_status": "CALCULATED"
+      }
+    ],
+    "building_summary": [
+      {
+        "building_id": "BLD-001",
+        "building_name": "Phase-1 Front Shed (B)",
+        "total_floor_area_sq_m": 3347.57,
+        "occupied_area_sq_m": 747.4,
+        "free_area_sq_m": 2600.17,
+        "utilization_percent": 22.33,
+        "equipment_count": 68,
+        "largest_area_consumer": {
+          "equipment_id": "UT-EL-01",
+          "equipment_name": "HT Yard",
+          "occupied_area_sq_m": 92.90304
+        },
+        "space_classification": "Under Utilized",
+        "known_footprint_count": 49,
+        "missing_footprint_count": 19
+      },
+      {
+        "building_id": "BLD-002",
+        "building_name": "Rear Shed (C)",
+        "total_floor_area_sq_m": 7303.8,
+        "occupied_area_sq_m": 1487.84,
+        "free_area_sq_m": 5815.96,
+        "utilization_percent": 20.37,
+        "equipment_count": 77,
+        "largest_area_consumer": {
+          "equipment_id": "PT-04",
+          "equipment_name": "Paint Booth (bus size, downdraft)",
+          "occupied_area_sq_m": 185.80608
+        },
+        "space_classification": "Under Utilized",
+        "known_footprint_count": 57,
+        "missing_footprint_count": 20
+      }
+    ],
+    "department_summary": [
+      {
+        "department_name": "Body Assembly",
+        "department_area_sq_m": 1026.14,
+        "occupied_area_sq_m": 209.03,
+        "free_area_sq_m": 817.1,
+        "utilization_percent": 20.37,
+        "equipment_count": 6,
+        "known_footprint_count": 6,
+        "missing_footprint_count": 0
+      },
+      {
+        "department_name": "Final Assembly",
+        "department_area_sq_m": 155.06,
+        "occupied_area_sq_m": 31.59,
+        "free_area_sq_m": 123.47,
+        "utilization_percent": 20.37,
+        "equipment_count": 5,
+        "known_footprint_count": 5,
+        "missing_footprint_count": 0
+      },
+      {
+        "department_name": "Inspection",
+        "department_area_sq_m": 264.52,
+        "occupied_area_sq_m": 53.88,
+        "free_area_sq_m": 210.63,
+        "utilization_percent": 20.37,
+        "equipment_count": 5,
+        "known_footprint_count": 5,
+        "missing_footprint_count": 0
+      },
+      {
+        "department_name": "Material Handling",
+        "department_area_sq_m": 472.87,
+        "occupied_area_sq_m": 97.55,
+        "free_area_sq_m": 375.32,
+        "utilization_percent": 20.63,
+        "equipment_count": 6,
+        "known_footprint_count": 2,
+        "missing_footprint_count": 4
+      },
+      {
+        "department_name": "Painting",
+        "department_area_sq_m": 3101.21,
+        "occupied_area_sq_m": 631.74,
+        "free_area_sq_m": 2469.47,
+        "utilization_percent": 20.37,
+        "equipment_count": 7,
+        "known_footprint_count": 7,
+        "missing_footprint_count": 0
+      },
+      {
+        "department_name": "Structural Fabrication",
+        "department_area_sq_m": 1015.3,
+        "occupied_area_sq_m": 226.68,
+        "free_area_sq_m": 788.62,
+        "utilization_percent": 22.33,
+        "equipment_count": 10,
+        "known_footprint_count": 10,
+        "missing_footprint_count": 0
+      },
+      {
+        "department_name": "Utility - Compressed Air",
+        "department_area_sq_m": 178.79,
+        "occupied_area_sq_m": 38.09,
+        "free_area_sq_m": 140.7,
+        "utilization_percent": 21.3,
+        "equipment_count": 4,
+        "known_footprint_count": 3,
+        "missing_footprint_count": 1
+      },
+      {
+        "department_name": "Utility - ETP/STP",
+        "department_area_sq_m": 767.51,
+        "occupied_area_sq_m": 163.51,
+        "free_area_sq_m": 604.0,
+        "utilization_percent": 21.3,
+        "equipment_count": 4,
+        "known_footprint_count": 4,
+        "missing_footprint_count": 0
+      },
+      {
+        "department_name": "Utility - Electrical",
+        "department_area_sq_m": 1282.09,
+        "occupied_area_sq_m": 273.13,
+        "free_area_sq_m": 1008.95,
+        "utilization_percent": 21.3,
+        "equipment_count": 11,
+        "known_footprint_count": 7,
+        "missing_footprint_count": 4
+      },
+      {
+        "department_name": "Utility - Fire Fighting",
+        "department_area_sq_m": 623.6,
+        "occupied_area_sq_m": 132.85,
+        "free_area_sq_m": 490.75,
+        "utilization_percent": 21.3,
+        "equipment_count": 8,
+        "known_footprint_count": 4,
+        "missing_footprint_count": 4
+      },
+      {
+        "department_name": "Utility - Gas System",
+        "department_area_sq_m": 165.71,
+        "occupied_area_sq_m": 35.3,
+        "free_area_sq_m": 130.41,
+        "utilization_percent": 21.3,
+        "equipment_count": 4,
+        "known_footprint_count": 4,
+        "missing_footprint_count": 0
+      },
+      {
+        "department_name": "Utility - HVAC",
+        "department_area_sq_m": 130.83,
+        "occupied_area_sq_m": 27.87,
+        "free_area_sq_m": 102.95,
+        "utilization_percent": 21.3,
+        "equipment_count": 4,
+        "known_footprint_count": 1,
+        "missing_footprint_count": 3
+      },
+      {
+        "department_name": "Utility - IT Infrastructure",
+        "department_area_sq_m": 30.53,
+        "occupied_area_sq_m": 6.5,
+        "free_area_sq_m": 24.02,
+        "utilization_percent": 21.3,
+        "equipment_count": 7,
+        "known_footprint_count": 3,
+        "missing_footprint_count": 4
+      },
+      {
+        "department_name": "Utility - Paint Shop",
+        "department_area_sq_m": 226.03,
+        "occupied_area_sq_m": 46.45,
+        "free_area_sq_m": 179.58,
+        "utilization_percent": 20.55,
+        "equipment_count": 3,
+        "known_footprint_count": 3,
+        "missing_footprint_count": 0
+      },
+      {
+        "department_name": "Utility - Water",
+        "department_area_sq_m": 915.78,
+        "occupied_area_sq_m": 195.1,
+        "free_area_sq_m": 720.68,
+        "utilization_percent": 21.3,
+        "equipment_count": 4,
+        "known_footprint_count": 4,
+        "missing_footprint_count": 0
+      },
+      {
+        "department_name": "Welding",
+        "department_area_sq_m": 295.44,
+        "occupied_area_sq_m": 65.96,
+        "free_area_sq_m": 229.48,
+        "utilization_percent": 22.33,
+        "equipment_count": 7,
+        "known_footprint_count": 7,
+        "missing_footprint_count": 0
+      }
+    ],
+    "plant_summary": {
+      "total_plant_area_sq_m": 16650.0,
+      "total_building_area_sq_m": 10651.37,
+      "occupied_area_sq_m": 2235.24,
+      "free_area_sq_m": 8416.13,
+      "overall_utilization_percent": 20.99,
+      "expansion_capacity_percent": 79.01,
+      "equipment_density_per_1000_sq_m": 8.92,
+      "total_equipment": 95,
+      "known_footprint_count": 75,
+      "missing_footprint_count": 20
+    },
+    "expansion_analysis": {
+      "buildings_with_maximum_free_area": [
+        {
+          "building_id": "BLD-002",
+          "building_name": "Rear Shed (C)",
+          "free_area_sq_m": 5815.96,
+          "utilization_percent": 20.37
+        },
+        {
+          "building_id": "BLD-001",
+          "building_name": "Phase-1 Front Shed (B)",
+          "free_area_sq_m": 2600.17,
+          "utilization_percent": 22.33
+        }
+      ],
+      "buildings_nearing_capacity": [],
+      "top_5_expansion_candidates": [
+        {
+          "building_id": "BLD-002",
+          "building_name": "Rear Shed (C)",
+          "free_area_sq_m": 5815.96,
+          "space_classification": "Under Utilized"
+        },
+        {
+          "building_id": "BLD-001",
+          "building_name": "Phase-1 Front Shed (B)",
+          "free_area_sq_m": 2600.17,
+          "space_classification": "Under Utilized"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+project_name: Crestview Engineering Platform
+version: "0.0.2"
+company: Crestview Corporate Consultancy Pvt. Ltd.
+author: Krishna Kumar
+units: Metric
+drawing_scale: 1:100
+output_folder: output
+log_folder: logs
+
+smart_drawing:
+  enabled: true
+  render_labels: true
+  render_leaders: true
+  render_dimensions: true
+  dashboard_metrics: true
+  report_metrics: true
+  quality_threshold: 85
+  log_execution: true

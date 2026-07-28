@@ -1,0 +1,206 @@
+{
+  "layout_id": "MSL-001",
+  "title": "Master Site Layout",
+  "revision": "Rev-00",
+  "status": "Engineering Baseline",
+  "unit": "m",
+  "source": {
+    "original_file": "Plant_layout.jpeg",
+    "parent_drawing": "N/A"
+  },
+  "objects": [
+    {
+      "object_id": "PLT-001",
+      "object_type": "Plot Boundary",
+      "layer": "Boundary",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": [[0, 0], [150, 0], [150, 111], [0, 111]],
+      "area": 16650.0,
+      "relationships": {
+        "contains": ["BLD-001", "BLD-002", "ROA-001", "GAT-001", "GAT-002", "PRK-001", "PRK-002", "PRK-003", "GRN-001", "UTL-001"]
+      },
+      "metadata": {
+        "reference_drawing": "MSL-001"
+      }
+    },
+    {
+      "object_id": "BLD-001",
+      "object_type": "Fabrication Shop",
+      "layer": "Buildings",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": [[18, 20], [104.95, 20], [104.95, 58.5], [18, 58.5]],
+      "area": 3347.57,
+      "relationships": {
+        "within": ["PLT-001"],
+        "nearest_road": ["ROA-001"],
+        "connected_utilities": ["UTL-001"]
+      },
+      "metadata": {
+        "label": "PHASE-1 FRONT SHED (B)"
+      }
+    },
+    {
+      "object_id": "BLD-002",
+      "object_type": "Rear Shed",
+      "layer": "Buildings",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": [[18, 27], [104.95, 27], [104.95, 111], [18, 111]],
+      "area": 7303.8,
+      "relationships": {
+        "within": ["PLT-001"],
+        "nearest_road": ["ROA-001"],
+        "connected_utilities": ["UTL-001"]
+      },
+      "metadata": {
+        "label": "REAR SHED (C)"
+      }
+    },
+    {
+      "object_id": "ROA-001",
+      "object_type": "Road",
+      "layer": "Circulation",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": [[0, 0], [150, 0], [150, 18], [0, 18]],
+      "length": 150.0,
+      "metadata": {
+        "label": "ROAD 18M WIDE"
+      }
+    },
+    {
+      "object_id": "GAT-001",
+      "object_type": "Gate",
+      "layer": "Access",
+      "geometry": {
+        "type": "point"
+      },
+      "coordinates": [[0, 0]],
+      "metadata": {
+        "label": "MAIN GATE"
+      }
+    },
+    {
+      "object_id": "GAT-002",
+      "object_type": "Gate",
+      "layer": "Access",
+      "geometry": {
+        "type": "point"
+      },
+      "coordinates": [[150, 0]],
+      "metadata": {
+        "label": "MAIN GATE"
+      }
+    },
+    {
+      "object_id": "PRK-001",
+      "object_type": "Parking",
+      "layer": "Parking",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": [[0, 0], [120, 0], [120, 8], [0, 8]],
+      "length": 120.0,
+      "area": 960.0,
+      "metadata": {
+        "label": "36 NOS. CAR PARKING"
+      }
+    },
+    {
+      "object_id": "PRK-002",
+      "object_type": "Parking",
+      "layer": "Parking",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": [[18, 95], [88, 95], [88, 100], [18, 100]],
+      "length": 70.0,
+      "area": 350.0,
+      "metadata": {
+        "label": "30 NOS. TWO WHEELER PARKING"
+      }
+    },
+    {
+      "object_id": "PRK-003",
+      "object_type": "Parking",
+      "layer": "Parking",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": [[110, 95], [145, 95], [145, 104], [110, 104]],
+      "length": 35.0,
+      "area": 315.0,
+      "metadata": {
+        "label": "8 NOS. CAR PARKING"
+      }
+    },
+    {
+      "object_id": "GRN-001",
+      "object_type": "Green Area",
+      "layer": "Site Features",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": [[0, 100], [150, 100], [150, 111], [0, 111]],
+      "area": 1650.0,
+      "metadata": {
+        "label": "EXISTING PLANTATION"
+      }
+    },
+    {
+      "object_id": "UTL-001",
+      "object_type": "Utility Corridor",
+      "layer": "Utilities",
+      "geometry": {
+        "type": "polygon"
+      },
+      "coordinates": [[134, 18], [145, 18], [145, 95], [134, 95]],
+      "length": 77.0,
+      "metadata": {
+        "label": "RIGHT SIDE SETBACK UTILITY CORRIDOR"
+      }
+    },
+    {
+      "object_id": "LBL-001",
+      "object_type": "Label",
+      "layer": "Annotations",
+      "geometry": {
+        "type": "text"
+      },
+      "coordinates": [[54, 34]],
+      "metadata": {
+        "text": "PHASE-1 FRONT SHED (B)"
+      }
+    },
+    {
+      "object_id": "LBL-002",
+      "object_type": "Label",
+      "layer": "Annotations",
+      "geometry": {
+        "type": "text"
+      },
+      "coordinates": [[54, 83]],
+      "metadata": {
+        "text": "REAR SHED (C)"
+      }
+    },
+    {
+      "object_id": "LBL-003",
+      "object_type": "Label",
+      "layer": "Annotations",
+      "geometry": {
+        "type": "text"
+      },
+      "coordinates": [[72, 104]],
+      "metadata": {
+        "text": "EXISTING PLANTATION"
+      }
+    }
+  ]
+}

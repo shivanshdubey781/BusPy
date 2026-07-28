@@ -1,0 +1,57 @@
+[
+    {
+        "parking_id": "P001",
+        "code": "P001",
+        "name": "Visitor Parking",
+        "vehicle_type": "Car",
+        "capacity": 20,
+        "offset_x": 0.0,
+        "offset_y": 96.0,
+        "length": 26.0,
+        "width": 10.0
+    },
+    {
+        "parking_id": "P002",
+        "code": "P002",
+        "name": "Staff Parking",
+        "vehicle_type": "Car",
+        "capacity": 60,
+        "offset_x": 0.0,
+        "offset_y": 109.0,
+        "length": 26.0,
+        "width": 10.0
+    },
+    {
+        "parking_id": "P003",
+        "code": "P003",
+        "name": "Two Wheeler Parking",
+        "vehicle_type": "Two Wheeler",
+        "capacity": 100,
+        "offset_x": 0.0,
+        "offset_y": 122.0,
+        "length": 26.0,
+        "width": 10.0
+    },
+    {
+        "parking_id": "P004",
+        "code": "P004",
+        "name": "Bus Parking",
+        "vehicle_type": "Bus",
+        "capacity": 15,
+        "offset_x": 0.0,
+        "offset_y": 135.0,
+        "length": 26.0,
+        "width": 10.0
+    },
+    {
+        "parking_id": "P005",
+        "code": "P005",
+        "name": "Finished Vehicle Holding Area",
+        "vehicle_type": "Commercial Vehicle",
+        "capacity": 40,
+        "offset_x": 0.0,
+        "offset_y": 148.0,
+        "length": 26.0,
+        "width": 10.0
+    }
+]

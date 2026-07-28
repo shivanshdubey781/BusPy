@@ -1,0 +1,50 @@
+[
+    {
+        "building_id":"B001",
+        "name":"Administration Building",
+        "length_m":30.0,
+        "width_m":15.0,
+        "height_m":8.0,
+        "purpose":"Administration"
+    },
+    {
+        "building_id":"B002",
+        "name":"Fabrication Shop",
+        "length_m":90.0,
+        "width_m":40.0,
+        "height_m":12.0,
+        "purpose":"Fabrication"
+    },
+    {
+        "building_id":"B003",
+        "name":"Body Assembly Shop",
+        "length_m":90.0,
+        "width_m":40.0,
+        "height_m":12.0,
+        "purpose":"Assembly"
+    },
+    {
+        "building_id":"B004",
+        "name":"CED Dip Paint Shop",
+        "length_m":45.0,
+        "width_m":25.0,
+        "height_m":14.0,
+        "purpose":"Painting"
+    },
+    {
+        "building_id":"B005",
+        "name":"Raw Material Store",
+        "length_m":35.0,
+        "width_m":20.0,
+        "height_m":8.0,
+        "purpose":"Storage"
+    },
+    {
+        "building_id":"B006",
+        "name":"Utility Block",
+        "length_m":20.0,
+        "width_m":15.0,
+        "height_m":6.0,
+        "purpose":"Utilities"
+    }
+]

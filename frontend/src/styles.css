@@ -1,0 +1,40 @@
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+.factory-layout-svg svg {
+  display: block;
+  max-width: none;
+  background: #ffffff;
+}
+
+.factory-layout-svg .svg-object {
+  cursor: pointer;
+  outline: none;
+}
+
+.factory-layout-svg .svg-object:focus {
+  filter: drop-shadow(0 0 3px #111827);
+}
+
+.factory-layout-svg .svg-hover {
+  filter: drop-shadow(0 0 4px #0284c7);
+}
+
+.factory-layout-svg .svg-selected {
+  filter: drop-shadow(0 0 6px #0f766e);
+}
+
+.factory-layout-svg .svg-search-match {
+  filter: drop-shadow(0 0 6px #b45309);
+}
+
+.factory-layout-svg .svg-layer-hidden {
+  display: none;
+}

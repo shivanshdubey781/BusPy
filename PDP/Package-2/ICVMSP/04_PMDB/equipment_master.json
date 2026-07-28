@@ -1,0 +1,3374 @@
+{
+  "register_id": "MER-001",
+  "title": "Bus Manufacturing Equipment Master Register",
+  "source_workbook": {
+    "file_name": "MER-001.xlsx",
+    "original_file_name": "Bus_Manufacturing_Equipment_Master_Register 2.xlsx",
+    "sheet_name": "Equipment Master",
+    "copied_to": "PDP\\Package-2\\ICVMSP\\01_Master_Inputs\\Equipment\\MER-001.xlsx",
+    "preserved_unchanged": true,
+    "summary_row_included": true
+  },
+  "processing_timestamp": "2026-07-17T13:14:29.482570+00:00",
+  "record_count": 95,
+  "summary": {
+    "total_quantity": 186,
+    "total_cost_inr": 109510000,
+    "weighted_power_kw": 980.2,
+    "weighted_floor_space_sqft": 24060.0
+  },
+  "records": [
+    {
+      "equipment_id": "SF-01",
+      "equipment_name": "CNC Plasma Cutting Machine",
+      "category": "Structural Fabrication",
+      "area_building": "Fabrication Shop",
+      "quantity": 2,
+      "capacity": "Table 3000x1500 mm, up to 25 mm MS",
+      "power_requirement_kw": 15,
+      "air_requirement": "600 CFM",
+      "water_requirement": "NA",
+      "floor_space_sqft": 400,
+      "unit_cost_inr": 1500000,
+      "useful_life_years": 15,
+      "total_cost_inr": 3000000,
+      "linked_building_ids": [
+        "BLD-001"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 2,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "SF-02",
+      "equipment_name": "Fiber Laser Cutting Machine (optional)",
+      "category": "Structural Fabrication",
+      "area_building": "Fabrication Shop",
+      "quantity": 1,
+      "capacity": "3 kW, table 3000x1500 mm",
+      "power_requirement_kw": 25,
+      "air_requirement": "500 CFM (assist gas)",
+      "water_requirement": "NA",
+      "floor_space_sqft": 500,
+      "unit_cost_inr": 2800000,
+      "useful_life_years": 15,
+      "total_cost_inr": 2800000,
+      "linked_building_ids": [
+        "BLD-001"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 3,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "SF-03",
+      "equipment_name": "Hydraulic Shearing Machine",
+      "category": "Structural Fabrication",
+      "area_building": "Fabrication Shop",
+      "quantity": 1,
+      "capacity": "3200 mm x 10 mm MS",
+      "power_requirement_kw": 11,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 200,
+      "unit_cost_inr": 900000,
+      "useful_life_years": 15,
+      "total_cost_inr": 900000,
+      "linked_building_ids": [
+        "BLD-001"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 4,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "SF-04",
+      "equipment_name": "CNC Press Brake",
+      "category": "Structural Fabrication",
+      "area_building": "Fabrication Shop",
+      "quantity": 1,
+      "capacity": "100 T x 3200 mm",
+      "power_requirement_kw": 15,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 250,
+      "unit_cost_inr": 1200000,
+      "useful_life_years": 15,
+      "total_cost_inr": 1200000,
+      "linked_building_ids": [
+        "BLD-001"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 5,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "SF-05",
+      "equipment_name": "Plate Rolling Machine",
+      "category": "Structural Fabrication",
+      "area_building": "Fabrication Shop",
+      "quantity": 1,
+      "capacity": "3000 mm x 10 mm MS",
+      "power_requirement_kw": 11,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 200,
+      "unit_cost_inr": 800000,
+      "useful_life_years": 15,
+      "total_cost_inr": 800000,
+      "linked_building_ids": [
+        "BLD-001"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 6,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "SF-06",
+      "equipment_name": "Pipe Bending Machine",
+      "category": "Structural Fabrication",
+      "area_building": "Fabrication Shop",
+      "quantity": 1,
+      "capacity": "Up to 100 mm dia",
+      "power_requirement_kw": 7.5,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 150,
+      "unit_cost_inr": 450000,
+      "useful_life_years": 12,
+      "total_cost_inr": 450000,
+      "linked_building_ids": [
+        "BLD-001"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 7,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "SF-07",
+      "equipment_name": "Tube Cutting Machine",
+      "category": "Structural Fabrication",
+      "area_building": "Fabrication Shop",
+      "quantity": 1,
+      "capacity": "Up to 150 mm dia",
+      "power_requirement_kw": 5.5,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 100,
+      "unit_cost_inr": 350000,
+      "useful_life_years": 12,
+      "total_cost_inr": 350000,
+      "linked_building_ids": [
+        "BLD-001"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 8,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "SF-08",
+      "equipment_name": "Section Cutting Saw",
+      "category": "Structural Fabrication",
+      "area_building": "Fabrication Shop",
+      "quantity": 1,
+      "capacity": "Up to 300 mm section",
+      "power_requirement_kw": 5.5,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 80,
+      "unit_cost_inr": 250000,
+      "useful_life_years": 12,
+      "total_cost_inr": 250000,
+      "linked_building_ids": [
+        "BLD-001"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 9,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "SF-09",
+      "equipment_name": "Iron Worker Machine",
+      "category": "Structural Fabrication",
+      "area_building": "Fabrication Shop",
+      "quantity": 1,
+      "capacity": "60-100 T combined punch/shear/notch",
+      "power_requirement_kw": 5.5,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 100,
+      "unit_cost_inr": 400000,
+      "useful_life_years": 15,
+      "total_cost_inr": 400000,
+      "linked_building_ids": [
+        "BLD-001"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 10,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "SF-10",
+      "equipment_name": "Drill Machine",
+      "category": "Structural Fabrication",
+      "area_building": "Fabrication Shop",
+      "quantity": 1,
+      "capacity": "40 mm dia drilling capacity",
+      "power_requirement_kw": 3,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 60,
+      "unit_cost_inr": 150000,
+      "useful_life_years": 15,
+      "total_cost_inr": 150000,
+      "linked_building_ids": [
+        "BLD-001"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 11,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "WL-01",
+      "equipment_name": "MIG Welding Machine",
+      "category": "Welding",
+      "area_building": "Welding Shop",
+      "quantity": 4,
+      "capacity": "400 A",
+      "power_requirement_kw": 15,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 40,
+      "unit_cost_inr": 150000,
+      "useful_life_years": 8,
+      "total_cost_inr": 600000,
+      "linked_building_ids": [
+        "BLD-001"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 12,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "WL-02",
+      "equipment_name": "TIG Welding Machine",
+      "category": "Welding",
+      "area_building": "Welding Shop",
+      "quantity": 2,
+      "capacity": "300 A",
+      "power_requirement_kw": 10,
+      "air_requirement": "Argon gas line",
+      "water_requirement": "NA",
+      "floor_space_sqft": 40,
+      "unit_cost_inr": 180000,
+      "useful_life_years": 8,
+      "total_cost_inr": 360000,
+      "linked_building_ids": [
+        "BLD-001"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 13,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "WL-03",
+      "equipment_name": "Spot Welding Machine",
+      "category": "Welding",
+      "area_building": "Welding Shop",
+      "quantity": 2,
+      "capacity": "25 kVA",
+      "power_requirement_kw": 25,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 60,
+      "unit_cost_inr": 350000,
+      "useful_life_years": 10,
+      "total_cost_inr": 700000,
+      "linked_building_ids": [
+        "BLD-001"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 14,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "WL-04",
+      "equipment_name": "Stud Welding Machine",
+      "category": "Welding",
+      "area_building": "Welding Shop",
+      "quantity": 1,
+      "capacity": "1500 A",
+      "power_requirement_kw": 8,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 30,
+      "unit_cost_inr": 250000,
+      "useful_life_years": 10,
+      "total_cost_inr": 250000,
+      "linked_building_ids": [
+        "BLD-001"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 15,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "WL-05",
+      "equipment_name": "Welding Positioner",
+      "category": "Welding",
+      "area_building": "Welding Shop",
+      "quantity": 1,
+      "capacity": "500 kg capacity",
+      "power_requirement_kw": 2.2,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 60,
+      "unit_cost_inr": 300000,
+      "useful_life_years": 12,
+      "total_cost_inr": 300000,
+      "linked_building_ids": [
+        "BLD-001"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 16,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "WL-06",
+      "equipment_name": "Welding Rotator",
+      "category": "Welding",
+      "area_building": "Welding Shop",
+      "quantity": 1,
+      "capacity": "5 T capacity",
+      "power_requirement_kw": 3,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 100,
+      "unit_cost_inr": 400000,
+      "useful_life_years": 12,
+      "total_cost_inr": 400000,
+      "linked_building_ids": [
+        "BLD-001"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 17,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "WL-07",
+      "equipment_name": "Welding Fume Extraction Units",
+      "category": "Welding",
+      "area_building": "Welding Shop",
+      "quantity": 2,
+      "capacity": "2000 CMH capacity",
+      "power_requirement_kw": 5.5,
+      "air_requirement": "Exhaust duct network",
+      "water_requirement": "NA",
+      "floor_space_sqft": 80,
+      "unit_cost_inr": 350000,
+      "useful_life_years": 10,
+      "total_cost_inr": 700000,
+      "linked_building_ids": [
+        "BLD-001"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 18,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "BA-01",
+      "equipment_name": "Assembly Fixtures (set)",
+      "category": "Body Assembly",
+      "area_building": "Assembly Shop",
+      "quantity": 1,
+      "capacity": "Custom, bus chassis size",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 500,
+      "unit_cost_inr": 1200000,
+      "useful_life_years": 15,
+      "total_cost_inr": 1200000,
+      "linked_building_ids": [
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 19,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "BA-02",
+      "equipment_name": "Chassis Alignment Jig",
+      "category": "Body Assembly",
+      "area_building": "Assembly Shop",
+      "quantity": 1,
+      "capacity": "Bus chassis, up to 12 m",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 300,
+      "unit_cost_inr": 800000,
+      "useful_life_years": 15,
+      "total_cost_inr": 800000,
+      "linked_building_ids": [
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 20,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "BA-03",
+      "equipment_name": "Roof Assembly Jig",
+      "category": "Body Assembly",
+      "area_building": "Assembly Shop",
+      "quantity": 1,
+      "capacity": "Bus roof, up to 12 m",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 250,
+      "unit_cost_inr": 600000,
+      "useful_life_years": 15,
+      "total_cost_inr": 600000,
+      "linked_building_ids": [
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 21,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "BA-04",
+      "equipment_name": "Side Panel Fixture",
+      "category": "Body Assembly",
+      "area_building": "Assembly Shop",
+      "quantity": 2,
+      "capacity": "Bus side panel, up to 12 m",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 200,
+      "unit_cost_inr": 500000,
+      "useful_life_years": 15,
+      "total_cost_inr": 1000000,
+      "linked_building_ids": [
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 22,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "BA-05",
+      "equipment_name": "Floor Assembly Fixture",
+      "category": "Body Assembly",
+      "area_building": "Assembly Shop",
+      "quantity": 1,
+      "capacity": "Bus floor assembly, up to 12 m",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 200,
+      "unit_cost_inr": 500000,
+      "useful_life_years": 15,
+      "total_cost_inr": 500000,
+      "linked_building_ids": [
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 23,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "BA-06",
+      "equipment_name": "Lifting Gantries",
+      "category": "Body Assembly",
+      "area_building": "Assembly Shop",
+      "quantity": 2,
+      "capacity": "5 T capacity",
+      "power_requirement_kw": 5,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 300,
+      "unit_cost_inr": 900000,
+      "useful_life_years": 20,
+      "total_cost_inr": 1800000,
+      "linked_building_ids": [
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 24,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "PT-01",
+      "equipment_name": "Pretreatment Tank (7-stage)",
+      "category": "Painting",
+      "area_building": "Paint Shop",
+      "quantity": 1,
+      "capacity": "7-8 tank line, bus body size",
+      "power_requirement_kw": 10,
+      "air_requirement": "NA",
+      "water_requirement": "5 KLD",
+      "floor_space_sqft": 1500,
+      "unit_cost_inr": 3500000,
+      "useful_life_years": 15,
+      "total_cost_inr": 3500000,
+      "linked_building_ids": [
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 25,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "PT-02",
+      "equipment_name": "Dip Painting Tank (E-coat)",
+      "category": "Painting",
+      "area_building": "Paint Shop",
+      "quantity": 1,
+      "capacity": "Bus body immersion tank",
+      "power_requirement_kw": 20,
+      "air_requirement": "NA",
+      "water_requirement": "3 KLD",
+      "floor_space_sqft": 1200,
+      "unit_cost_inr": 4500000,
+      "useful_life_years": 15,
+      "total_cost_inr": 4500000,
+      "linked_building_ids": [
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 26,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "PT-03",
+      "equipment_name": "Drying Oven",
+      "category": "Painting",
+      "area_building": "Paint Shop",
+      "quantity": 1,
+      "capacity": "Bus-size chamber, LPG/electric",
+      "power_requirement_kw": 80,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 800,
+      "unit_cost_inr": 3000000,
+      "useful_life_years": 15,
+      "total_cost_inr": 3000000,
+      "linked_building_ids": [
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 27,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "PT-04",
+      "equipment_name": "Paint Booth (bus size, downdraft)",
+      "category": "Painting",
+      "area_building": "Paint Shop",
+      "quantity": 1,
+      "capacity": "Extra-large, 13 m bus chamber",
+      "power_requirement_kw": 30,
+      "air_requirement": "Air handling integrated",
+      "water_requirement": "NA",
+      "floor_space_sqft": 2000,
+      "unit_cost_inr": 3500000,
+      "useful_life_years": 15,
+      "total_cost_inr": 3500000,
+      "linked_building_ids": [
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 28,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "PT-05",
+      "equipment_name": "Baking Oven",
+      "category": "Painting",
+      "area_building": "Paint Shop",
+      "quantity": 1,
+      "capacity": "Bus-size chamber",
+      "power_requirement_kw": 60,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 800,
+      "unit_cost_inr": 2500000,
+      "useful_life_years": 15,
+      "total_cost_inr": 2500000,
+      "linked_building_ids": [
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 29,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "PT-06",
+      "equipment_name": "Air Handling Unit (Paint Shop)",
+      "category": "Painting",
+      "area_building": "Paint Shop",
+      "quantity": 1,
+      "capacity": "20,000 CMH",
+      "power_requirement_kw": 15,
+      "air_requirement": "20,000 CMH",
+      "water_requirement": "NA",
+      "floor_space_sqft": 200,
+      "unit_cost_inr": 1200000,
+      "useful_life_years": 15,
+      "total_cost_inr": 1200000,
+      "linked_building_ids": [
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 30,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "PT-07",
+      "equipment_name": "Paint Mixing Room Equipment",
+      "category": "Painting",
+      "area_building": "Paint Shop",
+      "quantity": 1,
+      "capacity": "Batch mixing, explosion-proof",
+      "power_requirement_kw": 5,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 300,
+      "unit_cost_inr": 600000,
+      "useful_life_years": 10,
+      "total_cost_inr": 600000,
+      "linked_building_ids": [
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 31,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "MH-01",
+      "equipment_name": "EOT Crane",
+      "category": "Material Handling",
+      "area_building": "Fabrication & Assembly Shop",
+      "quantity": 2,
+      "capacity": "10 T capacity, 20 m span",
+      "power_requirement_kw": 15,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": "NA",
+      "unit_cost_inr": 1800000,
+      "useful_life_years": 20,
+      "total_cost_inr": 3600000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 32,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "MH-02",
+      "equipment_name": "Jib Crane",
+      "category": "Material Handling",
+      "area_building": "Welding Shop",
+      "quantity": 3,
+      "capacity": "2 T capacity",
+      "power_requirement_kw": 3,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 50,
+      "unit_cost_inr": 250000,
+      "useful_life_years": 20,
+      "total_cost_inr": 750000,
+      "linked_building_ids": [
+        "BLD-001"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 33,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "MH-03",
+      "equipment_name": "Forklift",
+      "category": "Material Handling",
+      "area_building": "Plant-wide (Yard)",
+      "quantity": 2,
+      "capacity": "3 T capacity, electric/diesel",
+      "power_requirement_kw": 15,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": "NA",
+      "unit_cost_inr": 1200000,
+      "useful_life_years": 10,
+      "total_cost_inr": 2400000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 34,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "MH-04",
+      "equipment_name": "Electric Pallet Truck",
+      "category": "Material Handling",
+      "area_building": "Plant-wide",
+      "quantity": 3,
+      "capacity": "2 T capacity",
+      "power_requirement_kw": 2,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": "NA",
+      "unit_cost_inr": 250000,
+      "useful_life_years": 8,
+      "total_cost_inr": 750000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 35,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "MH-05",
+      "equipment_name": "Hydraulic Trolley",
+      "category": "Material Handling",
+      "area_building": "Plant-wide",
+      "quantity": 4,
+      "capacity": "2 T capacity, manual",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": "NA",
+      "unit_cost_inr": 60000,
+      "useful_life_years": 10,
+      "total_cost_inr": 240000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 36,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "MH-06",
+      "equipment_name": "Roller Conveyor",
+      "category": "Material Handling",
+      "area_building": "Assembly Shop",
+      "quantity": 3,
+      "capacity": "500 kg/m, 10 m module",
+      "power_requirement_kw": 2,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 300,
+      "unit_cost_inr": 400000,
+      "useful_life_years": 15,
+      "total_cost_inr": 1200000,
+      "linked_building_ids": [
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 37,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "FA-01",
+      "equipment_name": "Pneumatic Tool System",
+      "category": "Final Assembly",
+      "area_building": "Final Assembly Shop",
+      "quantity": 1,
+      "capacity": "Compressor-fed tool set",
+      "power_requirement_kw": "NA",
+      "air_requirement": "200 CFM",
+      "water_requirement": "NA",
+      "floor_space_sqft": 100,
+      "unit_cost_inr": 600000,
+      "useful_life_years": 10,
+      "total_cost_inr": 600000,
+      "linked_building_ids": [
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 38,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "FA-02",
+      "equipment_name": "Torque Wrenches (calibrated set)",
+      "category": "Final Assembly",
+      "area_building": "Final Assembly Shop",
+      "quantity": 1,
+      "capacity": "Calibrated set, 10-500 Nm",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 20,
+      "unit_cost_inr": 150000,
+      "useful_life_years": 8,
+      "total_cost_inr": 150000,
+      "linked_building_ids": [
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 39,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "FA-03",
+      "equipment_name": "Glass Installation Equipment",
+      "category": "Final Assembly",
+      "area_building": "Final Assembly Shop",
+      "quantity": 1,
+      "capacity": "Vacuum lifter, bus glass size",
+      "power_requirement_kw": 2,
+      "air_requirement": "100 CFM",
+      "water_requirement": "NA",
+      "floor_space_sqft": 60,
+      "unit_cost_inr": 300000,
+      "useful_life_years": 10,
+      "total_cost_inr": 300000,
+      "linked_building_ids": [
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 40,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "FA-04",
+      "equipment_name": "Riveting Machines",
+      "category": "Final Assembly",
+      "area_building": "Final Assembly Shop",
+      "quantity": 2,
+      "capacity": "Pneumatic/hydraulic riveting",
+      "power_requirement_kw": 3,
+      "air_requirement": "100 CFM",
+      "water_requirement": "NA",
+      "floor_space_sqft": 50,
+      "unit_cost_inr": 250000,
+      "useful_life_years": 10,
+      "total_cost_inr": 500000,
+      "linked_building_ids": [
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 41,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "FA-05",
+      "equipment_name": "Sealant Dispensing Equipment",
+      "category": "Final Assembly",
+      "area_building": "Final Assembly Shop",
+      "quantity": 1,
+      "capacity": "Cartridge/bulk dispensing",
+      "power_requirement_kw": 2,
+      "air_requirement": "80 CFM",
+      "water_requirement": "NA",
+      "floor_space_sqft": 60,
+      "unit_cost_inr": 350000,
+      "useful_life_years": 8,
+      "total_cost_inr": 350000,
+      "linked_building_ids": [
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 42,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "IN-01",
+      "equipment_name": "Wheel Alignment Equipment",
+      "category": "Inspection",
+      "area_building": "Inspection Bay",
+      "quantity": 1,
+      "capacity": "Bus axle range, CCD/3D",
+      "power_requirement_kw": 3,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 200,
+      "unit_cost_inr": 800000,
+      "useful_life_years": 10,
+      "total_cost_inr": 800000,
+      "linked_building_ids": [
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 43,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "IN-02",
+      "equipment_name": "Headlight Tester",
+      "category": "Inspection",
+      "area_building": "Inspection Bay",
+      "quantity": 1,
+      "capacity": "Standard headlight beam tester",
+      "power_requirement_kw": 1,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 30,
+      "unit_cost_inr": 80000,
+      "useful_life_years": 10,
+      "total_cost_inr": 80000,
+      "linked_building_ids": [
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 44,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "IN-03",
+      "equipment_name": "Air Leakage Test Equipment",
+      "category": "Inspection",
+      "area_building": "Inspection Bay",
+      "quantity": 1,
+      "capacity": "Brake/air system leak test",
+      "power_requirement_kw": "NA",
+      "air_requirement": "100 CFM",
+      "water_requirement": "NA",
+      "floor_space_sqft": 100,
+      "unit_cost_inr": 300000,
+      "useful_life_years": 10,
+      "total_cost_inr": 300000,
+      "linked_building_ids": [
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 45,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "IN-04",
+      "equipment_name": "Measuring Instruments (set)",
+      "category": "Inspection",
+      "area_building": "Inspection Bay",
+      "quantity": 1,
+      "capacity": "Calipers, gauges, laser measure",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 50,
+      "unit_cost_inr": 500000,
+      "useful_life_years": 8,
+      "total_cost_inr": 500000,
+      "linked_building_ids": [
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 46,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "IN-05",
+      "equipment_name": "CMM (optional)",
+      "category": "Inspection",
+      "area_building": "Inspection Bay",
+      "quantity": 1,
+      "capacity": "Coordinate Measuring Machine, 3-4 m bed",
+      "power_requirement_kw": 5,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 200,
+      "unit_cost_inr": 3500000,
+      "useful_life_years": 15,
+      "total_cost_inr": 3500000,
+      "linked_building_ids": [
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 47,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-EL-01",
+      "equipment_name": "HT Yard",
+      "category": "Utility - Electrical",
+      "area_building": "Substation/Utility Yard",
+      "quantity": 1,
+      "capacity": "11 kV incoming yard",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 2000,
+      "unit_cost_inr": 5000000,
+      "useful_life_years": 25,
+      "total_cost_inr": 5000000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 48,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-EL-02",
+      "equipment_name": "Transformer",
+      "category": "Utility - Electrical",
+      "area_building": "Substation",
+      "quantity": 1,
+      "capacity": "1000 kVA",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 300,
+      "unit_cost_inr": 2500000,
+      "useful_life_years": 25,
+      "total_cost_inr": 2500000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 49,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-EL-03",
+      "equipment_name": "DG Set",
+      "category": "Utility - Electrical",
+      "area_building": "DG Yard",
+      "quantity": 1,
+      "capacity": "500 kVA",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 300,
+      "unit_cost_inr": 3500000,
+      "useful_life_years": 20,
+      "total_cost_inr": 3500000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 50,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-EL-04",
+      "equipment_name": "LT Panel",
+      "category": "Utility - Electrical",
+      "area_building": "Substation",
+      "quantity": 1,
+      "capacity": "1000 A",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 100,
+      "unit_cost_inr": 1200000,
+      "useful_life_years": 20,
+      "total_cost_inr": 1200000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 51,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-EL-05",
+      "equipment_name": "PCC Panel",
+      "category": "Utility - Electrical",
+      "area_building": "Substation",
+      "quantity": 1,
+      "capacity": "800 A",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 80,
+      "unit_cost_inr": 800000,
+      "useful_life_years": 20,
+      "total_cost_inr": 800000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 52,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-EL-06",
+      "equipment_name": "MCC Panel",
+      "category": "Utility - Electrical",
+      "area_building": "Substation",
+      "quantity": 1,
+      "capacity": "800 A",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 100,
+      "unit_cost_inr": 1500000,
+      "useful_life_years": 20,
+      "total_cost_inr": 1500000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 53,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-EL-07",
+      "equipment_name": "APFC Panel",
+      "category": "Utility - Electrical",
+      "area_building": "Substation",
+      "quantity": 1,
+      "capacity": "300 kVAR",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 60,
+      "unit_cost_inr": 600000,
+      "useful_life_years": 15,
+      "total_cost_inr": 600000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 54,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-EL-08",
+      "equipment_name": "Bus Duct",
+      "category": "Utility - Electrical",
+      "area_building": "Substation to LT Panel",
+      "quantity": 1,
+      "capacity": "1000 A, 50 m run",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": "NA",
+      "unit_cost_inr": 1200000,
+      "useful_life_years": 25,
+      "total_cost_inr": 1200000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 55,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-EL-09",
+      "equipment_name": "Cable Trays",
+      "category": "Utility - Electrical",
+      "area_building": "Plant-wide",
+      "quantity": 1,
+      "capacity": "Plant-wide network",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": "NA",
+      "unit_cost_inr": 800000,
+      "useful_life_years": 25,
+      "total_cost_inr": 800000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 56,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-EL-10",
+      "equipment_name": "Earthing System",
+      "category": "Utility - Electrical",
+      "area_building": "Plant-wide",
+      "quantity": 1,
+      "capacity": "Plant-wide grid",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": "NA",
+      "unit_cost_inr": 500000,
+      "useful_life_years": 25,
+      "total_cost_inr": 500000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 57,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-EL-11",
+      "equipment_name": "Lightning Protection",
+      "category": "Utility - Electrical",
+      "area_building": "Plant-wide (Roof)",
+      "quantity": 1,
+      "capacity": "Plant-wide",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": "NA",
+      "unit_cost_inr": 400000,
+      "useful_life_years": 25,
+      "total_cost_inr": 400000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 58,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-CA-01",
+      "equipment_name": "Air Compressor",
+      "category": "Utility - Compressed Air",
+      "area_building": "Compressor Room",
+      "quantity": 2,
+      "capacity": "500 CFM, 100 HP",
+      "power_requirement_kw": 75,
+      "air_requirement": "500 CFM (output)",
+      "water_requirement": "NA",
+      "floor_space_sqft": 150,
+      "unit_cost_inr": 1800000,
+      "useful_life_years": 15,
+      "total_cost_inr": 3600000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 59,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-CA-02",
+      "equipment_name": "Air Dryer",
+      "category": "Utility - Compressed Air",
+      "area_building": "Compressor Room",
+      "quantity": 1,
+      "capacity": "500 CFM",
+      "power_requirement_kw": 5,
+      "air_requirement": "500 CFM",
+      "water_requirement": "NA",
+      "floor_space_sqft": 60,
+      "unit_cost_inr": 400000,
+      "useful_life_years": 12,
+      "total_cost_inr": 400000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 60,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-CA-03",
+      "equipment_name": "Air Receiver",
+      "category": "Utility - Compressed Air",
+      "area_building": "Compressor Room",
+      "quantity": 1,
+      "capacity": "3000 L",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 50,
+      "unit_cost_inr": 250000,
+      "useful_life_years": 20,
+      "total_cost_inr": 250000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 61,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-CA-04",
+      "equipment_name": "Air Distribution Network",
+      "category": "Utility - Compressed Air",
+      "area_building": "Plant-wide",
+      "quantity": 1,
+      "capacity": "Plant-wide piping",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": "NA",
+      "unit_cost_inr": 1200000,
+      "useful_life_years": 20,
+      "total_cost_inr": 1200000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 62,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-WT-01",
+      "equipment_name": "Underground Water Tank",
+      "category": "Utility - Water",
+      "area_building": "Utility Yard",
+      "quantity": 1,
+      "capacity": "200 KL",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "200 KL storage",
+      "floor_space_sqft": 1500,
+      "unit_cost_inr": 1500000,
+      "useful_life_years": 30,
+      "total_cost_inr": 1500000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 63,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-WT-02",
+      "equipment_name": "Overhead Tank",
+      "category": "Utility - Water",
+      "area_building": "Utility Yard",
+      "quantity": 1,
+      "capacity": "50 KL",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "50 KL storage",
+      "floor_space_sqft": 200,
+      "unit_cost_inr": 800000,
+      "useful_life_years": 25,
+      "total_cost_inr": 800000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 64,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-WT-03",
+      "equipment_name": "Pumps (transfer/booster set)",
+      "category": "Utility - Water",
+      "area_building": "Pump House",
+      "quantity": 3,
+      "capacity": "Transfer/booster duty",
+      "power_requirement_kw": 15,
+      "air_requirement": "NA",
+      "water_requirement": "10,000 LPH",
+      "floor_space_sqft": 100,
+      "unit_cost_inr": 600000,
+      "useful_life_years": 12,
+      "total_cost_inr": 1800000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 65,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-WT-04",
+      "equipment_name": "Hydropneumatic System",
+      "category": "Utility - Water",
+      "area_building": "Pump House",
+      "quantity": 1,
+      "capacity": "5000 LPH",
+      "power_requirement_kw": 10,
+      "air_requirement": "NA",
+      "water_requirement": "5000 LPH",
+      "floor_space_sqft": 100,
+      "unit_cost_inr": 700000,
+      "useful_life_years": 12,
+      "total_cost_inr": 700000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 66,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-FF-01",
+      "equipment_name": "Fire Water Tank",
+      "category": "Utility - Fire Fighting",
+      "area_building": "Utility Yard",
+      "quantity": 1,
+      "capacity": "150 KL (NBC compliant)",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "150 KL storage",
+      "floor_space_sqft": 1200,
+      "unit_cost_inr": 1200000,
+      "useful_life_years": 30,
+      "total_cost_inr": 1200000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 67,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-FF-02",
+      "equipment_name": "Fire Pump (Electric)",
+      "category": "Utility - Fire Fighting",
+      "area_building": "Pump House",
+      "quantity": 1,
+      "capacity": "2280 LPM",
+      "power_requirement_kw": 45,
+      "air_requirement": "NA",
+      "water_requirement": "2280 LPM",
+      "floor_space_sqft": 100,
+      "unit_cost_inr": 900000,
+      "useful_life_years": 15,
+      "total_cost_inr": 900000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 68,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-FF-03",
+      "equipment_name": "Jockey Pump",
+      "category": "Utility - Fire Fighting",
+      "area_building": "Pump House",
+      "quantity": 1,
+      "capacity": "180 LPM",
+      "power_requirement_kw": 5.5,
+      "air_requirement": "NA",
+      "water_requirement": "180 LPM",
+      "floor_space_sqft": 30,
+      "unit_cost_inr": 150000,
+      "useful_life_years": 15,
+      "total_cost_inr": 150000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 69,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-FF-04",
+      "equipment_name": "Diesel Fire Pump",
+      "category": "Utility - Fire Fighting",
+      "area_building": "Pump House",
+      "quantity": 1,
+      "capacity": "2280 LPM (standby)",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "2280 LPM",
+      "floor_space_sqft": 100,
+      "unit_cost_inr": 1200000,
+      "useful_life_years": 15,
+      "total_cost_inr": 1200000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 70,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-FF-05",
+      "equipment_name": "Hydrant Network",
+      "category": "Utility - Fire Fighting",
+      "area_building": "Plant-wide",
+      "quantity": 1,
+      "capacity": "Plant-wide ring main",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": "NA",
+      "unit_cost_inr": 2000000,
+      "useful_life_years": 25,
+      "total_cost_inr": 2000000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 71,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-FF-06",
+      "equipment_name": "Sprinkler Network",
+      "category": "Utility - Fire Fighting",
+      "area_building": "Paint Shop/Warehouse",
+      "quantity": 1,
+      "capacity": "Paint shop & stores coverage",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": "NA",
+      "unit_cost_inr": 1500000,
+      "useful_life_years": 25,
+      "total_cost_inr": 1500000,
+      "linked_building_ids": [
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 72,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-FF-07",
+      "equipment_name": "Hose Reels",
+      "category": "Utility - Fire Fighting",
+      "area_building": "Plant-wide",
+      "quantity": 10,
+      "capacity": "Wall-mounted, 30 m hose",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": "NA",
+      "unit_cost_inr": 15000,
+      "useful_life_years": 15,
+      "total_cost_inr": 150000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 73,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-FF-08",
+      "equipment_name": "Fire Extinguishers",
+      "category": "Utility - Fire Fighting",
+      "area_building": "Plant-wide",
+      "quantity": 30,
+      "capacity": "ABC/CO2, 6-9 kg",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": "NA",
+      "unit_cost_inr": 4000,
+      "useful_life_years": 5,
+      "total_cost_inr": 120000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 74,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-HV-01",
+      "equipment_name": "Air Handling Units",
+      "category": "Utility - HVAC",
+      "area_building": "Plant-wide",
+      "quantity": 2,
+      "capacity": "15,000 CMH",
+      "power_requirement_kw": 11,
+      "air_requirement": "15,000 CMH",
+      "water_requirement": "NA",
+      "floor_space_sqft": 150,
+      "unit_cost_inr": 900000,
+      "useful_life_years": 15,
+      "total_cost_inr": 1800000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 75,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-HV-02",
+      "equipment_name": "Exhaust Fans",
+      "category": "Utility - HVAC",
+      "area_building": "Plant-wide",
+      "quantity": 10,
+      "capacity": "5000 CMH",
+      "power_requirement_kw": 2.2,
+      "air_requirement": "5000 CMH",
+      "water_requirement": "NA",
+      "floor_space_sqft": "NA",
+      "unit_cost_inr": 40000,
+      "useful_life_years": 10,
+      "total_cost_inr": 400000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 76,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-HV-03",
+      "equipment_name": "Roof Ventilators",
+      "category": "Utility - HVAC",
+      "area_building": "Plant-wide (Roof)",
+      "quantity": 20,
+      "capacity": "Turbo vent, natural draft",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": "NA",
+      "unit_cost_inr": 8000,
+      "useful_life_years": 15,
+      "total_cost_inr": 160000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 77,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-HV-04",
+      "equipment_name": "Industrial Ventilation System",
+      "category": "Utility - HVAC",
+      "area_building": "Plant-wide",
+      "quantity": 1,
+      "capacity": "Plant-wide fresh air system",
+      "power_requirement_kw": 15,
+      "air_requirement": "Plant-wide",
+      "water_requirement": "NA",
+      "floor_space_sqft": "NA",
+      "unit_cost_inr": 1500000,
+      "useful_life_years": 15,
+      "total_cost_inr": 1500000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 78,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-PS-01",
+      "equipment_name": "Paint Sludge System",
+      "category": "Utility - Paint Shop",
+      "area_building": "Paint Shop",
+      "quantity": 1,
+      "capacity": "Sludge separation unit",
+      "power_requirement_kw": 5,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 100,
+      "unit_cost_inr": 800000,
+      "useful_life_years": 12,
+      "total_cost_inr": 800000,
+      "linked_building_ids": [
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 79,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-PS-02",
+      "equipment_name": "VOC Treatment (RTO/Carbon)",
+      "category": "Utility - Paint Shop",
+      "area_building": "Paint Shop",
+      "quantity": 1,
+      "capacity": "20,000 CMH capacity",
+      "power_requirement_kw": 20,
+      "air_requirement": "20,000 CMH",
+      "water_requirement": "NA",
+      "floor_space_sqft": 300,
+      "unit_cost_inr": 4500000,
+      "useful_life_years": 15,
+      "total_cost_inr": 4500000,
+      "linked_building_ids": [
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 80,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-PS-03",
+      "equipment_name": "Dust Collector Filters",
+      "category": "Utility - Paint Shop",
+      "area_building": "Fabrication/Paint Shop",
+      "quantity": 1,
+      "capacity": "Bag filter unit",
+      "power_requirement_kw": 7.5,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 100,
+      "unit_cost_inr": 600000,
+      "useful_life_years": 10,
+      "total_cost_inr": 600000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 81,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-ES-01",
+      "equipment_name": "ETP",
+      "category": "Utility - ETP/STP",
+      "area_building": "Utility Yard",
+      "quantity": 1,
+      "capacity": "50 KLD",
+      "power_requirement_kw": 10,
+      "air_requirement": "NA",
+      "water_requirement": "50 KLD",
+      "floor_space_sqft": 1000,
+      "unit_cost_inr": 3500000,
+      "useful_life_years": 20,
+      "total_cost_inr": 3500000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 82,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-ES-02",
+      "equipment_name": "STP",
+      "category": "Utility - ETP/STP",
+      "area_building": "Utility Yard",
+      "quantity": 1,
+      "capacity": "25 KLD",
+      "power_requirement_kw": 7.5,
+      "air_requirement": "NA",
+      "water_requirement": "25 KLD",
+      "floor_space_sqft": 600,
+      "unit_cost_inr": 1800000,
+      "useful_life_years": 20,
+      "total_cost_inr": 1800000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 83,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-ES-03",
+      "equipment_name": "Oil Separator",
+      "category": "Utility - ETP/STP",
+      "area_building": "Utility Yard",
+      "quantity": 1,
+      "capacity": "10 KLD",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "10 KLD",
+      "floor_space_sqft": 100,
+      "unit_cost_inr": 300000,
+      "useful_life_years": 15,
+      "total_cost_inr": 300000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 84,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-ES-04",
+      "equipment_name": "Chemical Dosing System",
+      "category": "Utility - ETP/STP",
+      "area_building": "Utility Yard",
+      "quantity": 1,
+      "capacity": "Dosing unit",
+      "power_requirement_kw": 2,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 60,
+      "unit_cost_inr": 250000,
+      "useful_life_years": 10,
+      "total_cost_inr": 250000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 85,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-GS-01",
+      "equipment_name": "CO2 Manifold",
+      "category": "Utility - Gas System",
+      "area_building": "Gas Yard",
+      "quantity": 1,
+      "capacity": "20-cylinder bank",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 100,
+      "unit_cost_inr": 350000,
+      "useful_life_years": 15,
+      "total_cost_inr": 350000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 86,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-GS-02",
+      "equipment_name": "Argon Manifold",
+      "category": "Utility - Gas System",
+      "area_building": "Gas Yard",
+      "quantity": 1,
+      "capacity": "20-cylinder bank",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 100,
+      "unit_cost_inr": 350000,
+      "useful_life_years": 15,
+      "total_cost_inr": 350000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 87,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-GS-03",
+      "equipment_name": "Oxygen Manifold",
+      "category": "Utility - Gas System",
+      "area_building": "Gas Yard",
+      "quantity": 1,
+      "capacity": "20-cylinder bank",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 100,
+      "unit_cost_inr": 350000,
+      "useful_life_years": 15,
+      "total_cost_inr": 350000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 88,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-GS-04",
+      "equipment_name": "Acetylene Manifold",
+      "category": "Utility - Gas System",
+      "area_building": "Gas Yard",
+      "quantity": 1,
+      "capacity": "10-cylinder bank",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 80,
+      "unit_cost_inr": 250000,
+      "useful_life_years": 15,
+      "total_cost_inr": 250000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 89,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-IT-01",
+      "equipment_name": "Server",
+      "category": "Utility - IT Infrastructure",
+      "area_building": "Server Room",
+      "quantity": 1,
+      "capacity": "Rack server",
+      "power_requirement_kw": 2,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 20,
+      "unit_cost_inr": 500000,
+      "useful_life_years": 6,
+      "total_cost_inr": 500000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 90,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-IT-02",
+      "equipment_name": "UPS",
+      "category": "Utility - IT Infrastructure",
+      "area_building": "Server Room",
+      "quantity": 1,
+      "capacity": "20 kVA",
+      "power_requirement_kw": "NA",
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 30,
+      "unit_cost_inr": 400000,
+      "useful_life_years": 8,
+      "total_cost_inr": 400000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 91,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-IT-03",
+      "equipment_name": "CCTV",
+      "category": "Utility - IT Infrastructure",
+      "area_building": "Plant-wide",
+      "quantity": 1,
+      "capacity": "~40 camera system",
+      "power_requirement_kw": 1,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": "NA",
+      "unit_cost_inr": 800000,
+      "useful_life_years": 8,
+      "total_cost_inr": 800000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 92,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-IT-04",
+      "equipment_name": "Access Control",
+      "category": "Utility - IT Infrastructure",
+      "area_building": "Plant entry points",
+      "quantity": 1,
+      "capacity": "Plant-wide biometric/RFID",
+      "power_requirement_kw": 0.5,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": "NA",
+      "unit_cost_inr": 400000,
+      "useful_life_years": 8,
+      "total_cost_inr": 400000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 93,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-IT-05",
+      "equipment_name": "Wi-Fi",
+      "category": "Utility - IT Infrastructure",
+      "area_building": "Plant-wide",
+      "quantity": 1,
+      "capacity": "Plant-wide network",
+      "power_requirement_kw": 0.5,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": "NA",
+      "unit_cost_inr": 300000,
+      "useful_life_years": 6,
+      "total_cost_inr": 300000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 94,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-IT-06",
+      "equipment_name": "PA System",
+      "category": "Utility - IT Infrastructure",
+      "area_building": "Plant-wide",
+      "quantity": 1,
+      "capacity": "Plant-wide announcement system",
+      "power_requirement_kw": 1,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": "NA",
+      "unit_cost_inr": 250000,
+      "useful_life_years": 10,
+      "total_cost_inr": 250000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 95,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    },
+    {
+      "equipment_id": "UT-IT-07",
+      "equipment_name": "Network Rack",
+      "category": "Utility - IT Infrastructure",
+      "area_building": "Server Room",
+      "quantity": 1,
+      "capacity": "42U rack",
+      "power_requirement_kw": 0.5,
+      "air_requirement": "NA",
+      "water_requirement": "NA",
+      "floor_space_sqft": 20,
+      "unit_cost_inr": 150000,
+      "useful_life_years": 10,
+      "total_cost_inr": 150000,
+      "linked_building_ids": [
+        "BLD-001",
+        "BLD-002"
+      ],
+      "linked_building_names": [
+        "Phase-1 Front Shed (B)",
+        "Rear Shed (C)"
+      ],
+      "source_workbook": "MER-001.xlsx",
+      "source_sheet": "Equipment Master",
+      "source_row": 96,
+      "source_register_id": "MER-001",
+      "validation": {
+        "equipment_id_exists": true,
+        "equipment_name_exists": true,
+        "category_exists": true,
+        "area_building_exists": true,
+        "quantity_exists": true,
+        "unit_cost_exists": true,
+        "link_valid": true
+      }
+    }
+  ],
+  "workbook_row_count": 96,
+  "equipment_record_count": 95,
+  "summary_row": {
+    "row_type": "summary",
+    "label": "GRAND TOTAL",
+    "values": {
+      "equipment_id": null,
+      "equipment_name": "GRAND TOTAL",
+      "category": null,
+      "area_building": null,
+      "quantity": null,
+      "capacity": null,
+      "power_requirement_kw": null,
+      "air_requirement": null,
+      "water_requirement": null,
+      "floor_space_sqft": null,
+      "unit_cost_inr": null,
+      "useful_life_years": null
+    },
+    "source_sheet": "Equipment Master",
+    "source_row": 97
+  }
+}

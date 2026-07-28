@@ -1,0 +1,32 @@
+[
+    {
+        "logistics_id": "L001",
+        "flow": "Raw Material Inward",
+        "source": "Main Gate",
+        "destination": "Raw Material Store"
+    },
+    {
+        "logistics_id": "L002",
+        "flow": "Material to Fabrication",
+        "source": "Raw Material Store",
+        "destination": "Fabrication Shop"
+    },
+    {
+        "logistics_id": "L003",
+        "flow": "Fabrication to Assembly",
+        "source": "Fabrication Shop",
+        "destination": "Body Assembly Shop"
+    },
+    {
+        "logistics_id": "L004",
+        "flow": "Assembly to CED Painting",
+        "source": "Body Assembly Shop",
+        "destination": "CED Dip Paint Shop"
+    },
+    {
+        "logistics_id": "L005",
+        "flow": "Finished Bus Dispatch",
+        "source": "CED Dip Paint Shop",
+        "destination": "Dispatch Yard"
+    }
+]

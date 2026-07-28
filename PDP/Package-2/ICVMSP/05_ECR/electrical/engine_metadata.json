@@ -1,0 +1,25 @@
+{
+  "engine_id": "ELE-001",
+  "engine_name": "Electrical Load Engine",
+  "version": "Rev-00",
+  "architecture_version": "1.3.0",
+  "execution_status": "PASS",
+  "execution_timestamp": "2026-07-20T14:31:46.793305+05:30",
+  "input_files": [
+    "04_PMDB/site_master.json",
+    "04_PMDB/equipment_master.json",
+    "08_Exports/Digital_Factory_Model.json"
+  ],
+  "output_files": [
+    "05_ECR/electrical/electrical_summary.json",
+    "05_ECR/electrical/electrical_calculations.json",
+    "07_Deliverables/Electrical_Load_Report.md",
+    "07_Deliverables/Building_Load_Summary.md",
+    "07_Deliverables/Transformer_Recommendation.md",
+    "07_Deliverables/DG_Recommendation.md",
+    "07_Deliverables/Electrical_Calculation_Report.md",
+    "07_Deliverables/Electrical_Validation_Report.md",
+    "05_ECR/electrical/engine_metadata.json"
+  ],
+  "validation_status": "PASS"
+}

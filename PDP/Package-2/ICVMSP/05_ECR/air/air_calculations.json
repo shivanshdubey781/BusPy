@@ -1,0 +1,2789 @@
+{
+  "engine_id": "AIR-001",
+  "title": "Compressed Air Load Engine",
+  "revision": "Rev-00",
+  "architecture_version": "1.3.0",
+  "architecture_status": "FROZEN",
+  "processing_timestamp": "2026-07-20T14:31:46.664155+05:30",
+  "diversity_factor": 0.85,
+  "source_repositories": {
+    "site_master": "PDP/Package-2/ICVMSP/04_PMDB/site_master.json",
+    "equipment_master": "PDP/Package-2/ICVMSP/04_PMDB/equipment_master.json",
+    "digital_factory_model": "PDP/Package-2/ICVMSP/08_Exports/Digital_Factory_Model.json"
+  },
+  "validation": {
+    "equipment_count_expected": 95,
+    "equipment_count_processed": 95,
+    "air_equipment_processed": 13,
+    "air_equipment_missing_requirement": 82,
+    "air_requirement_textual": 4,
+    "air_requirement_blank": 78,
+    "duplicate_equipment_ids": 0,
+    "missing_building_mapping": 0,
+    "negative_values": 0,
+    "zero_values": 0,
+    "calculation_errors": 0,
+    "validation_status": "PASS",
+    "notes": [
+      "Numeric air requirements were converted to CFM where the source used CMH.",
+      "Text-only air requirements were retained as NULL and reported separately.",
+      "Blank or NA air requirements were retained as NULL and reported separately.",
+      "Shared air loads were split equally across linked buildings for building-level summaries.",
+      "No air values were estimated or manually edited."
+    ]
+  },
+  "summary": {
+    "engine_id": "AIR-001",
+    "title": "Compressed Air Load Engine Summary",
+    "revision": "Rev-00",
+    "architecture_version": "1.3.0",
+    "architecture_status": "FROZEN",
+    "processing_timestamp": "2026-07-20T14:31:46.664155+05:30",
+    "diversity_factor": 0.85,
+    "source_baselines": {
+      "site_master_register": "SMR-001",
+      "equipment_master_register": "MER-001",
+      "digital_factory_model": "MSL-001",
+      "factory_intelligence_architecture": "1.3.0"
+    },
+    "validation_status": "PASS",
+    "validation": {
+      "equipment_count_expected": 95,
+      "equipment_count_processed": 95,
+      "air_equipment_processed": 13,
+      "air_equipment_missing_requirement": 82,
+      "air_requirement_textual": 4,
+      "air_requirement_blank": 78,
+      "duplicate_equipment_ids": 0,
+      "missing_building_mapping": 0,
+      "negative_values": 0,
+      "zero_values": 0,
+      "calculation_errors": 0,
+      "validation_status": "PASS",
+      "notes": [
+        "Numeric air requirements were converted to CFM where the source used CMH.",
+        "Text-only air requirements were retained as NULL and reported separately.",
+        "Blank or NA air requirements were retained as NULL and reported separately.",
+        "Shared air loads were split equally across linked buildings for building-level summaries.",
+        "No air values were estimated or manually edited."
+      ]
+    },
+    "plant_summary": {
+      "total_equipment": 95,
+      "air_equipment_count": 13,
+      "air_equipment_with_null_requirement": 82,
+      "textual_requirement_count": 4,
+      "shared_equipment": 4,
+      "connected_load_cfm": 74509.33,
+      "demand_load_cfm": 63332.93,
+      "required_compressor_capacity_cfm": 63332.93,
+      "recommended_standard_compressor_cfm": 75000,
+      "largest_consumer_building_id": "BLD-002",
+      "largest_consumer_building_name": "Rear Shed (C)",
+      "largest_consumer_connected_load_cfm": 48516.22,
+      "largest_consumer_demand_load_cfm": 41238.79
+    },
+    "building_summary": [
+      {
+        "building_id": "BLD-001",
+        "building_name": "Phase-1 Front Shed (B)",
+        "equipment_count": 68,
+        "connected_load_cfm": 25993.11,
+        "demand_load_cfm": 22094.14,
+        "compressor_allocation": "Future",
+        "remarks": "Shared equipment allocated equally across linked buildings."
+      },
+      {
+        "building_id": "BLD-002",
+        "building_name": "Rear Shed (C)",
+        "equipment_count": 77,
+        "connected_load_cfm": 48516.22,
+        "demand_load_cfm": 41238.79,
+        "compressor_allocation": "Future",
+        "remarks": "Shared equipment allocated equally across linked buildings."
+      }
+    ],
+    "department_summary": [
+      {
+        "department_name": "Utility - HVAC",
+        "equipment_count": 4,
+        "connected_load_cfm": 47086.22,
+        "demand_load_cfm": 40023.29
+      },
+      {
+        "department_name": "Painting",
+        "equipment_count": 7,
+        "connected_load_cfm": 11771.56,
+        "demand_load_cfm": 10005.82
+      },
+      {
+        "department_name": "Utility - Paint Shop",
+        "equipment_count": 3,
+        "connected_load_cfm": 11771.56,
+        "demand_load_cfm": 10005.82
+      },
+      {
+        "department_name": "Structural Fabrication",
+        "equipment_count": 10,
+        "connected_load_cfm": 1700.0,
+        "demand_load_cfm": 1445.0
+      },
+      {
+        "department_name": "Utility - Compressed Air",
+        "equipment_count": 4,
+        "connected_load_cfm": 1500.0,
+        "demand_load_cfm": 1275.0
+      },
+      {
+        "department_name": "Final Assembly",
+        "equipment_count": 5,
+        "connected_load_cfm": 580.0,
+        "demand_load_cfm": 493.0
+      },
+      {
+        "department_name": "Inspection",
+        "equipment_count": 5,
+        "connected_load_cfm": 100.0,
+        "demand_load_cfm": 85.0
+      },
+      {
+        "department_name": "Body Assembly",
+        "equipment_count": 6,
+        "connected_load_cfm": 0.0,
+        "demand_load_cfm": 0.0
+      },
+      {
+        "department_name": "Material Handling",
+        "equipment_count": 6,
+        "connected_load_cfm": 0.0,
+        "demand_load_cfm": 0.0
+      },
+      {
+        "department_name": "Utility - ETP/STP",
+        "equipment_count": 4,
+        "connected_load_cfm": 0.0,
+        "demand_load_cfm": 0.0
+      },
+      {
+        "department_name": "Utility - Electrical",
+        "equipment_count": 11,
+        "connected_load_cfm": 0.0,
+        "demand_load_cfm": 0.0
+      },
+      {
+        "department_name": "Utility - Fire Fighting",
+        "equipment_count": 8,
+        "connected_load_cfm": 0.0,
+        "demand_load_cfm": 0.0
+      },
+      {
+        "department_name": "Utility - Gas System",
+        "equipment_count": 4,
+        "connected_load_cfm": 0.0,
+        "demand_load_cfm": 0.0
+      },
+      {
+        "department_name": "Utility - IT Infrastructure",
+        "equipment_count": 7,
+        "connected_load_cfm": 0.0,
+        "demand_load_cfm": 0.0
+      },
+      {
+        "department_name": "Utility - Water",
+        "equipment_count": 4,
+        "connected_load_cfm": 0.0,
+        "demand_load_cfm": 0.0
+      },
+      {
+        "department_name": "Welding",
+        "equipment_count": 7,
+        "connected_load_cfm": 0.0,
+        "demand_load_cfm": 0.0
+      }
+    ],
+    "executive_dashboard": {
+      "cards": [
+        {
+          "label": "Equipment",
+          "value": 95
+        },
+        {
+          "label": "Air Records",
+          "value": 13
+        },
+        {
+          "label": "Connected Air (CFM)",
+          "value": "74,509.33"
+        },
+        {
+          "label": "Demand Air (CFM)",
+          "value": "63,332.93"
+        },
+        {
+          "label": "Recommended Compressor (CFM)",
+          "value": "75000"
+        }
+      ],
+      "largest_consumer_building": {
+        "building_id": "BLD-002",
+        "building_name": "Rear Shed (C)",
+        "connected_load_cfm": 48516.22,
+        "demand_load_cfm": 41238.79
+      },
+      "chart_data": {
+        "building_loads": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "connected_load_cfm": 25993.11,
+            "demand_load_cfm": 22094.14
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "connected_load_cfm": 48516.22,
+            "demand_load_cfm": 41238.79
+          }
+        ],
+        "department_loads": [
+          {
+            "department_name": "Utility - HVAC",
+            "connected_load_cfm": 47086.22,
+            "demand_load_cfm": 40023.29
+          },
+          {
+            "department_name": "Painting",
+            "connected_load_cfm": 11771.56,
+            "demand_load_cfm": 10005.82
+          },
+          {
+            "department_name": "Utility - Paint Shop",
+            "connected_load_cfm": 11771.56,
+            "demand_load_cfm": 10005.82
+          },
+          {
+            "department_name": "Structural Fabrication",
+            "connected_load_cfm": 1700.0,
+            "demand_load_cfm": 1445.0
+          },
+          {
+            "department_name": "Utility - Compressed Air",
+            "connected_load_cfm": 1500.0,
+            "demand_load_cfm": 1275.0
+          },
+          {
+            "department_name": "Final Assembly",
+            "connected_load_cfm": 580.0,
+            "demand_load_cfm": 493.0
+          },
+          {
+            "department_name": "Inspection",
+            "connected_load_cfm": 100.0,
+            "demand_load_cfm": 85.0
+          },
+          {
+            "department_name": "Body Assembly",
+            "connected_load_cfm": 0.0,
+            "demand_load_cfm": 0.0
+          },
+          {
+            "department_name": "Material Handling",
+            "connected_load_cfm": 0.0,
+            "demand_load_cfm": 0.0
+          },
+          {
+            "department_name": "Utility - ETP/STP",
+            "connected_load_cfm": 0.0,
+            "demand_load_cfm": 0.0
+          },
+          {
+            "department_name": "Utility - Electrical",
+            "connected_load_cfm": 0.0,
+            "demand_load_cfm": 0.0
+          },
+          {
+            "department_name": "Utility - Fire Fighting",
+            "connected_load_cfm": 0.0,
+            "demand_load_cfm": 0.0
+          },
+          {
+            "department_name": "Utility - Gas System",
+            "connected_load_cfm": 0.0,
+            "demand_load_cfm": 0.0
+          },
+          {
+            "department_name": "Utility - IT Infrastructure",
+            "connected_load_cfm": 0.0,
+            "demand_load_cfm": 0.0
+          },
+          {
+            "department_name": "Utility - Water",
+            "connected_load_cfm": 0.0,
+            "demand_load_cfm": 0.0
+          },
+          {
+            "department_name": "Welding",
+            "connected_load_cfm": 0.0,
+            "demand_load_cfm": 0.0
+          }
+        ]
+      }
+    },
+    "source_repositories": {
+      "site_master": "PDP/Package-2/ICVMSP/04_PMDB/site_master.json",
+      "equipment_master": "PDP/Package-2/ICVMSP/04_PMDB/equipment_master.json",
+      "digital_factory_model": "PDP/Package-2/ICVMSP/08_Exports/Digital_Factory_Model.json"
+    },
+    "building_lookup": {
+      "BLD-001": "Phase-1 Front Shed (B)",
+      "BLD-002": "Rear Shed (C)"
+    }
+  },
+  "calculations": {
+    "engine_id": "AIR-001",
+    "processing_timestamp": "2026-07-20T14:31:46.664155+05:30",
+    "architecture_version": "1.3.0",
+    "architecture_status": "FROZEN",
+    "diversity_factor": 0.85,
+    "equipment_records": [
+      {
+        "equipment_id": "SF-01",
+        "equipment_name": "CNC Plasma Cutting Machine",
+        "category": "Structural Fabrication",
+        "quantity": 2.0,
+        "air_requirement_raw": "600 CFM",
+        "air_requirement_unit": "CFM",
+        "air_requirement_cfm_per_unit": 600.0,
+        "connected_load_cfm": 1200.0,
+        "demand_load_cfm": 1020.0,
+        "demand_factor": 0.85,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_cfm": 1200.0,
+            "allocated_demand_load_cfm": 1020.0
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 2,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-02",
+        "equipment_name": "Fiber Laser Cutting Machine (optional)",
+        "category": "Structural Fabrication",
+        "quantity": 1.0,
+        "air_requirement_raw": "500 CFM (assist gas)",
+        "air_requirement_unit": "CFM",
+        "air_requirement_cfm_per_unit": 500.0,
+        "connected_load_cfm": 500.0,
+        "demand_load_cfm": 425.0,
+        "demand_factor": 0.85,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_cfm": 500.0,
+            "allocated_demand_load_cfm": 425.0
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 3,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "SF-03",
+        "equipment_name": "Hydraulic Shearing Machine",
+        "category": "Structural Fabrication",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 4,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "SF-04",
+        "equipment_name": "CNC Press Brake",
+        "category": "Structural Fabrication",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 5,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "SF-05",
+        "equipment_name": "Plate Rolling Machine",
+        "category": "Structural Fabrication",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 6,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "SF-06",
+        "equipment_name": "Pipe Bending Machine",
+        "category": "Structural Fabrication",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 7,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "SF-07",
+        "equipment_name": "Tube Cutting Machine",
+        "category": "Structural Fabrication",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 8,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "SF-08",
+        "equipment_name": "Section Cutting Saw",
+        "category": "Structural Fabrication",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 9,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "SF-09",
+        "equipment_name": "Iron Worker Machine",
+        "category": "Structural Fabrication",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 10,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "SF-10",
+        "equipment_name": "Drill Machine",
+        "category": "Structural Fabrication",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 11,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "WL-01",
+        "equipment_name": "MIG Welding Machine",
+        "category": "Welding",
+        "quantity": 4.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 12,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "WL-02",
+        "equipment_name": "TIG Welding Machine",
+        "category": "Welding",
+        "quantity": 2.0,
+        "air_requirement_raw": "Argon gas line",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 13,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "WL-03",
+        "equipment_name": "Spot Welding Machine",
+        "category": "Welding",
+        "quantity": 2.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 14,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "WL-04",
+        "equipment_name": "Stud Welding Machine",
+        "category": "Welding",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 15,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "WL-05",
+        "equipment_name": "Welding Positioner",
+        "category": "Welding",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 16,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "WL-06",
+        "equipment_name": "Welding Rotator",
+        "category": "Welding",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 17,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "WL-07",
+        "equipment_name": "Welding Fume Extraction Units",
+        "category": "Welding",
+        "quantity": 2.0,
+        "air_requirement_raw": "Exhaust duct network",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 18,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "BA-01",
+        "equipment_name": "Assembly Fixtures (set)",
+        "category": "Body Assembly",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 19,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "BA-02",
+        "equipment_name": "Chassis Alignment Jig",
+        "category": "Body Assembly",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 20,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "BA-03",
+        "equipment_name": "Roof Assembly Jig",
+        "category": "Body Assembly",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 21,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "BA-04",
+        "equipment_name": "Side Panel Fixture",
+        "category": "Body Assembly",
+        "quantity": 2.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 22,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "BA-05",
+        "equipment_name": "Floor Assembly Fixture",
+        "category": "Body Assembly",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 23,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "BA-06",
+        "equipment_name": "Lifting Gantries",
+        "category": "Body Assembly",
+        "quantity": 2.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 24,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "PT-01",
+        "equipment_name": "Pretreatment Tank (7-stage)",
+        "category": "Painting",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 25,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "PT-02",
+        "equipment_name": "Dip Painting Tank (E-coat)",
+        "category": "Painting",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 26,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "PT-03",
+        "equipment_name": "Drying Oven",
+        "category": "Painting",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 27,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "PT-04",
+        "equipment_name": "Paint Booth (bus size, downdraft)",
+        "category": "Painting",
+        "quantity": 1.0,
+        "air_requirement_raw": "Air handling integrated",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 28,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "PT-05",
+        "equipment_name": "Baking Oven",
+        "category": "Painting",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 29,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "PT-06",
+        "equipment_name": "Air Handling Unit (Paint Shop)",
+        "category": "Painting",
+        "quantity": 1.0,
+        "air_requirement_raw": "20,000 CMH",
+        "air_requirement_unit": "CFM",
+        "air_requirement_cfm_per_unit": 11771.56,
+        "connected_load_cfm": 11771.56,
+        "demand_load_cfm": 10005.82,
+        "demand_factor": 0.85,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_cfm": 11771.56,
+            "allocated_demand_load_cfm": 10005.82
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 30,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "PT-07",
+        "equipment_name": "Paint Mixing Room Equipment",
+        "category": "Painting",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 31,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "MH-01",
+        "equipment_name": "EOT Crane",
+        "category": "Material Handling",
+        "quantity": 2.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 32,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "MH-02",
+        "equipment_name": "Jib Crane",
+        "category": "Material Handling",
+        "quantity": 3.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 33,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "MH-03",
+        "equipment_name": "Forklift",
+        "category": "Material Handling",
+        "quantity": 2.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 34,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "MH-04",
+        "equipment_name": "Electric Pallet Truck",
+        "category": "Material Handling",
+        "quantity": 3.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 35,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "MH-05",
+        "equipment_name": "Hydraulic Trolley",
+        "category": "Material Handling",
+        "quantity": 4.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 36,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "MH-06",
+        "equipment_name": "Roller Conveyor",
+        "category": "Material Handling",
+        "quantity": 3.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 37,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "FA-01",
+        "equipment_name": "Pneumatic Tool System",
+        "category": "Final Assembly",
+        "quantity": 1.0,
+        "air_requirement_raw": "200 CFM",
+        "air_requirement_unit": "CFM",
+        "air_requirement_cfm_per_unit": 200.0,
+        "connected_load_cfm": 200.0,
+        "demand_load_cfm": 170.0,
+        "demand_factor": 0.85,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_cfm": 200.0,
+            "allocated_demand_load_cfm": 170.0
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 38,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "FA-02",
+        "equipment_name": "Torque Wrenches (calibrated set)",
+        "category": "Final Assembly",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 39,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "FA-03",
+        "equipment_name": "Glass Installation Equipment",
+        "category": "Final Assembly",
+        "quantity": 1.0,
+        "air_requirement_raw": "100 CFM",
+        "air_requirement_unit": "CFM",
+        "air_requirement_cfm_per_unit": 100.0,
+        "connected_load_cfm": 100.0,
+        "demand_load_cfm": 85.0,
+        "demand_factor": 0.85,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_cfm": 100.0,
+            "allocated_demand_load_cfm": 85.0
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 40,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "FA-04",
+        "equipment_name": "Riveting Machines",
+        "category": "Final Assembly",
+        "quantity": 2.0,
+        "air_requirement_raw": "100 CFM",
+        "air_requirement_unit": "CFM",
+        "air_requirement_cfm_per_unit": 100.0,
+        "connected_load_cfm": 200.0,
+        "demand_load_cfm": 170.0,
+        "demand_factor": 0.85,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_cfm": 200.0,
+            "allocated_demand_load_cfm": 170.0
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 41,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "FA-05",
+        "equipment_name": "Sealant Dispensing Equipment",
+        "category": "Final Assembly",
+        "quantity": 1.0,
+        "air_requirement_raw": "80 CFM",
+        "air_requirement_unit": "CFM",
+        "air_requirement_cfm_per_unit": 80.0,
+        "connected_load_cfm": 80.0,
+        "demand_load_cfm": 68.0,
+        "demand_factor": 0.85,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_cfm": 80.0,
+            "allocated_demand_load_cfm": 68.0
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 42,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "IN-01",
+        "equipment_name": "Wheel Alignment Equipment",
+        "category": "Inspection",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 43,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "IN-02",
+        "equipment_name": "Headlight Tester",
+        "category": "Inspection",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 44,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "IN-03",
+        "equipment_name": "Air Leakage Test Equipment",
+        "category": "Inspection",
+        "quantity": 1.0,
+        "air_requirement_raw": "100 CFM",
+        "air_requirement_unit": "CFM",
+        "air_requirement_cfm_per_unit": 100.0,
+        "connected_load_cfm": 100.0,
+        "demand_load_cfm": 85.0,
+        "demand_factor": 0.85,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_cfm": 100.0,
+            "allocated_demand_load_cfm": 85.0
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 45,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "IN-04",
+        "equipment_name": "Measuring Instruments (set)",
+        "category": "Inspection",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 46,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "IN-05",
+        "equipment_name": "CMM (optional)",
+        "category": "Inspection",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 47,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-EL-01",
+        "equipment_name": "HT Yard",
+        "category": "Utility - Electrical",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 48,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-EL-02",
+        "equipment_name": "Transformer",
+        "category": "Utility - Electrical",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 49,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-EL-03",
+        "equipment_name": "DG Set",
+        "category": "Utility - Electrical",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 50,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-EL-04",
+        "equipment_name": "LT Panel",
+        "category": "Utility - Electrical",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 51,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-EL-05",
+        "equipment_name": "PCC Panel",
+        "category": "Utility - Electrical",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 52,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-EL-06",
+        "equipment_name": "MCC Panel",
+        "category": "Utility - Electrical",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 53,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-EL-07",
+        "equipment_name": "APFC Panel",
+        "category": "Utility - Electrical",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 54,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-EL-08",
+        "equipment_name": "Bus Duct",
+        "category": "Utility - Electrical",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 55,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-EL-09",
+        "equipment_name": "Cable Trays",
+        "category": "Utility - Electrical",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 56,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-EL-10",
+        "equipment_name": "Earthing System",
+        "category": "Utility - Electrical",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 57,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-EL-11",
+        "equipment_name": "Lightning Protection",
+        "category": "Utility - Electrical",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 58,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-CA-01",
+        "equipment_name": "Air Compressor",
+        "category": "Utility - Compressed Air",
+        "quantity": 2.0,
+        "air_requirement_raw": "500 CFM (output)",
+        "air_requirement_unit": "CFM",
+        "air_requirement_cfm_per_unit": 500.0,
+        "connected_load_cfm": 1000.0,
+        "demand_load_cfm": 850.0,
+        "demand_factor": 0.85,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_cfm": 500.0,
+            "allocated_demand_load_cfm": 425.0
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_cfm": 500.0,
+            "allocated_demand_load_cfm": 425.0
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 59,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-CA-02",
+        "equipment_name": "Air Dryer",
+        "category": "Utility - Compressed Air",
+        "quantity": 1.0,
+        "air_requirement_raw": "500 CFM",
+        "air_requirement_unit": "CFM",
+        "air_requirement_cfm_per_unit": 500.0,
+        "connected_load_cfm": 500.0,
+        "demand_load_cfm": 425.0,
+        "demand_factor": 0.85,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_cfm": 250.0,
+            "allocated_demand_load_cfm": 212.5
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_cfm": 250.0,
+            "allocated_demand_load_cfm": 212.5
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 60,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-CA-03",
+        "equipment_name": "Air Receiver",
+        "category": "Utility - Compressed Air",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 61,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-CA-04",
+        "equipment_name": "Air Distribution Network",
+        "category": "Utility - Compressed Air",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 62,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-WT-01",
+        "equipment_name": "Underground Water Tank",
+        "category": "Utility - Water",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 63,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-WT-02",
+        "equipment_name": "Overhead Tank",
+        "category": "Utility - Water",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 64,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-WT-03",
+        "equipment_name": "Pumps (transfer/booster set)",
+        "category": "Utility - Water",
+        "quantity": 3.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 65,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-WT-04",
+        "equipment_name": "Hydropneumatic System",
+        "category": "Utility - Water",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 66,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-FF-01",
+        "equipment_name": "Fire Water Tank",
+        "category": "Utility - Fire Fighting",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 67,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-FF-02",
+        "equipment_name": "Fire Pump (Electric)",
+        "category": "Utility - Fire Fighting",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 68,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-FF-03",
+        "equipment_name": "Jockey Pump",
+        "category": "Utility - Fire Fighting",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 69,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-FF-04",
+        "equipment_name": "Diesel Fire Pump",
+        "category": "Utility - Fire Fighting",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 70,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-FF-05",
+        "equipment_name": "Hydrant Network",
+        "category": "Utility - Fire Fighting",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 71,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-FF-06",
+        "equipment_name": "Sprinkler Network",
+        "category": "Utility - Fire Fighting",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 72,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-FF-07",
+        "equipment_name": "Hose Reels",
+        "category": "Utility - Fire Fighting",
+        "quantity": 10.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 73,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-FF-08",
+        "equipment_name": "Fire Extinguishers",
+        "category": "Utility - Fire Fighting",
+        "quantity": 30.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 74,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-HV-01",
+        "equipment_name": "Air Handling Units",
+        "category": "Utility - HVAC",
+        "quantity": 2.0,
+        "air_requirement_raw": "15,000 CMH",
+        "air_requirement_unit": "CFM",
+        "air_requirement_cfm_per_unit": 8828.67,
+        "connected_load_cfm": 17657.33,
+        "demand_load_cfm": 15008.73,
+        "demand_factor": 0.85,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_cfm": 8828.67,
+            "allocated_demand_load_cfm": 7504.37
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_cfm": 8828.67,
+            "allocated_demand_load_cfm": 7504.37
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 75,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-HV-02",
+        "equipment_name": "Exhaust Fans",
+        "category": "Utility - HVAC",
+        "quantity": 10.0,
+        "air_requirement_raw": "5000 CMH",
+        "air_requirement_unit": "CFM",
+        "air_requirement_cfm_per_unit": 2942.89,
+        "connected_load_cfm": 29428.89,
+        "demand_load_cfm": 25014.56,
+        "demand_factor": 0.85,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-001",
+            "building_name": "Phase-1 Front Shed (B)",
+            "allocated_connected_load_cfm": 14714.44,
+            "allocated_demand_load_cfm": 12507.28
+          },
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_cfm": 14714.44,
+            "allocated_demand_load_cfm": 12507.28
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 76,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-HV-03",
+        "equipment_name": "Roof Ventilators",
+        "category": "Utility - HVAC",
+        "quantity": 20.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 77,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-HV-04",
+        "equipment_name": "Industrial Ventilation System",
+        "category": "Utility - HVAC",
+        "quantity": 1.0,
+        "air_requirement_raw": "Plant-wide",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 78,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-PS-01",
+        "equipment_name": "Paint Sludge System",
+        "category": "Utility - Paint Shop",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 79,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-PS-02",
+        "equipment_name": "VOC Treatment (RTO/Carbon)",
+        "category": "Utility - Paint Shop",
+        "quantity": 1.0,
+        "air_requirement_raw": "20,000 CMH",
+        "air_requirement_unit": "CFM",
+        "air_requirement_cfm_per_unit": 11771.56,
+        "connected_load_cfm": 11771.56,
+        "demand_load_cfm": 10005.82,
+        "demand_factor": 0.85,
+        "linked_building_ids": [
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [
+          {
+            "building_id": "BLD-002",
+            "building_name": "Rear Shed (C)",
+            "allocated_connected_load_cfm": 11771.56,
+            "allocated_demand_load_cfm": 10005.82
+          }
+        ],
+        "source_register_id": "MER-001",
+        "source_row": 80,
+        "calculation_status": "CALCULATED"
+      },
+      {
+        "equipment_id": "UT-PS-03",
+        "equipment_name": "Dust Collector Filters",
+        "category": "Utility - Paint Shop",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 81,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-ES-01",
+        "equipment_name": "ETP",
+        "category": "Utility - ETP/STP",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 82,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-ES-02",
+        "equipment_name": "STP",
+        "category": "Utility - ETP/STP",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 83,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-ES-03",
+        "equipment_name": "Oil Separator",
+        "category": "Utility - ETP/STP",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 84,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-ES-04",
+        "equipment_name": "Chemical Dosing System",
+        "category": "Utility - ETP/STP",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 85,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-GS-01",
+        "equipment_name": "CO2 Manifold",
+        "category": "Utility - Gas System",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 86,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-GS-02",
+        "equipment_name": "Argon Manifold",
+        "category": "Utility - Gas System",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 87,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-GS-03",
+        "equipment_name": "Oxygen Manifold",
+        "category": "Utility - Gas System",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 88,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-GS-04",
+        "equipment_name": "Acetylene Manifold",
+        "category": "Utility - Gas System",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 89,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-IT-01",
+        "equipment_name": "Server",
+        "category": "Utility - IT Infrastructure",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 90,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-IT-02",
+        "equipment_name": "UPS",
+        "category": "Utility - IT Infrastructure",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 91,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-IT-03",
+        "equipment_name": "CCTV",
+        "category": "Utility - IT Infrastructure",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 92,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-IT-04",
+        "equipment_name": "Access Control",
+        "category": "Utility - IT Infrastructure",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 93,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-IT-05",
+        "equipment_name": "Wi-Fi",
+        "category": "Utility - IT Infrastructure",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 94,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-IT-06",
+        "equipment_name": "PA System",
+        "category": "Utility - IT Infrastructure",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 95,
+        "calculation_status": "NULL_AIR_RETAINED"
+      },
+      {
+        "equipment_id": "UT-IT-07",
+        "equipment_name": "Network Rack",
+        "category": "Utility - IT Infrastructure",
+        "quantity": 1.0,
+        "air_requirement_raw": "NA",
+        "air_requirement_unit": null,
+        "air_requirement_cfm_per_unit": null,
+        "connected_load_cfm": null,
+        "demand_load_cfm": null,
+        "demand_factor": null,
+        "linked_building_ids": [
+          "BLD-001",
+          "BLD-002"
+        ],
+        "linked_building_names": [
+          "Phase-1 Front Shed (B)",
+          "Rear Shed (C)"
+        ],
+        "building_allocations": [],
+        "source_register_id": "MER-001",
+        "source_row": 96,
+        "calculation_status": "NULL_AIR_RETAINED"
+      }
+    ],
+    "building_summary": [
+      {
+        "building_id": "BLD-001",
+        "building_name": "Phase-1 Front Shed (B)",
+        "equipment_count": 68,
+        "connected_load_cfm": 25993.11,
+        "demand_load_cfm": 22094.14,
+        "compressor_allocation": "Future",
+        "remarks": "Shared equipment allocated equally across linked buildings."
+      },
+      {
+        "building_id": "BLD-002",
+        "building_name": "Rear Shed (C)",
+        "equipment_count": 77,
+        "connected_load_cfm": 48516.22,
+        "demand_load_cfm": 41238.79,
+        "compressor_allocation": "Future",
+        "remarks": "Shared equipment allocated equally across linked buildings."
+      }
+    ],
+    "department_summary": [
+      {
+        "department_name": "Utility - HVAC",
+        "equipment_count": 4,
+        "connected_load_cfm": 47086.22,
+        "demand_load_cfm": 40023.29
+      },
+      {
+        "department_name": "Painting",
+        "equipment_count": 7,
+        "connected_load_cfm": 11771.56,
+        "demand_load_cfm": 10005.82
+      },
+      {
+        "department_name": "Utility - Paint Shop",
+        "equipment_count": 3,
+        "connected_load_cfm": 11771.56,
+        "demand_load_cfm": 10005.82
+      },
+      {
+        "department_name": "Structural Fabrication",
+        "equipment_count": 10,
+        "connected_load_cfm": 1700.0,
+        "demand_load_cfm": 1445.0
+      },
+      {
+        "department_name": "Utility - Compressed Air",
+        "equipment_count": 4,
+        "connected_load_cfm": 1500.0,
+        "demand_load_cfm": 1275.0
+      },
+      {
+        "department_name": "Final Assembly",
+        "equipment_count": 5,
+        "connected_load_cfm": 580.0,
+        "demand_load_cfm": 493.0
+      },
+      {
+        "department_name": "Inspection",
+        "equipment_count": 5,
+        "connected_load_cfm": 100.0,
+        "demand_load_cfm": 85.0
+      },
+      {
+        "department_name": "Body Assembly",
+        "equipment_count": 6,
+        "connected_load_cfm": 0.0,
+        "demand_load_cfm": 0.0
+      },
+      {
+        "department_name": "Material Handling",
+        "equipment_count": 6,
+        "connected_load_cfm": 0.0,
+        "demand_load_cfm": 0.0
+      },
+      {
+        "department_name": "Utility - ETP/STP",
+        "equipment_count": 4,
+        "connected_load_cfm": 0.0,
+        "demand_load_cfm": 0.0
+      },
+      {
+        "department_name": "Utility - Electrical",
+        "equipment_count": 11,
+        "connected_load_cfm": 0.0,
+        "demand_load_cfm": 0.0
+      },
+      {
+        "department_name": "Utility - Fire Fighting",
+        "equipment_count": 8,
+        "connected_load_cfm": 0.0,
+        "demand_load_cfm": 0.0
+      },
+      {
+        "department_name": "Utility - Gas System",
+        "equipment_count": 4,
+        "connected_load_cfm": 0.0,
+        "demand_load_cfm": 0.0
+      },
+      {
+        "department_name": "Utility - IT Infrastructure",
+        "equipment_count": 7,
+        "connected_load_cfm": 0.0,
+        "demand_load_cfm": 0.0
+      },
+      {
+        "department_name": "Utility - Water",
+        "equipment_count": 4,
+        "connected_load_cfm": 0.0,
+        "demand_load_cfm": 0.0
+      },
+      {
+        "department_name": "Welding",
+        "equipment_count": 7,
+        "connected_load_cfm": 0.0,
+        "demand_load_cfm": 0.0
+      }
+    ],
+    "plant_summary": {
+      "total_equipment": 95,
+      "air_equipment_count": 13,
+      "air_equipment_with_null_requirement": 82,
+      "textual_requirement_count": 4,
+      "shared_equipment": 4,
+      "connected_load_cfm": 74509.33,
+      "demand_load_cfm": 63332.93,
+      "required_compressor_capacity_cfm": 63332.93,
+      "recommended_standard_compressor_cfm": 75000,
+      "largest_consumer_building_id": "BLD-002",
+      "largest_consumer_building_name": "Rear Shed (C)",
+      "largest_consumer_connected_load_cfm": 48516.22,
+      "largest_consumer_demand_load_cfm": 41238.79
+    }
+  }
+}
