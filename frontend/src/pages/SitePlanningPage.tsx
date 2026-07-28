@@ -37,6 +37,7 @@ import { MachineListEditor } from '../site-planning/components/MachineListEditor
 import { SitePlanCanvas } from '../site-planning/components/SitePlanCanvas';
 import { EquipmentImportButton } from '../site-planning/components/EquipmentImportButton';
 import { PDFSiteGeometryExtractor } from '../site-planning/components/PDFSiteGeometryExtractor';
+import RelationshipChartPanel from '../site-planning/components/RelationshipChartPanel';
 import {
   SiteRecommendationProvider,
   useSiteRecommendation,
@@ -250,9 +251,10 @@ function SitePlanningWorkspace() {
             labelId="placement-strategy-select-label"
             value={placementMode}
             label="Layout Strategy"
-            onChange={(e) => setPlacementMode(e.target.value as 'zones' | 'linear_production')}
+            onChange={(e) => setPlacementMode(e.target.value as 'optimized' | 'zones' | 'linear_production')}
             disabled={loading}
           >
+            <MenuItem value="optimized">SLP Optimized ⭐ (Recommended)</MenuItem>
             <MenuItem value="zones">AI Zoning (Zonal)</MenuItem>
             <MenuItem value="linear_production">Linear Production (Flow-based)</MenuItem>
           </Select>
@@ -393,6 +395,16 @@ function SitePlanningWorkspace() {
           </Paper>
         </Grid>
       </Grid>
+
+      {/* SLP Relationship Chart — shown below the canvas in optimized mode */}
+      {response?.relationship_chart && placementMode === 'optimized' && (
+        <Box sx={{ mt: 1, px: 0 }}>
+          <RelationshipChartPanel
+            entries={response.relationship_chart}
+            placementMode={placementMode}
+          />
+        </Box>
+      )}
     </Box>
   );
 }

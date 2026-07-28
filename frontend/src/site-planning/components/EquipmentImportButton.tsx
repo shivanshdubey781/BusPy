@@ -85,6 +85,7 @@ export function EquipmentImportButton() {
         fire_class: m.fire_class,
         noise_db: null,
         clearance_service_m: m.clearance_service_m,
+        category: m.category ?? '',
       }));
       setMachines(mapped);
     }

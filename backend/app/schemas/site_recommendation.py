@@ -59,6 +59,10 @@ class MachineSpecSchema(BaseModel):
         ge=0.0,
         description="Minimum service clearance around the machine in metres.",
     )
+    category: str = Field(
+        default="",
+        description="Equipment category from xlsx import (e.g. 'CNC Machining'). Empty for manually-typed machines.",
+    )
 
 
 class SiteBoundarySchema(BaseModel):
@@ -97,8 +101,13 @@ class SiteInputRequest(BaseModel):
         ..., min_length=1, description="List of machines to place."
     )
     placement_mode: str = Field(
-        default="zones",
-        description="Strategy for positioning: 'zones' or 'linear_production'."
+        default="optimized",
+        description=(
+            "Strategy for positioning: 'optimized' (SLP relationship-driven, default), "
+            "'zones' (AI zone suggestion, legacy default before v4), "
+            "or 'linear_production'. "
+            "BREAKING CHANGE: default changed from 'zones' to 'optimized' in v4."
+        )
     )
 
 
@@ -155,6 +164,16 @@ class FactoryScoreSummarySchema(BaseModel):
     details: dict[str, Any] = Field(default_factory=dict)
 
 
+class RelationshipEntrySchema(BaseModel):
+    """A single SLP category-pair rating for the relationship chart."""
+
+    category_a: str
+    category_b: str
+    rating: str = Field(..., description="SLP closeness rating: A/E/I/O/U/X.")
+    reason: str
+    source: str = Field(..., description="'ai' (AI-rated) or 'rule' (hard safety override).")
+
+
 class SiteRecommendationResponse(BaseModel):
     """Complete response from POST /site-recommendation/analyze."""
 
@@ -165,6 +184,13 @@ class SiteRecommendationResponse(BaseModel):
     ai_provider_used: str = Field(
         ...,
         description="Provider that generated zones: 'groq', 'gemini', or 'fallback'.",
+    )
+    relationship_chart: list[RelationshipEntrySchema] | None = Field(
+        default=None,
+        description=(
+            "SLP category-pair relationship ratings. Populated when placement_mode='optimized'. "
+            "Null for 'zones' and 'linear_production' modes."
+        ),
     )
 
 
@@ -183,6 +209,7 @@ class ImportedMachineSchema(BaseModel):
     assigned_area: str | None
     fire_class: str | None
     clearance_service_m: float = 1.0
+    category: str = ""
 
 
 class ImportResultResponse(BaseModel):

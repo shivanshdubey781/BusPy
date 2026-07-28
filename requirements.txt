@@ -7,3 +7,4 @@ groq
 google-generativeai
 pypdfium2
 python-multipart
+shapely>=2.0

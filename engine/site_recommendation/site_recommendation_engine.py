@@ -28,8 +28,14 @@ from engine.site_recommendation.ai_zone_advisor import AIZoneAdvisor
 from engine.site_recommendation.constraint_aware_strategy import (
     ConstraintAwareStrategy,
 )
+from engine.site_recommendation.layout_optimizer import greedy_pack, optimize_layout
 from engine.site_recommendation.linear_production_strategy import (
     LinearProductionStrategy,
+)
+from engine.site_recommendation.relationship_chart import (
+    RelationshipChart,
+    extract_categories,
+    generate_relationship_chart,
 )
 from engine.site_recommendation.site_model import (
     SiteInputSet,
@@ -64,7 +70,7 @@ class SiteRecommendationEngine:
     def generate(
         self,
         site: SiteInputSet,
-        placement_mode: str = "zones",
+        placement_mode: str = "optimized",
     ) -> SiteRecommendationResult:
         """Run the full recommendation pipeline for a site.
 
@@ -116,11 +122,27 @@ class SiteRecommendationEngine:
         ai_provider = getattr(self._advisor, "_provider", "fallback")
 
         # Step 2: Choose and execute placement strategy
-        logger.info("SiteRecommendationEngine: Step 2 — machine placement.")
-        if placement_mode == "linear_production":
+        logger.info("SiteRecommendationEngine: Step 2 — machine placement (%s).", placement_mode)
+        relationship_chart: RelationshipChart | None = None
+
+        if placement_mode == "optimized":
+            # SLP v4: relationship chart → greedy pack → SA refinement
+            categories = extract_categories(site.machines)
+            relationship_chart = generate_relationship_chart(
+                categories=categories,
+                advisor=self._advisor,
+            )
+            greedy_result = greedy_pack(site.machines, site.boundary)
+            placement_result = optimize_layout(
+                initial=greedy_result,
+                chart=relationship_chart,
+                boundary=site.boundary,
+            )
+        elif placement_mode == "linear_production":
             strategy = LinearProductionStrategy()
             placement_result = strategy.place(site)
         else:
+            # Default legacy path: zone-based constraint-aware strategy
             placement_result = self._strategy.place(site, zones)
 
         # Step 3: Constraint validation
@@ -151,6 +173,7 @@ class SiteRecommendationEngine:
             score_summary=score_summary,
             zones_used=zones if placement_mode == "zones" else (),
             ai_provider_used=ai_provider if ai_provider != "none" else "fallback",
+            relationship_chart=relationship_chart,
         )
 
 

@@ -38,6 +38,7 @@ from app.schemas.site_recommendation import (
     MachineSpecSchema,
     PDFExtractionResponse,
     PlacedMachineSchema,
+    RelationshipEntrySchema,
     SiteBoundarySchema,
     SiteInputRequest,
     SiteRecommendationResponse,
@@ -97,6 +98,7 @@ def _machine_from_schema(schema: MachineSpecSchema) -> MachineSpec:
         fire_class=schema.fire_class,
         noise_db=float(schema.noise_db) if schema.noise_db is not None else None,
         clearance_service_m=float(schema.clearance_service_m),
+        category=schema.category,
     )
 
 
@@ -126,6 +128,7 @@ def _placed_machine_to_schema(pm: PlacedMachine) -> PlacedMachineSchema:
             fire_class=m.fire_class,
             noise_db=m.noise_db,
             clearance_service_m=m.clearance_service_m,
+            category=m.category,
         ),
         x=pm.x,
         y=pm.y,
@@ -166,12 +169,28 @@ def _result_to_response(result: SiteRecommendationResult) -> SiteRecommendationR
     )
     zones_used = [_zone_to_schema(z) for z in result.zones_used]
 
+    # Serialize SLP relationship chart (optimized mode only, None otherwise)
+    relationship_chart_schemas: list[RelationshipEntrySchema] | None = None
+    if result.relationship_chart is not None:
+        rc = result.relationship_chart
+        relationship_chart_schemas = [
+            RelationshipEntrySchema(
+                category_a=e.category_a,
+                category_b=e.category_b,
+                rating=e.rating.value,
+                reason=e.reason,
+                source=e.source,
+            )
+            for e in rc.all_entries()
+        ]
+
     return SiteRecommendationResponse(
         placements=placements,
         constraint_report=constraint_report,
         score_summary=score_summary,
         zones_used=zones_used,
         ai_provider_used=result.ai_provider_used,
+        relationship_chart=relationship_chart_schemas,
     )
 
 
@@ -261,6 +280,7 @@ def run_equipment_import(file: UploadFile) -> ImportResultResponse:
                 assigned_area=m.assigned_area,
                 fire_class=m.fire_class,
                 clearance_service_m=m.clearance_service_m,
+                category=m.category,
             )
             for m in machines_tuple
         ]

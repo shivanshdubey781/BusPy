@@ -21,6 +21,8 @@ export interface MachineSpec {
   fire_class: string | null;
   noise_db: number | null;
   clearance_service_m: number;
+  /** Ground-truth category from xlsx import; empty for manually-typed machines. */
+  category: string;
 }
 
 export interface SiteBoundary {
@@ -37,7 +39,7 @@ export interface SiteBoundary {
 export interface SiteInputRequest {
   boundary: SiteBoundary;
   machines: MachineSpec[];
-  placement_mode: 'zones' | 'linear_production';
+  placement_mode: 'optimized' | 'zones' | 'linear_production';
 }
 
 // ---------------------------------------------------------------------------
@@ -81,6 +83,20 @@ export interface FactoryScoreSummary {
   details: Record<string, unknown>;
 }
 
+/** SLP closeness rating values. */
+export type ClosenessRating = 'A' | 'E' | 'I' | 'O' | 'U' | 'X';
+
+/** A single SLP category-pair relationship entry. */
+export interface RelationshipEntry {
+  category_a: string;
+  category_b: string;
+  /** SLP closeness rating: A=Absolutely necessary, E=Especially important, I=Important, O=Ordinary, U=Unimportant, X=Must be apart. */
+  rating: ClosenessRating;
+  reason: string;
+  /** 'ai' = AI-rated, 'rule' = hard safety override. */
+  source: 'ai' | 'rule';
+}
+
 export interface SiteRecommendationResponse {
   placements: PlacedMachine[];
   constraint_report: ConstraintReport;
@@ -88,6 +104,8 @@ export interface SiteRecommendationResponse {
   zones_used: ZoneSuggestion[];
   /** Provider that generated zones: 'groq', 'gemini', or 'fallback'. */
   ai_provider_used: string;
+  /** SLP relationship chart entries — present when placement_mode='optimized', null otherwise. */
+  relationship_chart?: RelationshipEntry[] | null;
 }
 
 // ---------------------------------------------------------------------------
@@ -103,6 +121,7 @@ export interface ImportedMachine {
   assigned_area: string | null;
   fire_class: string | null;
   clearance_service_m: number;
+  category: string;
 }
 
 export interface ImportResultResponse {
@@ -147,6 +166,7 @@ export const DEFAULT_MACHINE_SPEC: MachineSpec = {
   fire_class: null,
   noise_db: null,
   clearance_service_m: 1.0,
+  category: '',
 };
 
 /** Default site boundary — a 50 m × 40 m rectangle. */

@@ -33,7 +33,7 @@ interface SiteRecommendationState {
   response: SiteRecommendationResponse | null;
   loading: boolean;
   error: string | null;
-  placementMode: 'zones' | 'linear_production';
+  placementMode: 'optimized' | 'zones' | 'linear_production';
 }
 
 interface SiteRecommendationActions {
@@ -42,7 +42,7 @@ interface SiteRecommendationActions {
   addMachine: (machine: MachineSpec) => void;
   removeMachine: (code: string) => void;
   updateMachine: (code: string, updated: MachineSpec) => void;
-  setPlacementMode: (mode: 'zones' | 'linear_production') => void;
+  setPlacementMode: (mode: 'optimized' | 'zones' | 'linear_production') => void;
   runAnalysis: () => Promise<void>;
   reset: () => void;
 }
@@ -69,7 +69,7 @@ export function SiteRecommendationProvider({ children }: SiteRecommendationProvi
   const [response, setResponse] = useState<SiteRecommendationResponse | null>(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const [placementMode, setPlacementMode] = useState<'zones' | 'linear_production'>('zones');
+  const [placementMode, setPlacementMode] = useState<'optimized' | 'zones' | 'linear_production'>('optimized');  // v4: changed from 'zones' to 'optimized'
 
   const abortRef = useRef<AbortController | null>(null);
 

@@ -102,6 +102,7 @@ class MachineSpec:
     fire_class: str | None = None
     noise_db: float | None = None
     clearance_service_m: float = 1.0
+    category: str = ""  # Ground-truth category from xlsx import; empty for manually-typed machines
 
 
 
@@ -214,3 +215,4 @@ class SiteRecommendationResult:
     score_summary: FactoryScoreSummary
     zones_used: tuple[ZoneSuggestion, ...]
     ai_provider_used: str = "fallback"
+    relationship_chart: Any | None = None  # RelationshipChart when placement_mode=="optimized"

@@ -224,6 +224,7 @@ def import_from_xlsx(path: str | Path) -> tuple[MachineSpec, ...]:
                     label=eq_name,
                     assigned_area=area if area else None,
                     fire_class=fire_class,
+                    category=category,   # store xlsx Category column directly
                 )
             )
 
