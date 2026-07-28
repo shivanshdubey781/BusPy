@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environments
+.env
+.venv*/
+venv*/
+
+# Frontend node modules & build artifacts
+node_modules/
+dist/
+*.tsbuildinfo
+
+# OS files
+.DS_Store
+Thumbs.db

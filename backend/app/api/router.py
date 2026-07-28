@@ -13,3 +13,9 @@ api_router.include_router(layout.router, tags=["layout"])
 api_router.include_router(utilities.router, tags=["utilities"])
 api_router.include_router(dashboard.router, prefix="/dashboard", tags=["dashboard"])
 api_router.include_router(reports.router, prefix="/reports", tags=["reports"])
+
+# Site Recommendation add-on — guarded by SITE_RECOMMENDATION_ENABLED env var
+import os as _os  # noqa: E402
+from app.api import site_recommendation as _site_recommendation_api  # noqa: E402
+if _os.environ.get("SITE_RECOMMENDATION_ENABLED", "true").strip().lower() not in ("false", "0", "no", "off"):
+    api_router.include_router(_site_recommendation_api.router, tags=["site-recommendation"])

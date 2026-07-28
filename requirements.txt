@@ -2,3 +2,8 @@ openpyxl
 reportlab
 svglib
 svgwrite
+httpx
+groq
+google-generativeai
+pypdfium2
+python-multipart

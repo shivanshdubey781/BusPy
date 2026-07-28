@@ -6,6 +6,7 @@ import { DashboardPage } from '../pages/DashboardPage';
 import { EngineeringPage } from '../pages/EngineeringPage';
 import { ReportsPage } from '../pages/ReportsPage';
 import { UtilitiesPage } from '../pages/UtilitiesPage';
+import { SitePlanningPage } from '../pages/SitePlanningPage';
 
 export function AppRoutes() {
   return (
@@ -17,6 +18,7 @@ export function AppRoutes() {
         <Route path="assets" element={<AssetsPage />} />
         <Route path="reports" element={<ReportsPage />} />
         <Route path="administration" element={<AdministrationPage />} />
+        <Route path="site-planning" element={<SitePlanningPage />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Route>
     </Routes>
