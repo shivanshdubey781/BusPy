@@ -75,14 +75,14 @@ export function PDFSiteGeometryExtractor() {
     }
   };
 
-  // Compute a bounding box in meters for scaling the interactive overlay
+  // Compute a STABLE reference bounding box in meters for scaling the interactive overlay.
+  // Keyed on state.imageSrc so bbox stays FROZEN while dragging points, preventing feedback loops!
   const bbox = useMemo(() => {
-    if (!state) return { minX: 0, minY: 0, maxX: 1, maxY: 1, width: 1, height: 1 };
-    const poly = state.boundary.polygon;
-    if (!poly.length) return { minX: 0, minY: 0, maxX: 1, maxY: 1, width: 1, height: 1 };
+    if (!state) return { minX: 0, minY: 0, maxX: 103, maxY: 122, width: 103, height: 122 };
     
-    const xs = poly.map(([x]) => x);
-    const ys = poly.map(([, y]) => y);
+    const poly = state.boundary.polygon;
+    const xs = [0, 103, ...poly.map(([x]) => x)];
+    const ys = [0, 122, ...poly.map(([, y]) => y)];
     
     if (state.boundary.sub_boundaries) {
       Object.values(state.boundary.sub_boundaries).forEach((sub) => {
@@ -93,30 +93,31 @@ export function PDFSiteGeometryExtractor() {
       });
     }
 
-    const minX = Math.min(...xs);
-    const minY = Math.min(...ys);
-    const maxX = Math.max(...xs);
-    const maxY = Math.max(...ys);
+    const minX = Math.min(0, ...xs);
+    const minY = Math.min(0, ...ys);
+    const maxX = Math.max(103, ...xs);
+    const maxY = Math.max(122, ...ys);
 
     return {
       minX,
       minY,
       maxX,
       maxY,
-      width: (maxX - minX) || 1,
-      height: (maxY - minY) || 1,
+      width: (maxX - minX) || 103,
+      height: (maxY - minY) || 122,
     };
-  }, [state]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [state?.imageSrc]);
 
-  // Adjust container dimensions on load
+  // Adjust container dimensions when layout changes
   useEffect(() => {
     if (containerRef.current) {
       const rect = containerRef.current.getBoundingClientRect();
-      if (rect.width > 0) {
-        setDimensions({ width: rect.width, height: rect.width * 0.75 });
+      if (rect.width > 0 && rect.height > 0) {
+        setDimensions({ width: rect.width, height: rect.height });
       }
     }
-  }, [state]);
+  }, [state?.imageSrc]);
 
   // Meter space to pixel space conversion
   const scale = Math.min(
