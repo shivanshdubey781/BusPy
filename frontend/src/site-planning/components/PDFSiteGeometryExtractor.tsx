@@ -178,6 +178,31 @@ export function PDFSiteGeometryExtractor() {
     }
   };
 
+  const applyFullPlotPreset = () => {
+    setState((prev) => {
+      if (!prev) return null;
+      return {
+        ...prev,
+        confidence: 1.0,
+        boundary: {
+          polygon: [
+            [0, 0],
+            [103, 0],
+            [103, 122],
+            [0, 122],
+          ],
+          setbacks_m: { south: 20, north: 30, west: 6, east: 9.45 },
+          utilities: { power_phase: 3 },
+          sub_boundaries: {
+            'Phase 1 Shop': [[6, 20], [93, 20], [93, 58.5], [6, 58.5]],
+            'Phase 2 Shop': [[6, 58.5], [93, 58.5], [93, 105.25], [6, 105.25]],
+            'Building C / Rear Shop': [[6, 105.25], [86.5, 105.25], [86.5, 122], [6, 122]],
+          },
+        },
+      };
+    });
+  };
+
   return (
     <Paper sx={{ p: 2, borderRadius: 3, border: '1px solid rgba(224, 224, 224, 0.6)', mt: 2 }}>
       <Typography variant="h6" sx={{ fontWeight: 600, mb: 1.5, display: 'flex', alignItems: 'center', gap: 1 }}>
@@ -229,7 +254,7 @@ export function PDFSiteGeometryExtractor() {
               {/* Outer plot boundary */}
               <polygon
                 points={toSvgPoints(state.boundary.polygon)}
-                fill="none"
+                fill="rgba(59, 130, 246, 0.08)"
                 stroke="#2563eb"
                 strokeWidth={3}
               />
@@ -253,7 +278,7 @@ export function PDFSiteGeometryExtractor() {
                   <g key={`sub-shop-overlay-${name}`}>
                     <polygon
                       points={toSvgPoints(poly)}
-                      fill="rgba(16, 185, 129, 0.05)"
+                      fill="rgba(16, 185, 129, 0.08)"
                       stroke="#10b981"
                       strokeWidth={2}
                       strokeDasharray="4 3"
@@ -285,6 +310,16 @@ export function PDFSiteGeometryExtractor() {
               <br />
               <Typography variant="caption">Drag blue or green circles on the canvas to refine boundaries.</Typography>
             </Alert>
+
+            <Button
+              variant="outlined"
+              color="primary"
+              size="small"
+              onClick={applyFullPlotPreset}
+              sx={{ width: '100%', mb: 2, textTransform: 'none', fontWeight: 600, borderRadius: 2 }}
+            >
+              🗺️ Cover Full Site Map (103m × 122m)
+            </Button>
 
             <Typography variant="subtitle2" sx={{ fontWeight: 600, mb: 1 }}>
               Plot Vertices (meters)

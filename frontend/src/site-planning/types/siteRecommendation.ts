@@ -169,12 +169,16 @@ export const DEFAULT_MACHINE_SPEC: MachineSpec = {
   category: '',
 };
 
-/** Default site boundary — a 50 m × 40 m rectangle. */
+/** Default site boundary — full 103 m × 122 m industrial plot with building phase sub-boundaries. */
 export const DEFAULT_BOUNDARY: SiteBoundary = {
   polygon: [
-    [0, 0], [50, 0], [50, 40], [0, 40],
+    [0, 0], [103, 0], [103, 122], [0, 122],
   ],
-  setbacks_m: { north: 2, south: 2, east: 2, west: 2 },
+  setbacks_m: { south: 20, north: 30, west: 6, east: 9.45 },
   utilities: { power_phase: 3 },
-  sub_boundaries: {},
+  sub_boundaries: {
+    'Phase 1 Shop': [[6, 20], [93, 20], [93, 58.5], [6, 58.5]],
+    'Phase 2 Shop': [[6, 58.5], [93, 58.5], [93, 105.25], [6, 105.25]],
+    'Building C / Rear Shop': [[6, 105.25], [86.5, 105.25], [86.5, 122], [6, 122]],
+  },
 };

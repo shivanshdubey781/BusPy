@@ -14,7 +14,11 @@ class Settings(BaseSettings):
     jwt_secret_key: str = "change-me"
     jwt_algorithm: str = "HS256"
 
-    model_config = SettingsConfigDict(env_file=".env", env_prefix="BUSPY_PORTAL_")
+    model_config = SettingsConfigDict(
+        env_file=".env",
+        env_prefix="BUSPY_PORTAL_",
+        extra="ignore",
+    )
 
 
 @lru_cache
